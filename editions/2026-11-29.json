@@ -1,0 +1,801 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T10:34+09:00",
+ "summary": "반도체 소재 사이클과 고선택비 계면 제어 기술",
+ "theme": "STI CMP와 고선택비 첨가제",
+ "day": 4,
+ "total_days": 22,
+ "rows": [
+  {
+   "name": "TSMC",
+   "code": "TSM",
+   "price": 353.3399963378906,
+   "chg": 3.2131799140241175,
+   "cap": 1832.588279808,
+   "cur": "$"
+  },
+  {
+   "name": "ASML",
+   "code": "ASML",
+   "price": 1325.8199462890625,
+   "chg": 1.7450955429645678,
+   "cap": 510.99451392,
+   "cur": "$"
+  },
+  {
+   "name": "Intel",
+   "code": "INTC",
+   "price": 57.400001525878906,
+   "chg": 5.379108205457755,
+   "cap": 305.080991744,
+   "cur": "$"
+  },
+  {
+   "name": "SK Hynix",
+   "code": "000660",
+   "price": 1110000.0,
+   "chg": 7.454017424975799,
+   "cap": 782742.35465728,
+   "cur": "₩"
+  },
+  {
+   "name": "Samsung",
+   "code": "005930",
+   "price": 179100.0,
+   "chg": 4.553415061295972,
+   "cap": 1166286.155415552,
+   "cur": "₩"
+  },
+  {
+   "name": "AMAT",
+   "code": "AMAT",
+   "price": 322.0400085449219,
+   "chg": 3.489946694759289,
+   "cap": 255.570132992,
+   "cur": "$"
+  }
+ ],
+ "tocs": [
+  null,
+  null
+ ],
+ "notices": [],
+ "data": {
+  "edition_summary": "반도체 소재 사이클과 고선택비 계면 제어 기술",
+  "market_insight": {
+   "headline": "주가 랠리와 소재 설비 투자의 시차",
+   "bullets": [
+    "**소재주 동반 상승** — 파운드리·메모리 반등 속에 반도체 ==소재·부품 사이클로 매수세 확산==",
+    "**글로벌 공급망 재편** — 후지필름 1,800만 달러 규모 미국 소재 공장 증설 발표",
+    "**공정 여과재 수요 급증** — 정밀 슬러리 관리를 위한 PPS 필터 연평균 6~8% 성장 전망"
+   ],
+   "longread": {
+    "title": "벨류에이션 리레이팅 이면에 도사린 공정 수율의 병목",
+    "dek": "반도체 대형주 중심의 급등은 필연적으로 첨단 소재와 결함 제어 기술의 가치를 재산정하게 만듭니다.",
+    "paragraphs": [
+     "TSMC(+3.21%), SK하이닉스(+7.45%), 삼성전자(+4.55%) 등 글로벌 반도체 제조 기업들의 주가 강세는 시장이 차세대 노드와 첨단 메모리의 수요 회복을 선반영하고 있음을 보여줍니다. 그러나 시장은 제조사의 팹 가동률 증가가 단순히 웨이퍼 출하량 확대에 그치지 않고, 복잡해진 3차원 트랜지스터 및 패키징 적층 공정으로 인해 웨이퍼당 CMP 단계가 구조적으로 늘어난다는 사실을 간과하기 쉽습니다. 소모품인 슬러리와 패드의 사용량 증가는 단순 선형적 비례가 아니라 구조적 단위 스텝의 누적으로 나타납니다.",
+     "후지필름이 미국 내 반도체 소재 생산 라인에 1,800만 달러 투자를 결정하고, 국내외 CMP 패드 및 PPS 필터 시장이 높은 성장세를 이어가는 것은 이러한 맥락 위에 서 있습니다. 디바이스의 수평 선폭 축소 한계를 수직 적층으로 돌파하면서 박막 균일도와 디싱, 부식 억제에 대한 요구는 더욱 엄격해졌습니다. 미세 입자와 금속 오염을 거르는 PPS 멤브레인 필터 수요가 연평균 6~8% 성장을 예고하는 것은 ==슬러리 계면의 극미세 제어 실패가 곧 수율 폭락을 의미하기 때문==입니다.",
+     "화학적 반응 속도론 관점에서 CMP 공정은 슬러리 내 산화제·계면활성제와 표면 금속 간의 부동태 피막 형성 속도, 그리고 연마 입자에 의한 기계적 탈락 속도가 정확한 동적 평형을 이뤄야 합니다. 슬러리 입자의 응집이나 기계적 마모 불균일은 단 수 나노미터 크기의 마이크로 스크래치를 유발하여 후속 배선 형성 시 치명적인 단락을 초래합니다. 결국 거시적 반도체 투자 사이클의 수혜가 지속되려면 콜로이드 안정성과 화학적 선택비가 담보된 고기능성 슬러리 제형 확보가 필수적입니다.",
+     "만약 거시 경제의 설비투자 집행 지연이나 차세대 패키징 노드의 양산 도입 시점 지연으로 인해 단위 웨이퍼당 CMP 스텝 수가 예상보다 줄어든다면 소재 기업의 가동률 기반 수익성은 하방 압력을 받을 수 있습니다. 또한 입자 제거 효율 향상 대신 무입자 연마나 대체 평탄화 기술의 적용 속도가 비약적으로 빨라질 경우 기존 화학적 슬러리 비즈니스 모델의 전제가 흔들릴 확률도 배제할 수 없습니다."
+    ],
+    "pull_quote": "장비 주문의 변동 속에서도 수직 적층이 강제하는 평탄화 소모품의 절대적 필요성은 줄어들지 않는다.",
+    "watch": [
+     "후지필름의 미국 신규 소재 공장 가동에 따른 현지 공급망 재편 추이",
+     "반도체 정밀 여과용 PPS 필터 시장의 6~8% 성장률 달성 여부",
+     "국내 CMP 패드 및 슬러리 공급망 내 밸류에이션 리레이팅 지속성"
+    ]
+   }
+  },
+  "industry_needs": [
+   {
+    "need": "무입자 CMP 기술 확보",
+    "pain": "미세 연마입자로 인한 웨이퍼 표면 스크래치와 결함 통제의 한계",
+    "refs": [
+     3
+    ]
+   },
+   {
+    "need": "텅스텐 CMP 디싱 억제",
+    "pain": "첨단 로직 및 3D 낸드 콘택 플러그 연마 시 과도한 침식 발생",
+    "refs": [
+     7
+    ]
+   },
+   {
+    "need": "슬러리 정밀 여과 필터",
+    "pain": "미세 응집 입자 미검출로 인한 킬러 디펙트 및 공정 잔류물 문제",
+    "refs": [
+     1
+    ]
+   }
+  ],
+  "cmp_tech": [
+   {
+    "tag": "무입자 CMP",
+    "title": "스크래치 제로화를 위한 **무입자 연마(Abrasive-Free)** 공정 기술",
+    "lede": "물리적 연마 입자를 배제하고 순수 전기화학적 부동태층 형성 및 제거를 통해 극저결함 평탄화를 추구합니다.",
+    "points": [
+     {
+      "label": "배경",
+      "text": "첨단 노드에서 고형 연마 입자로 인한 마이크로 스크래치 결함 발생 심화"
+     },
+     {
+      "label": "핵심 기술",
+      "text": "기계적 연마재 없이 화학 반응과 패드 마찰로 부동태막을 제거하는 공정"
+     },
+     {
+      "label": "효과",
+      "text": "패턴 손상과 입자 잔류 결함의 원천적 차단 및 세정 공정 부하 경감"
+     },
+     {
+      "label": "시사점",
+      "text": "콜로이드 슬러리 중심 연마 메커니즘을 화학적 용해 반응 제어로 전환 필요"
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "0",
+      "label": "연마 입자 함유율"
+     }
+    ],
+    "refs": [
+     3
+    ],
+    "players": [
+     {
+      "name": "ChEmpower",
+      "role": "소재",
+      "activity": "차세대 칩 제조를 타깃으로 무입자 CMP 기술 개발 추진",
+      "refs": [
+       3
+      ]
+     },
+     {
+      "name": "케이씨텍",
+      "role": "장비",
+      "activity": "CMP 장비 및 기능성 슬러리 공급 역량 보유",
+      "refs": [
+       2
+      ]
+     }
+    ],
+    "longread": {
+     "title": "연마재의 종말인가, 화학적 경계면 제어의 극단인가",
+     "dek": "입자를 배제한 무입자 CMP는 결함을 줄이는 완벽한 대안으로 보이지만 제거율과 평탄화율 사이의 치열한 상충을 수반합니다.",
+     "paragraphs": [
+      "반도체 배선 선폭이 극미세화됨에 따라 슬러리 내 고형 입자가 가하는 기계적 응력은 취약한 박막과 로우케이(low-k) 유전체에 치명적인 손상을 입힙니다. ChEmpower가 제시한 무입자 CMP 기술은 고형 연마 입자를 완전히 배제함으로써 입자성 결함과 표면 스크래치를 근본적으로 억제하는 방향성을 지향합니다. 표면 돌출부의 기계적 긁어냄 대신 화학적 반응층의 선택적 전단 제거를 유도하는 구조입니다.",
+      "무입자 방식에서 제거 메커니즘은 화학적 산화 반응으로 형성된 부동태 피막이 패드의 아스페리티(asperity)와 접촉할 때 발생하는 마찰력에 전적으로 의존합니다. 기계적 지지체가 없으므로 돌출부에서의 접촉 압력 집중에 따른 피막 탈락 속도와 오목부에서의 피막 보호 속도 간의 격차가 평탄화 효율을 결정짓습니다. 연마재가 없으면 패드 표면의 미세 거칠기 유지와 트라이볼로지 제어가 한층 더 민감한 변수로 부상합니다.",
+      "그러나 기계적 연마 작용이 배제되면 순수 화학적 활성화 에너지를 극복하기 위한 강력한 착화제와 산화제 조합이 요구되며, 이는 자칫 정적 식각(static etching)을 촉진해 ==배선 금속의 단면 침식과 부식을 유발할 위험==을 내포합니다. 화학적 반응층이 충분히 취약하지 않다면 실용적인 제거율을 확보하기 어렵고, 반대로 너무 반응성이 높으면 패턴 의존적 디싱(dishing) 제어가 무너지는 역학적 딜레마가 상존합니다.",
+      "만약 무입자 슬러리가 복잡한 다층 단차에서 기존 복합 슬러리 수준의 평탄화율(planarity efficiency)을 양산 속도 내에서 입증하지 못한다면, 이 기술은 전면적인 표준 공정으로 자리잡기보다는 극히 일부 민감한 계면 공정에 국한된 니치 기술에 머무를 가능성이 높습니다."
+     ],
+     "pull_quote": "입자를 없애 결함을 잡는 순간, 제거율과 화학적 부식이라는 두 개의 거대한 벽이 연구자를 시험한다.",
+     "watch": [
+      "ChEmpower 무입자 CMP의 파일럿 라인 적용 및 웨이퍼 연마 데이터 공개",
+      "고단차 패턴 구조에서의 국소 평탄화율(Planarization Efficiency) 검증",
+      "패드 마모에 따른 패드 수명 및 트라이볼로지 지속성 확보 여부"
+     ]
+    },
+    "diagram": {
+     "title": "무입자 CMP 화학적 반응층 전단 메커니즘",
+     "abrasive": "None (Abrasive-Free)",
+     "pad": "Polyurethane Pad",
+     "polish_stop_after": 0,
+     "layers": [
+      {
+       "name": "부동태화 반응층",
+       "material": "Cu",
+       "role": "표면 화학 반응층",
+       "thickness": 0.05,
+       "remove": true
+      },
+      {
+       "name": "금속 박막층",
+       "material": "Cu",
+       "role": "배선 충진재",
+       "thickness": 0.8,
+       "remove": false
+      },
+      {
+       "name": "확산 방지막",
+       "material": "TaN",
+       "role": "확산 장벽",
+       "thickness": 0.02,
+       "remove": false
+      },
+      {
+       "name": "층간 절연막",
+       "material": "SiO2",
+       "role": "유전체 지지층",
+       "thickness": 1.0,
+       "remove": false
+      }
+     ],
+     "caption": "연마 입자 없이 패드 마찰과 화학 반응으로 **부동태화 반응층**만을 선택 전단하는 구조"
+    }
+   },
+   {
+    "tag": "텅스텐 CMP",
+    "title": "첨단 콘택 플러그를 위한 **텅스텐 CMP** 공정 제어",
+    "lede": "수직 집적화로 급증한 텅스텐 플러그 공정에서 화학적 부식 제어와 디싱 최소화를 달성합니다.",
+    "points": [
+     {
+      "label": "배경",
+      "text": "3D 낸드 단수 증가 및 로직 접점 미세화로 텅스텐 연마 스텝과 품질 요구 증가"
+     },
+     {
+      "label": "핵심 기술",
+      "text": "강산성 산화 분위기에서 정밀 부동태막 형성과 연마제-계면 트라이볼로지 조율"
+     },
+     {
+      "label": "효과",
+      "text": "콘택 홀 내부의 금속 과식각 방지 및 층간 절연막 대비 평탄도 극대화"
+     },
+     {
+      "label": "시사점",
+      "text": "슬러리 내 산화제 농도와 슬러리 유량, 정밀 여과 필터링의 상호 연계 필수"
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "6–8% CAGR",
+      "label": "정밀 여과재 성장률"
+     }
+    ],
+    "refs": [
+     1,
+     7
+    ],
+    "players": [
+     {
+      "name": "후지필름",
+      "role": "소재",
+      "activity": "1,800만 달러를 투자하여 미국 내 반도체 소재 공장 증설 추진",
+      "refs": [
+       14
+      ]
+     },
+     {
+      "name": "케이씨텍",
+      "role": "슬러리",
+      "activity": "반도체 평탄화 공정용 기능성 슬러리 공급 및 연구 개발",
+      "refs": [
+       2
+      ]
+     }
+    ],
+    "longread": {
+     "title": "텅스텐 플러그 디싱이 가리키는 계면 산화 환원의 미세 균형",
+     "dek": "미세 콘택과 고종횡비 채널을 채우는 텅스텐 CMP는 화학적 에칭과 연마 마모의 정밀한 동기화를 요구합니다.",
+     "paragraphs": [
+      "수직 적층 메모리와 게이트 콘택 미세화에 따라 텅스텐 CMP의 중요성은 한층 높아지고 있습니다. 텅스텐 박막의 평탄화는 통상 산성 영역에서 과산화수소 등 강력한 산화제를 매개로 텅스텐 표면에 삼산화텅스텐(WO3) 또는 이산화텅스텐(WO2) 산화막을 형성한 뒤, 콜로이드 실리카 입자를 통해 이를 깎아내는 메커니즘을 취합니다.",
+      "이 과정에서 가장 치명적인 문제는 연마 종료 시점에 패턴 밀집 영역에서 금속 콘택 내부가 깊게 파이는 디싱과 절연막이 깎여나가는 에로전(erosion)입니다. 전기화학적 포텐셜 제어가 미흡하면 입자가 닿지 않는 리세스 영역까지 산화 반응과 착화 반응이 침투하여 정적 용해(static dissolution)를 촉진합니다. ==부동태막의 자기 제한적(self-limiting) 특성이 무너지면 단차 제어는 불가능==해집니다.",
+      "또한 강산성 환경에서 슬러리 내 실리카 입자의 정전기적 반발력 저하로 인한 젤화와 응집은 텅스텐 표면에 스크래치와 잔류물 오염을 유발합니다. PPS 필터와 같은 고기능성 멤브레인을 통한 정밀 여과 수요가 연평균 6~8% 성장하는 배경 역시 응집 입자를 차단해 화학적 산화 피막만 균일하게 기계적으로 제거하기 위함입니다. 공정 장비의 유량 제어와 필터 시스템, 슬러리 화학이 일체화되어 작동해야 합니다.",
+      "만약 루테늄(Ru)이나 몰리브덴(Mo)과 같은 차세대 저저항 금속이 텅스텐 배선 플러그를 예상보다 급격히 대체할 경우, 기존 산화 환원 시스템 기반의 텅스텐 CMP 슬러리 수요는 정점을 지나 급감할 위험성을 안고 있습니다."
+     ],
+     "pull_quote": "정적 용해를 억제하지 못하는 산화제는 연마 속도를 올리는 촉매가 아니라 배선을 파괴하는 독이다.",
+     "watch": [
+      "3D 낸드 고단화에 따른 텅스텐 슬러리 출하량 변화 추이",
+      "텅스텐 대체 금속(Mo, Ru) 연구 진행 상황 및 도입 시기",
+      "슬러리 여과용 멤브레인 필터의 교체 주기 및 여과 효율 표준화"
+     ]
+    },
+    "diagram": {
+     "title": "텅스텐 콘택 플러그 CMP 다층 단면",
+     "abrasive": "Colloidal Silica",
+     "pad": "Hard Polyurethane",
+     "polish_stop_after": 1,
+     "layers": [
+      {
+       "name": "텅스텐 잉여층",
+       "material": "W",
+       "role": "과잉 금속층",
+       "thickness": 0.4,
+       "remove": true
+      },
+      {
+       "name": "텅스텐 플러그",
+       "material": "W",
+       "host": "SiO2",
+       "pattern": "inlaid",
+       "dishing": true,
+       "role": "콘택 플러그",
+       "thickness": 0.6
+      },
+      {
+       "name": "장벽 금속층",
+       "material": "TaN",
+       "role": "접착 및 장벽",
+       "thickness": 0.02,
+       "remove": false
+      },
+      {
+       "name": "층간 절연막",
+       "material": "SiO2",
+       "role": "절연 매트릭스",
+       "thickness": 0.8,
+       "remove": false
+      },
+      {
+       "name": "실리콘 기판",
+       "material": "Si",
+       "role": "기판",
+       "thickness": 1.0,
+       "remove": false
+      }
+     ],
+     "caption": "산화 피막 형성과 기계적 전단을 통해 **텅스텐 플러그** 영역의 디싱을 억제하며 평탄화하는 구조"
+    }
+   }
+  ],
+  "papers": [
+   {
+    "toc": {
+     "problem": "동적 제거율 모델 부재",
+     "approach": "시간·공간 모델 통합",
+     "outcome": "통합 모델 프레임워크 수립",
+     "outcome_figure": "N/A"
+    },
+    "points": [
+     {
+      "label": "문제",
+      "text": "복잡해지는 소자 구조와 이종 재료계에서 시공간적 연마 거동 예측 곤란"
+     },
+     {
+      "label": "접근",
+      "text": "기존 모델의 가정과 한계를 비판적으로 평가하고 시공간 동역학을 통합"
+     },
+     {
+      "label": "결과",
+      "text": "공정 최적화를 위한 실행 가능한 통찰을 제공하는 통합 프레임워크 제시"
+     },
+     {
+      "label": "시사점",
+      "text": "경험적 레시피 설계를 탈피해 시간 의존적 마모와 단차 진화를 수식화 필요"
+     }
+    ],
+    "key_figures": [],
+    "review": {
+     "verdict": "CMP 모델링 연구의 시공간적 확장을 체계적으로 종합한 수준 높은 리뷰",
+     "strengths": [
+      "제거율의 시간적 변화와 표면 지형의 공간적 진화를 단일 프레임워크로 융합 시도",
+      "기존 모델들의 내재적 가정과 실제 반도체 공정 조건 간의 괴리를 비판적으로 분석"
+     ],
+     "limits": [
+      "다양한 첨가제가 포함된 복합 슬러리 화학 반응계에 대한 구체적 매개변수 부족",
+      "원자 단위의 계면 전기화학 반응과 거시적 패드 트라이볼로지 간 스케일 브리징 한계"
+     ],
+     "for_us": "우리 팀의 STI 및 메탈 슬러리 개발 시, 연마 시간 경과에 따른 입자 응집과 패드 마모를 변수로 하는 동적 제거율 함수를 정립해야 합니다. 특히 산화막-질화막 선택비 첨가제가 시간 경과에 따라 흡착 평형을 찾아가는 과정을 모델에 반영할 필요가 있습니다. 이를 위해 초기 5초와 후반 30초의 제거율 변화를 실시간 마찰 계수 데이터와 매핑하는 실험적 검증을 제안합니다."
+    },
+    "title": "Modeling the dynamics of material removal in chemical mechanical polishing: A review",
+    "journal": "Chinese Journal of Mechanical Engineering",
+    "year": "2026",
+    "doi": "10.1016/j.cjme.2025.100165",
+    "authors_list": [
+     "Ying Geng",
+     "Guoyan Sun",
+     "Sheng Wang",
+     "Qingliang Zhao"
+    ],
+    "corresponding_display": "Sheng Wang",
+    "corresponding_label": "Corresponding",
+    "affiliation": "Harbin Institute of Technology",
+    "cited_by": 5,
+    "openalex": "https://openalex.org/W7133652310",
+    "verified": true
+   },
+   {
+    "toc": {
+     "problem": "양자칩 인듐 패드 손상",
+     "approach": "연질 패드 기반 CMP",
+     "outcome": "스크래치·디싱 대폭 저감",
+     "outcome_figure": "Relatively Limited"
+    },
+    "points": [
+     {
+      "label": "문제",
+      "text": "극저온 3D 집적 양자 칩용 인듐 본드 패드의 연마 스크래치와 부식"
+     },
+     {
+      "label": "접근",
+      "text": "연질(Soft) CMP 패드를 적용하여 다마신 패턴 연마 특성 평가"
+     },
+     {
+      "label": "결과",
+      "text": "경질 패드 대비 높은 제거율과 깊은 스크래치 억제 및 디싱 저감 확인"
+     },
+     {
+      "label": "시사점",
+      "text": "초연질 금속 연마 시 패드 경도와 패턴 밀도 균일성이 공정 창을 결정"
+     }
+    ],
+    "key_figures": [],
+    "review": {
+     "verdict": "극저온 양자 컴퓨팅 3D 집적을 위한 초연성 인듐 연마의 실용적 해법을 제시",
+     "strengths": [
+      "경질 패드 대비 연질 패드가 연성 금속의 스크래치를 방지함을 실험적으로 증명",
+      "인듐 다마신 공정에서 다이 내 패턴 밀도 균일성이 잔류막 제거 시간에 미치는 영향 규명"
+     ],
+     "limits": [
+      "초록 내 구체적인 제거율 수치 및 표면 거칠기(Ra) 정량 수치 누락",
+      "언급된 인듐 표면 부식(corrosion) 현상에 대한 명확한 화학적 억제 메커니즘 미제시"
+     ],
+     "for_us": "초연성 신소재 금속의 평탄화 시 기계적 마찰 저감과 연질 계면의 역할이 입증되었으므로, 극미세 구리 배선이나 저경도 금속 연마용 슬러리 설계에 참조할 수 있습니다. 슬러리 내 유기 부식방지제와 윤활 첨가제를 설계할 때 패드의 압축률과 연계하여 스크래치를 방어하는 제형 평가 매트릭스를 구성해야 합니다. 우선 연질 패드 조건에서 킬레이팅제의 농도별 에칭 레이트와 부식 전위를 측정하는 테스트를 권장합니다."
+    },
+    "title": "Chemical mechanical polishing for indium bond pad damascene processing",
+    "journal": "Japanese Journal of Applied Physics",
+    "year": "2024",
+    "doi": "10.35848/1347-4065/ad2135",
+    "authors_list": [
+     "Karl Ceulemans",
+     "Ehsan Shafahian",
+     "Herbert Struyf",
+     "K. Devriendt",
+     "Steven Deckers",
+     "Nancy Heylen",
+     "Jaber Derakhshandeh"
+    ],
+    "corresponding_display": "Karl Ceulemans",
+    "corresponding_label": "Corresponding",
+    "affiliation": "IMEC",
+    "cited_by": 3,
+    "openalex": "https://openalex.org/W4391096724",
+    "verified": true
+   }
+  ],
+  "study": {
+   "why_it_matters": [
+    {
+     "label": "왜 STI인가",
+     "text": "소자 분리막 평탄화 실패 시 후속 게이트 패터닝 공정에서 브릿지 결함 발생"
+    },
+    {
+     "label": "선택비의 연결",
+     "text": "산화막은 신속히 깎고 질화막에서 급격히 멈춰야 디싱과 트렌치 손실을 방지"
+    }
+   ],
+   "concept": {
+    "title": "프레스턴 법칙의 화학적 확장과 고선택비 패시베이션 모델",
+    "equation": "RR = k_chem * P * V * [1 - theta_pass(C_add)]",
+    "equation_note": "k_chem은 화학 속도 상수, P는 연마 압력, V는 상대 속도, theta_pass는 질화막 표면 첨가제 피복률",
+    "points": [
+     {
+      "label": "의미",
+      "text": "화학적 첨가제가 질화막 표면에만 선택적으로 흡착 피복층을 형성하여 기계적 가공을 차단"
+     },
+     {
+      "label": "한계",
+      "text": "패턴 밀도가 높은 영역에서는 국소 압력 집중으로 패시베이션 피복층이 기계적으로 파괴될 수 있음"
+     },
+     {
+      "label": "확장",
+      "text": "초분자 호스트나 양친매성 고분자를 도입해 전단 응력 하에서도 보호 피막을 재생하는 동역학 부여"
+     }
+    ],
+    "curve": {
+     "title": "첨가제 농도에 따른 산화막 대 질화막 연마 속도 변화",
+     "shape": "threshold",
+     "x_label": "Passivation Additive Concentration (wt%)",
+     "y_label": "Removal Rate (nm/min)",
+     "regions": [
+      {
+       "from": 0.0,
+       "to": 0.2,
+       "label": "미포화 영역"
+      },
+      {
+       "from": 0.2,
+       "to": 0.6,
+       "label": "고선택비 최적영역"
+      },
+      {
+       "from": 0.6,
+       "to": 1.0,
+       "label": "산화막 저하영역"
+      }
+     ],
+     "marks": [
+      {
+       "at": 0.35,
+       "label": "선택비 변곡점"
+      }
+     ],
+     "caption": "첨가제 농도가 임계값에 도달하면 질화막 연마 속도가 급감하며 고선택비 창이 개방됨"
+    },
+    "diagram": null
+   },
+   "readings": [
+    {
+     "focus": "벌크와 차별화되는 나노 세리아 고유의 **표면 Ce3+/Ce4+ 산화 환원 촉매 특성** 분석",
+     "title": "Exploring the properties and applications of nanoceria: is there still plenty of room at the bottom?",
+     "journal": "Environmental Science Nano",
+     "year": "2014",
+     "doi": "10.1039/c4en00079j",
+     "authors_list": [
+      "Kenneth J. Reed",
+      "Alastair N. Cormack",
+      "Aniruddha Kulkarni",
+      "Mark Mayton",
+      "Dean C. Sayle",
+      "Fred Klaessig",
+      "Brad Stadler"
+     ],
+     "corresponding_display": "Kenneth J. Reed",
+     "corresponding_label": "Corresponding",
+     "affiliation": "",
+     "cited_by": 338,
+     "openalex": "https://openalex.org/W2073696676",
+     "verified": true,
+     "type": "Seminal",
+     "authors": "Kenneth J. Reed et al."
+    },
+    {
+     "focus": "다중 스케일 모델링과 기계학습 기반 **다공성·코어쉘 연마재 설계 패러다임** 파악",
+     "title": "Toward Intelligent Chemical Mechanical Polishing: Integrating Multiscale Modeling and Machine Learning",
+     "journal": "Materials",
+     "year": "2026",
+     "doi": "10.3390/ma19194205",
+     "authors_list": [
+      "Xin Wu",
+      "Quanzhou Yao"
+     ],
+     "corresponding_display": "Quanzhou Yao",
+     "corresponding_label": "Corresponding",
+     "affiliation": "Southern University of Science and Technology",
+     "cited_by": 1,
+     "openalex": "https://openalex.org/W7216161068",
+     "verified": true,
+     "type": "Review",
+     "authors": "Xin Wu et al."
+    },
+    {
+     "focus": "베타-사이클로덱스트린 **초분자 표면 기능화를 통한 산화막/질화막 선택비 제어** 메커니즘",
+     "title": "Supramolecular surface modification of ceria nanoparticles for enhanced chemical mechanical planarization performance in shallow trench isolation",
+     "journal": "Dalton Transactions",
+     "year": "2025",
+     "doi": "10.1039/d5dt01483b",
+     "authors_list": [
+      "Haining Zhang",
+      "Chenyan Zhao",
+      "Xueli Sun",
+      "Caiyan Xin",
+      "Fangwei Lu",
+      "Shuming Wu",
+      "Xin-Ping Qu",
+      "Song Wang",
+      "Simin Li",
+      "Hui Cun Shen",
+      "Fan Zhang"
+     ],
+     "corresponding_display": "Song Wang",
+     "corresponding_label": "Corresponding",
+     "affiliation": "University of Science and Technology of China",
+     "cited_by": 2,
+     "openalex": "https://openalex.org/W4413624292",
+     "verified": true,
+     "type": "Recent",
+     "authors": "Haining Zhang et al."
+    }
+   ],
+   "patents": [
+    {
+     "key_claim": "다양한 pH 조건에서 질화막 및 폴리실리콘 대비 산화막의 조절 가능한 고선택비 및 저디싱 슬러리 조성",
+     "number": "EP4413088A1",
+     "title": "Chemical mechanical planarization polishing for shallow trench isolation",
+     "assignee": "Versum Materials US, LLC",
+     "year": "2021",
+     "verified": true
+    },
+    {
+     "key_claim": "폴리비닐피롤리돈(PVP)과 음이온성 콜로이드 실리카를 이용해 산화막 손상을 막고 질화막을 역선택 연마하는 산성 조성",
+     "number": "US10954411B2",
+     "title": "Chemical mechanical polishing composition and method of polishing silicon …",
+     "assignee": "Rohm And Haas Electronic Materials Cmp Holdings",
+     "year": "2019",
+     "verified": true
+    }
+   ],
+   "plan": [
+    {
+     "time": "08:30",
+     "minutes": 25,
+     "task": "R3 논문을 정독하며 베타-사이클로덱스트린 초분자 개질이 세리아 입자 제타 전위와 흡착 평형에 미치는 데이터 추출"
+    },
+    {
+     "time": "09:00",
+     "minutes": 25,
+     "task": "특허 T1과 T2의 청구 범위를 대조하여 산성/염기성 조건별 고선택비 유기 패시베이션 화합물 골격 분류"
+    },
+    {
+     "time": "09:30",
+     "minutes": 20,
+     "task": "도출된 흡착 파라미터를 당사 세리아 슬러리 제형의 첨가제 농도 설계 범위에 매핑"
+    }
+   ],
+   "self_check": [
+    {
+     "q": "STI CMP에서 세리아 입자가 실리카 입자 대비 SiO2 박막에 대해 압도적으로 높은 제거율을 나타내는 화학적 원리는 무엇인가?",
+     "a": "세리아 표면의 Ce-OH 기와 산화막 표면의 Si-OH 기 간의 화학적 수소결합 및 Ce-O-Si 결합 형성을 통한 직접적 화학 인발(chemical tooth) 메커니즘 때문입니다."
+    },
+    {
+     "q": "고선택비 슬러리에서 질화막 연마 속도를 선택적으로 억제하기 위해 유기 첨가제가 가져야 할 분자 구조적 특성은 무엇인가?",
+     "a": "질화막의 양전하 표면과 정전기적 또는 수소 결합으로 강하게 흡착할 수 있는 음이온성 기나 비이온성 친수기를 가지며 입자 접근을 물리적으로 차단하는 분자 사슬 구조를 가져야 합니다."
+    },
+    {
+     "q": "T2 특허와 같이 질화막을 산화막보다 빠르게 깎는 역선택비 슬러리를 설계할 때 핵심적인 계면 화학 원리는 무엇인가?",
+     "a": "PVP 등 고분자를 이용해 산화막 표면에는 보호 피막을 형성하여 마모를 차단하고, 산성 분위기에서 양전하를 띠는 질화막을 음이온성 기능화 실리카 입자로 선택 공격하는 원리입니다."
+    }
+   ],
+   "theme": "STI CMP와 고선택비 첨가제"
+  },
+  "news": [
+   {
+    "title": "PPS Films Market To 2035: Semiconductor Filtration Demand Supports 6–8% CAGR - News and Statistics",
+    "source": "IndexBox",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ2V3VkZEbHRpWXVsUTQ1UTZnS1Q1emNOc0FzOHlNM21idjAxRF9NbzFhdUlQeXZjQ18xM2hiS0ZfZWE4cnA2LWZHazYzS3NuUW91MmJXbXA5UGtlRUk4NlJNeG41VTgxTDJXY2VIUXlwdGNGY1NRZG1JREZtNkNNUXRycWk0NzkzUHdKMFdQd2RhOElpLXNPcThQaEtfQS1QM0lxMWpQbU12bnZIRnM2LQ?oc=5",
+    "date": "2026-11-28",
+    "lang": "en"
+   },
+   {
+    "title": "씽크풀 : 케이씨텍(281820)밀릴때마다 물량 모아둘 기회로 보이며 이후 전망 및 대응전략.",
+    "source": "ThinkPool",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14MHM5M0NKVklNQjA4SnNjT3dKbHlCZjJwa2U2SlBJM085UW5MY3hOZG5sbXVmcjQ3Y29tYVo3QzhwdHFOSk9ZbGROQU1xTkswYV9MZnk0b0VDekho?oc=5",
+    "date": "2026-11-28",
+    "lang": "ko"
+   },
+   {
+    "title": "ChEmpower targets next-gen chip making with abrasive-free CMP technology",
+    "source": "Electronic Products & Technology",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNDVvWnBSZ1dNYVZzLWVrLWI2ODRkaGlVc2dmT1NpNENyV19jZDV0N1hhQjZGa1BobEFUNE9VbEZTVG5ObW95aHFDVnlYZ2l0SjNCN0paVWtWVnVvQTJhbG5rSmQ5c1VKdHhKWkkwdE93VHRaTUlFeTB3U3RNN3dxQldTek91Q2k4UEdMc1JiLWN1V2xjcy1B?oc=5",
+    "date": "2026-11-27",
+    "lang": "en"
+   },
+   {
+    "title": "반올림, 삼성 반도체 공정 노동자 산업보건 문제 심각 주장",
+    "source": "안전신문",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hWnpacURjYzRNOGtNdjJsVW5aQTE1SDhNSWZpNlNETm82eWlXYUIyNUlzNnNVTHhERzAyRTc1VHV3YzBUTDlZLTFOWEZDRGNQOVIzMlJvZEI4dlJmTXkyRkxHRDFIRXJVZzdYUi1CZG8?oc=5",
+    "date": "2026-11-27",
+    "lang": "ko"
+   },
+   {
+    "title": "에이머슬리, CES 2027서 반도체 공정제어 AI 'Amfibian' 공개... \"장비 변경 없이 고도화\" |",
+    "source": "에이빙",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pQXFPaEJCcTNrbkNvX3Zaak5BWGpWcklPaldoVkhjRTJTUW9QVnJ0VVc2enNodjRGVWozT1RBZFYtZjctb3l5UFpBQUpVdXJZZkxFdXJaVUV6OVU4RXZodnIybzAxOWhZZTI4?oc=5",
+    "date": "2026-11-27",
+    "lang": "ko"
+   },
+   {
+    "title": "CMP Polishing Pads Market in South Korea: Size, Trends and Forecast to 2035",
+    "source": "IndexBox",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSzN2RzFxUlhjQkMwamZkT1NZcldaZFUxdEdUbjBGNzJqQ0dPM0ZSd2ZUUWRwdC1ZT2hUYWRtdXBYTEo4Vkg5dnkta0ZIZjhwN0tWYTNGMDdiS1Eyd2VBTDJYYjRzSlJ2cXFoS3FWaW9ZaENvakcwczhEN2lrUGN5MDJGZlRraW03NFlvU1NyQ0tma3JBODJ3WE9DdzNaVDFHWXo1c1J3VkF0eWpwWVJiVw?oc=5",
+    "date": "2026-11-26",
+    "lang": "en"
+   },
+   {
+    "title": "Analysis of the Tungsten Chemical Mechanical Planarization",
+    "source": "openPR.com",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSHhxelBJNzRGZXlZcE16TGNBQTJVYWE2NTRrcGtyUFNUSEwtLXBwSmFXY2hGTm82dGRBdnRDQ2ExaHRuYWpkREdvdDA1TzdoTElTUktJam1WejA2RnNDc3BvTEg3NXlsMENMeDRnRzlDN003MTdKZkFHbElIWEpyMVpicHhDN3FSQmlhaWtvVkY5SHJDWGRwdHFn?oc=5",
+    "date": "2026-11-26",
+    "lang": "en"
+   },
+   {
+    "title": "Samsung Display recruits semiconductor glass substrate talent, signaling push into new business",
+    "source": "헤럴드경제",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oN25lb0lYRW0xSUE3bUE1eUdHbFloZTZyQVMtR3N3TTgwRTEyMjVFSkZqQi1WRmFvU1FTN19jaE9KY2lRTTlnV1FMVVZYbzNybWZsS1BZVQ?oc=5",
+    "date": "2026-11-26",
+    "lang": "en"
+   },
+   {
+    "title": "\"아들에게 '빨리 낫고 제주도 가자' 약속했는데\"…삼성 반도체 노동자 유족, 산재신청",
+    "source": "프레시안",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90TXU4dUdTczQ1bXMtdjRMMmxYN1FodUdJbzY4d3NYY3B2RW1FV3FEVm5xQzNfVUtnc2lJeTBKSXlhX01CQ2NxU3lCeGZyNzZmRXEwT21QaXJSYVBpV0xsR3lDdk1hSGJHTnpUdFZhcF9jbG9sMkFqQ2MxOFMyZkE?oc=5",
+    "date": "2026-11-26",
+    "lang": "ko"
+   },
+   {
+    "title": "Chip Industry Technical Paper Roundup: Nov. 25",
+    "source": "Semiconductor Engineering",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ1lZRWUyc3NPTG5KYi0tX1NJMWY2djdneGtHNWlNeVN3RTQwem5rNUtxMXpZQ0s4NzVsSnpGWnNTNG5DU2pmRWFxVnoxa0lHb01Pa3hrRWhyM0xaR2pPbmE5aUJsSEdxc2xkakRhRXpMdWlGTmV4aHNxeDMxRWhUeA?oc=5",
+    "date": "2026-11-25",
+    "lang": "en"
+   },
+   {
+    "title": "Small beer",
+    "source": "Bits&Chips",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DUFV5RHhqamU2YjRHNzhxWTFMaGJaU1VOTnQyWXBSTDNrbnozTllYZFBLUWVNck1XZjhMd0E4RDYyUXpTUjFwY0F6UTV1Sm1kbFctNA?oc=5",
+    "date": "2026-11-25",
+    "lang": "en"
+   },
+   {
+    "title": "'진단 한 달만에 사망'... 삼성과의 싸움에 나선 이유",
+    "source": "OhmyNews",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HQVRrQ3Z1TUQ5UDl2dmdISG1KVTR3dmJ6UG1fOXBpZWJnTmlxTEtIR2VfM2N0bHM4aUJ0VE9DV25FVkEyVEVwNXBLeWtyVTJJRkUzQlhuNlBZajVYUThVUm1mdU93cGJwUEZ5SmhJUnA5c1l5?oc=5",
+    "date": "2026-11-25",
+    "lang": "ko"
+   },
+   {
+    "title": "삼성전자 반도체 하청노동자 사망... 반올림 \"혈액암 사망 반복, 진상규명해야\"",
+    "source": "한국일보",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnZ01sMnlFWm10dERjdDgwS21jUEdxQ0JRWWxfTmotZnFiQXhfSTNDWW5hc3JsWXNBV2c1V3pIQ2tieU9UV3poT3k2Mm5taDBodG5FYXVXa3RZN0QyR3hnajUwMjREQmh6aHBuVEhn?oc=5",
+    "date": "2026-11-25",
+    "lang": "ko"
+   },
+   {
+    "title": "Fujifilm invests $18 million to expand US semiconductor materials production",
+    "source": "Indian Chemical News",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR05sQWpWeWFvYXJBMi15Zzc0OTIyWUZiNUt4MXNNU0xJdjVJSVhjcm9mejZiUkVRd1lqOUZWaGcydVFuSUp3bUFWZ20tVFFORUxYZ1hnRnBFSGxLSENlVjN6WHRQaGo3R0hkOGpFU0VjNjVPRTRMQzNGRml0YVczLVBPdWRvWXV5d2xrbzYzbWJ6SExxMnpWbll3WmJ2LVdDM0JJSXhNY0FURndtTE5zOTF1Zml0ZHlNNzY4MWJrNy1OemVva294N3J30gHQAUFVX3lxTFBpZG9pa2paRzFyWHJ5aW41Q0pSNU44d1gwX3FFZ3ZjdC0yQlN3SlNkRzY5SHgyRElqZ0ZoTHUyNEx1dUFZeU9SeWM0X3UtQmZEZHFXU1h3TmRIQ2t4WVZvWGs4LVlrd0s2UGFIenZjNk9WamxIdnR4X0FiQWVENmhEQnN5amtfNFdTR0JjdEM2UW9SMEhqWGd5TTFXMGZRZ0VNWEdGT1BVN2xrcTNHcEJIc1NYZlJCcHFiRnN0cGd2M0FnM1dkVHZFczVMWXFVNjU?oc=5",
+    "date": "2026-11-24",
+    "lang": "en"
+   },
+   {
+    "title": "올해 신규 인수 ‘0건’…바이아웃 명가 한앤코의 변신",
+    "source": "마켓인",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nUU1KcFlkSWlrd09GRUgwTTVfNTY2dzl3YllNZ21lcnZyaDlBQ3UtdnRQMHM3SV85b0dUT1pxTkYxNVplQlVJZzBVUFROeHFqdWFockx0OG5yeS1tVk5waDFNT0JFNkhtYmtGdGhGOEIxdw?oc=5",
+    "date": "2026-11-24",
+    "lang": "ko"
+   },
+   {
+    "title": "송하윤 부회장, 모나미 주식 3만3499주 ↑…지분율 5.59%",
+    "source": "데이터투자",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1aV25mSjFHQl9nNVphZjFmdy1vTE12bVNBQXpjREVtQlAydWd4VERYZVFZQml0STJEZGpfVEtoUnRwZi0tTWxjRktkWjVwWTZINGJZOUllZEhQbm04Rlc0LUVCaEl6TjJ5ak9SSmlYdWFCRm8?oc=5",
+    "date": "2026-11-24",
+    "lang": "ko"
+   },
+   {
+    "title": "김귀자 부사장, 유나이티드제약 주식 5115주 ↑…지분율 0.37%",
+    "source": "데이터투자",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGZXQzWTFIRm9kZUswQ3owUE5sQUdQdF84SjVNN05sVUNFdGJlZzM1ZElpaS0zM3p6VWdKbDZicUMyYldvdndpRHd5X3d6T241enQ1RDF5NWVtR0tDSk5Wenh5ekdRRF9XcXlEdlAwc3JXQkU?oc=5",
+    "date": "2026-11-24",
+    "lang": "ko"
+   },
+   {
+    "title": "케이바이오테크1호신기술사업투자조합, 드림인사이트 주식 389만4839주 ↑…지분율 23.18%",
+    "source": "데이터투자",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hRzRaNnNDUVlOM3NhSHlrSEE3b055Q1VYNC0wN2hkQlF3MDFNSmRjV2F5UTE3dXRKNEg1cV9fWXU4bTNlaDltUzBhR3A0cEFVSjNBaFd0M3gyQXJFMDZMamc5WGh1djZrYmpBa0xpZjZHeEk?oc=5",
+    "date": "2026-11-24",
+    "lang": "ko"
+   },
+   {
+    "title": "김영운 부사장, 에이치엔에스하이텍 주식 500주 ↑…지분율 0.03%",
+    "source": "데이터투자",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5IX2J4REVzQnRsZ0UxRHRwc2tWcTZDR0J2QlY5QUFpcXE5QlBLYTdWQ3QtbU5RUVZyXzkySEN6YkRDXzMxNHZZV19SeUhmbktUUWNxaG5lbWZOa2hrZG91ZWNydDdNOHEtdTlyWUE5S2JYWU0?oc=5",
+    "date": "2026-11-24",
+    "lang": "ko"
+   },
+   {
+    "title": "네오리진, 회계장부 열람등사 가처분 소송 원고 취하로 종결",
+    "source": "데이터투자",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52OWtJTC1TMFdjSmFGUmxGNm9qbGFNZ3c4X2JkLWY1TEsyZHdqOVhhRDM0aDBTTFBWd3B4RFdzUnJ5ZTZzTEtNV1JrM3ZCNXFzU2E4ODk3dzJvQUdjSGhTRnYySHU1MWg3bi1VQ3RzS2xrOUk?oc=5",
+    "date": "2026-11-24",
+    "lang": "ko"
+   },
+   {
+    "title": "\"가끔 내가 '무인 편의점 알바인가' 해요\" 반도체 장비 '파수꾼' 비정규직 PM",
+    "source": "프레시안",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BQ2dyYldObFBqMTdBNjhlQXVBMFFEZ3JCampzOGFGaE04QVVXam1KdlRkRFdmWV80aFdPUWNmS2lwR0ZBWVB1aFVONERZcXlMcUhCMlMtUEp1MUJLMzZ3UFNleTBRUUxVa3F6Q2twZEZ4QVBiTUNPQnhKQQ?oc=5",
+    "date": "2026-11-18",
+    "lang": "ko"
+   },
+   {
+    "title": "김민석 대표이사, 오스템 주식 70만주 ↑…지분율 6.87%",
+    "source": "데이터투자",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1md2xCU29OdGdvUjl4aDlQUHRZMm5QbVhlNGlTeXVfdl85ZVYyWmh6dVFYbVU3Z0JLdUE5ZVgzeXhfS0E4NWg4YzZ4OVF0WHVUWkpvTkhWS2lJU2lVNUhOUHFMNER6eC1sTWRtYXI1TWVwQ2s?oc=5",
+    "date": "2026-11-17",
+    "lang": "ko"
+   },
+   {
+    "title": "몽고DB, 실시간 분석 기업 '파이어볼트' 인수…지능형 데이터 플랫폼에 통합",
+    "source": "데이터투자",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zQjRaOERJYzZZRkZlZUYtUW0xQ3ZlMHMybFVvOHZOVkNsSzhlRzEyVUZPMEw4dTRXZmQ5Rll6T3RjRUpjRTlhME5PN0REcUdrYThRMHJhcU9rLXpGWVM1RWl1bW5QUHVuVklkQTUzLUZ1bFk?oc=5",
+    "date": "2026-11-17",
+    "lang": "ko"
+   },
+   {
+    "title": "CMP·식각·패키징까지…반도체 소재주 매수 뜨거워질 조짐",
+    "source": "핀포인트뉴스",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10OTctNE96RVVyVFJxZlJHeFAxZUg0Rm9BdWk5T05FUWduNWJMQTR3YnE5bEVWaGp0UXlmeUxTRDNTd1RYNUozbWRmZEpNQS1MOGx2VWZfUnNfSXhnT055dnZ0eXRhV2lrNGxNRHJhNmg0dmPSAXdBVV95cUxPdFR2UzI5MENFNFZQNFVJYm1ndm11VU5Uakt6Rjhrd3dkOVd4R3MyX0Jvc2JuQTFBY1N3bm5KRWtKaG83VTlydDgxbDNLMElOX3VUSWZGbHA1LUhxTUJUVDkzOXRITnllbEVGblhHVDN6bFhteGFMMA?oc=5",
+    "date": "2026-11-17",
+    "lang": "ko"
+   }
+  ]
+ }
+}
