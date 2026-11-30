@@ -1,0 +1,644 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T11:10+09:00",
+ "summary": "결함 제어와 계면 화학이 가르는 연마의 한계",
+ "theme": "Cu CMP: 산화제·착화제·부식억제제",
+ "day": 5,
+ "total_days": 22,
+ "rows": [
+  {
+   "name": "TSMC",
+   "code": "TSM",
+   "price": 353.3399963378906,
+   "chg": 3.2131799140241175,
+   "cap": 1832.588279808,
+   "cur": "$"
+  },
+  {
+   "name": "ASML",
+   "code": "ASML",
+   "price": 1325.8199462890625,
+   "chg": 1.7450955429645678,
+   "cap": 510.99451392,
+   "cur": "$"
+  },
+  {
+   "name": "Intel",
+   "code": "INTC",
+   "price": 57.400001525878906,
+   "chg": 5.379108205457755,
+   "cap": 305.080991744,
+   "cur": "$"
+  },
+  {
+   "name": "SK Hynix",
+   "code": "000660",
+   "price": 1181000.0,
+   "chg": 6.396396396396396,
+   "cap": 832809.660841984,
+   "cur": "₩"
+  },
+  {
+   "name": "Samsung",
+   "code": "005930",
+   "price": 185000.0,
+   "chg": 3.2942490228922394,
+   "cap": 1204706.516926464,
+   "cur": "₩"
+  },
+  {
+   "name": "AMAT",
+   "code": "AMAT",
+   "price": 322.0400085449219,
+   "chg": 3.489946694759289,
+   "cap": 255.570132992,
+   "cur": "$"
+  }
+ ],
+ "tocs": [
+  null,
+  null
+ ],
+ "notices": [
+  "뉴스 검색 결과를 가져오지 못했습니다."
+ ],
+ "data": {
+  "edition_summary": "결함 제어와 계면 화학이 가르는 연마의 한계",
+  "market_insight": {
+   "headline": "메모리 랠리가 가린 계면 공정의 누적 부하",
+   "bullets": [
+    "**적층 경쟁의 본질** — 단수 증가와 TSV 공정 확장은 단위 웨이퍼당 CMP 통과 횟수를 선형적으로 늘림",
+    "**소모품 교체 주기** — 장비 capex 증설 지연 속에서도 단위 생산당 슬러리 투입 강도는 ==구조적 상승 국면=="
+   ],
+   "longread": {
+    "title": "반도체 주가 반등의 이면: 연마 공정의 누적 물리량에 주목할 때",
+    "dek": "장비 발주 주기보다 지속성이 긴 것은 공정 스텝 증가에 따른 단위 면적당 소모품 소모량입니다.",
+    "paragraphs": [
+     "SK하이닉스가 6.40%, 인텔이 5.38%, TSMC가 3.21% 상승하며 글로벌 반도체 가치사슬 전반에 걸쳐 탄탄한 매수세가 유입되었습니다. 시장은 이를 단순한 범용 메모리 수급 회복과 데이터센터용 가속기 수요의 연장선으로 해석하고 있습니다. 그러나 공정 엔지니어의 관점에서 이 숫자는 웨이퍼 한 장이 견뎌내야 하는 **기계화학적 누적 응력**의 폭증을 의미합니다. 고대역폭 메모리의 다층 적층과 어드밴스드 패키징 도입은 평탄화 단계를 단순 반복하는 수준을 넘어 박막 계면의 물성 불균일을 증폭시키고 있습니다.",
+     "식각과 증착 공정이 미세화될수록 기판의 글로벌 평탄도 요구 수준은 기하급수적으로 엄격해집니다. 통상 노광 장비의 초점 심도 여유가 축소되면 이전 단계에서 허용되던 수 나노미터 단위의 단차도 후속 수율을 무너뜨리는 치명적인 결함으로 전환됩니다. 이로 인해 CMP 공정은 단순한 재료 제거 장치가 아니라 패턴 전사 정밀도를 결정짓는 선행 조건으로 위상이 격상되었습니다. 연마율을 높이면서도 표면 스크래치와 잔류 결함을 억제해야 하는 상충 관계는 슬러리 배합 기술의 진입 장벽을 한층 높이고 있습니다.",
+     "웨이퍼 투입량의 회복세보다 선행하는 것은 공정 복잡도 증가에 따른 슬러리 소모율의 상승입니다. 소자 업체들이 수율 확보를 위해 CMP 단계의 연마 여유폭을 축소하면서 마이크로 스크래치 방지용 고선택비 연마제 수요가 급격히 늘고 있습니다. 결국 연마 입자의 표면 결함과 화학적 킬레이션 작용을 분자 수준에서 통제할 수 있는 소재 공급사만이 ==소모품 단가 협상력==을 유지할 수 있습니다.",
+     "이 분석이 무력화되는 반대 시나리오는 극단적인 패키징 단순화 기술의 출현이나 슬러리 없이 물리적 가공만으로 원자 층을 제어하는 완전 건식 연마 기술의 조기 상용화입니다. 고온 열처리나 플라즈마 기반 건식 평탄화 기술이 CMP 공정을 완전히 대체할 수 있는 경제성을 확보한다면, 화학 연마제 중심의 소재 밸류체인은 구조적 축소 압력을 받게 됩니다."
+    ],
+    "pull_quote": "장비 주문의 속도가 둔화할 때조차 웨이퍼 표면의 결함을 깎아내야 하는 슬러리의 연마 스텝은 줄어들지 않습니다.",
+    "watch": [
+     "선단 파운드리 공정 내 배선 연마 스텝 수 증가 추이",
+     "HBM 고단 적층 웨이퍼의 박리 및 스크래치 결함 수율",
+     "산화제 및 킬레이트제 공급망의 원가 변동성"
+    ]
+   }
+  },
+  "industry_needs": [
+   {
+    "need": "SiC 원자 단위 표면 평탄화",
+    "pain": "고경도 화합물 반도체의 느린 가공 속도와 기계적 결함",
+    "refs": []
+   },
+   {
+    "need": "산화세리아 표면 결함 제어",
+    "pain": "높은 제거율 추구 시 동반되는 마이크로 스크래치 발생",
+    "refs": []
+   },
+   {
+    "need": "Cu CMP 유기물 세정 간소화",
+    "pain": "복합 착화제 및 부식억제제 잔류물에 의한 후속 결함",
+    "refs": []
+   }
+  ],
+  "cmp_tech": [
+   {
+    "tag": "표면 화학",
+    "title": "산화세리아 표면 산소 빈자리와 **연마 반응성** 메커니즘",
+    "lede": "세리아 입자 표면의 Ce3+ 및 산소 공공 제어를 통해 실리카 박막의 화학적 결합 형성 및 연마 제거 효율을 극대화합니다.",
+    "points": [
+     {
+      "label": "배경",
+      "text": "실리카 평탄화 공정에서 입자 표면 반응성 편차로 인한 연마 편차"
+     },
+     {
+      "label": "핵심 기술",
+      "text": "Ce3+ 30% 비율의 (111) 결정면을 활용한 Si-O-Ce 강한 결합 형성"
+     },
+     {
+      "label": "효과",
+      "text": "오르토규산 단량체 분리가 아닌 규산염 사슬 단위 제거로 제거율 향상"
+     },
+     {
+      "label": "시사점",
+      "text": "기계적 마모 의존도를 낮추고 산·염기 반응성을 통한 저압 연마 구현"
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "30%",
+      "label": "Ce3+ 비율 ((111) 결정면)"
+     }
+    ],
+    "refs": [],
+    "players": [
+     {
+      "name": "케이씨텍",
+      "role": "슬러리",
+      "activity": "무기 나노 산화물 합성 및 분산 안정화 슬러리 개발",
+      "refs": []
+     },
+     {
+      "name": "Resonac",
+      "role": "소재",
+      "activity": "고순도 세리아 연마 입자 및 고선택비 세리아 슬러리 공급",
+      "refs": []
+     }
+    ],
+    "longread": {
+     "title": "원자 결함의 촉매 작용: 세리아-실리카 계면의 반응 경로 제어",
+     "dek": "입자 표면의 산소 빈자리는 단순한 격자 결함이 아니라 화학적 결합을 매개하는 활성 반응점입니다.",
+     "paragraphs": [
+      "세리아 입자를 활용한 실리카 연마의 본질은 기계적 절삭이 아닌 화학적 반응성에 기반합니다. 슬러리 내에서 산화세리아 입자가 실리카 표면과 접촉할 때, 표면에 존재하는 산소 빈자리(Oxygen Vacancy)와 **Ce3+ 이온**은 오르토규산 분자의 해리를 촉진합니다. 이 과정에서 형성되는 강력한 Si-O-Ce 공유 결합은 패드의 전단 응력이 전달될 때 실리카 표면의 원자 결합을 끊어내는 주된 견인선 역할을 수행합니다.",
+      "수산화된 세리아 표면에서는 산소 빈자리 형성이 용이해지며, 수산화기와 오르토규산 분자 사이의 치환 반응이 열역학적으로 유리한 경로를 따릅니다. 결함이 통제되지 않은 일반 표면이 고립된 단량체 형태의 규산염을 떼어내는 데 그치는 반면, 결함 밀도가 최적화된 표면은 규산염 사슬 단위를 한 번에 탈락시키는 거동을 보입니다. 이는 연마 압력을 과도하게 높이지 않고도 계면 반응 속도론을 통해 높은 재료 제거율을 확보할 수 있음을 규명합니다.",
+      "결과적으로 연마 슬러리의 성능 개선은 연마 입자의 결정면 제어와 표면 화학 상태의 안정적 유지에 달려 있습니다. 산성 및 염기성 활성 사이트가 공존하는 불완전 격자 구조를 슬러리 제조 단계에서 정밀하게 합성해내는 능력이 차세대 산화막 CMP의 수율을 가르는 ==원천 기술의 핵심==입니다.",
+      "그러나 이 기전은 입자 표면의 결함이 슬러리 보관 수명 동안 산화되거나 응집되어 활성을 잃지 않는다는 조건에서만 성립합니다. 장기 분산 안정성을 위해 투입되는 계면활성제나 완충액이 Ce3+ 활성 사이트를 과도하게 차폐할 경우, DFT 기반 예측치는 현장 슬러리에서 재현되지 않고 연마율 저하로 귀결될 수 있습니다."
+     ],
+     "pull_quote": "규산염 사슬을 단위체로 박리하는 메커니즘의 차이가 저압 연마에서도 높은 제거율을 담보합니다.",
+     "watch": [
+      "세리아 슬러리 내 Ce3+/Ce4+ 원자가 비율 유지 기술",
+      "합성 공정 배치별 결함 분율 재현성 확보",
+      "pH 변화에 따른 표면 하전 상태 및 반응 사이트 비활성화 정도"
+     ]
+    },
+    "diagram": {
+     "title": "세리아 결함 기반 산화막 CMP 계면",
+     "abrasive": "Defective Ceria (Ce3+)",
+     "pad": "Polyurethane Pad",
+     "polish_stop_after": 0,
+     "layers": [
+      {
+       "name": "Bulk SiO2",
+       "material": "SiO2",
+       "role": "연마대상막",
+       "thickness": 0.5,
+       "remove": true
+      },
+      {
+       "name": "SiN Stop",
+       "material": "SiN",
+       "role": "연마정지막",
+       "thickness": 0.1,
+       "remove": false
+      },
+      {
+       "name": "Si Substrate",
+       "material": "Si",
+       "role": "하부기판",
+       "thickness": 1.0,
+       "remove": false
+      }
+     ],
+     "caption": "산화세리아 표면의 **산소 빈자리**가 실리카와 결합하여 절연막을 사슬 단위로 제거하는 구조."
+    }
+   },
+   {
+    "tag": "화합물 반도체",
+    "title": "압전 촉매 작용을 융합한 SiC **무산화제 연마** 기술",
+    "lede": "정방정계 BaTiO3의 압전 특성을 활용하여 연마 압력과 마찰력만으로 SiC 표면을 원자 수준 평탄화합니다.",
+    "points": [
+     {
+      "label": "배경",
+      "text": "단단한 탄화규소 연마를 위한 과도한 화학 산화제 사용 및 폐수 처리 부담"
+     },
+     {
+      "label": "핵심 기술",
+      "text": "t-BaTiO3 입자가 연마 압력 하에서 활성산소종을 자체 생성하는 메커니즘"
+     },
+     {
+      "label": "효과",
+      "text": "단결정 4H-SiC 표면을 원자 수준 조도(0.120 nm)로 가공"
+     },
+     {
+      "label": "시사점",
+      "text": "외부 산화제 없이 기계적 전단 응력을 촉매 에너지로 전환하는 친환경 공정"
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "0.45 nm",
+      "label": "RS-SiC 표면 조도 Ra"
+     },
+     {
+      "value": "0.120 nm",
+      "label": "4H-SiC Si면 표면 조도 Ra"
+     },
+     {
+      "value": "0.157 nm",
+      "label": "4H-SiC C면 표면 조도 Ra"
+     }
+    ],
+    "refs": [],
+    "players": [
+     {
+      "name": "Wolfspeed",
+      "role": "소자",
+      "activity": "전력반도체용 탄화규소 웨이퍼 가공 및 에피택시 공정 운용",
+      "refs": []
+     },
+     {
+      "name": "Fujimi",
+      "role": "슬러리",
+      "activity": "화합물 반도체 고평탄화 정밀 슬러리 제품군 보유",
+      "refs": []
+     }
+    ],
+    "longread": {
+     "title": "응력의 에너지 전환: 압전 세라믹을 통한 화합물 반도체 연마",
+     "dek": "화학적 첨가제 대신 가공 압력 자체가 표면을 산화시키는 화학 에너지원으로 직접 전환됩니다.",
+     "paragraphs": [
+      "탄화규소(SiC)와 같은 고경도 3세대 반도체 기판은 공유결합 에너지가 높아 통상적인 CMP 방식으로는 제거 속도를 확보하기 어렵습니다. 지금까지 업계는 과황산염이나 과산화수소와 같은 강산화제를 다량 투입하여 표면을 강제 산화시킨 뒤 기계적으로 긁어내는 방식을 취해 왔습니다. 그러나 이러한 슬러리는 설비 부식을 유발하고 화학 폐수 처리에 막대한 부가 비용을 발생시키는 태생적 한계를 안고 있었습니다.",
+      "정방정계 티탄산바륨(t-BaTiO3)을 입자로 채택한 압전 연마(Piezo-CMP)는 발상의 전환을 보여줍니다. 연마 장비가 가하는 통상적인 압력과 마찰 전단력은 압전 입자 내부에 편극 전하를 유도하고, 이 전하가 물 분자를 분해하여 돌출부에 국소적으로 활성산화종을 생성합니다. 연질의 산화규소(SiO2) 층으로 변환된 돌출부는 동일한 BaTiO3 입자의 기계적 충돌에 의해 제거되면서 원자 수준의 평탄도를 얻게 됩니다.",
+      "이 기술은 외부 열원이나 자외선, 부식성 산화제를 전혀 공급하지 않고도 기판의 돌출부만을 ==선택적으로 연화==시키는 메커니즘을 제공합니다. 마찰 에너지를 직접 산화 에너지로 변환함으로써 환경 유해성을 배제하고 연마 균일도를 획기적으로 개선할 수 있는 기술적 경로가 열린 셈입니다.",
+      "다만 압전 촉매 연마가 대구경 웨이퍼 양산 라인에 진입하기 위해서는 입자의 피로도(fatigue) 한계가 명확히 규명되어야 합니다. 수백만 회의 기계적 충격 사이클 속에서 정방정계 입자의 결정 격자가 비가역적으로 붕괴하거나 분쇄되어 압전 특성을 상실할 경우, 연마율이 급격히 저하되는 공정 불안정성이 야기될 수 있습니다."
+     ],
+     "pull_quote": "공정의 기계적 마찰력을 박막 산화 반응의 전기화학적 구동력으로 치환하는 구조입니다.",
+     "watch": [
+      "연마 순환 시 압전 입자의 결정구조 안정성 및 파쇄율",
+      "8인치 SiC 웨이퍼 전면에서의 국소 산화 균일도",
+      "폐슬러리 재활용 공정 내 압전 특성 유지 여부"
+     ]
+    },
+    "diagram": {
+     "title": "SiC 압전 촉매 평탄화 공정",
+     "abrasive": "t-BaTiO3 (Tetragonal)",
+     "pad": "Hard Polyurethane Pad",
+     "polish_stop_after": 0,
+     "layers": [
+      {
+       "name": "Oxidized SiC",
+       "material": "SiO2",
+       "role": "연질산화층",
+       "thickness": 0.05,
+       "remove": true
+      },
+      {
+       "name": "4H-SiC Sub",
+       "material": "Si",
+       "role": "단결정기판",
+       "thickness": 0.35,
+       "remove": false
+      }
+     ],
+     "caption": "압력과 전단력으로 유도된 압전 활성종이 SiC 돌출부를 **연질 산화층**으로 전환 후 제거."
+    }
+   }
+  ],
+  "papers": [
+   {
+    "toc": {
+     "problem": "세리아 표면 원자 결함의 연마 기전 불명",
+     "approach": "DFT 및 반응성 ReaxFF 분자동역학 시뮬레이션",
+     "outcome": "산소 결함이 규산염 사슬 단위 탈락 유도",
+     "outcome_figure": "30% Ce3+"
+    },
+    "points": [
+     {
+      "label": "문제",
+      "text": "실리카 CMP에서 세리아 입자 표면의 점결함이 연마 반응성에 미치는 영향 미규명"
+     },
+     {
+      "label": "접근",
+      "text": "DFT 계산 및 새로운 ReaxFF 역장을 활용한 건식·습식 계면 반응 모사"
+     },
+     {
+      "label": "결과",
+      "text": "Ce3+ 30% 조건의 (111) 면에서 Si-O-Ce 결합 촉진 및 사슬형 분리 확인"
+     },
+     {
+      "label": "시사점",
+      "text": "원자 결함 제어를 통해 고제거율과 저스크래치 특성을 양립시킬 가능성 제시"
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "30%",
+      "label": "Ce3+ 이온 분율 ((111) 결정면)"
+     }
+    ],
+    "review": {
+     "verdict": "원자 결함과 박막 탈락 메커니즘을 분자 수준에서 연결한 수작",
+     "strengths": [
+      "ReaxFF 시뮬레이션에 DFT 계산 결과를 정밀하게 교정하여 화학적 결합 신뢰성 확보",
+      "단량체 오르토규산 탈착이 아닌 규산염 사슬 단위 제거라는 새로운 동역학적 경로 규명"
+     ],
+     "limits": [
+      "실제 슬러리 내에 공존하는 계면활성제나 유기 분산제의 입자 표면 흡착 효과 미반영",
+      "용액 내 pH 및 이온 강도에 따른 결함 사이트의 화학적 가수분해 속도론적 거동 결여"
+     ],
+     "for_us": "세리아 합성 공정에서 소성 분위기 조절을 통해 표면 Ce3+ 농도를 30% 수준으로 표적화한 실험군을 제작해야 합니다. 이후 실리카 연마 테스트를 진행하여 연마 압력 저감 시에도 규산염 사슬 탈락 메커니즘에 의한 연마율 유지가 실제로 발생하는지 평가합니다. 특히 표면 산소 빈자리가 장기 분산 상태에서 보존되는지 분광학적 분석을 선행할 필요가 있습니다."
+    },
+    "title": "Impact of Atomic Defects on Ceria Surfaces on Chemical Mechanical Polishing of Silica Glass Surfaces",
+    "journal": "Langmuir",
+    "year": "2024",
+    "doi": "10.1021/acs.langmuir.3c03557",
+    "authors_list": [
+     "Mirko Di Biase",
+     "Luca Brugnoli",
+     "Katsuaki Miyatani",
+     "Masatoshi Akaji",
+     "Takumi Yoshida",
+     "Shingo Urata",
+     "Alfonso Pedone"
+    ],
+    "corresponding_display": "Alfonso Pedone",
+    "corresponding_label": "Corresponding",
+    "affiliation": "University of Modena and Reggio Emilia",
+    "cited_by": 42,
+    "openalex": "https://openalex.org/W4392972385",
+    "verified": true
+   },
+   {
+    "toc": {
+     "problem": "SiC 연마의 산화제 의존성 및 표면 결함",
+     "approach": "정방정계 BaTiO3의 압전 촉매 작용 CMP 적용",
+     "outcome": "무산화제 조건에서 원자 평탄화 달성",
+     "outcome_figure": "Ra 0.120 nm"
+    },
+    "points": [
+     {
+      "label": "문제",
+      "text": "기존 SiC CMP 공정의 독성 산화제 과다 사용 및 느린 가공 속도"
+     },
+     {
+      "label": "접근",
+      "text": "기계적 마찰 에너지를 활성산소 생성으로 전환하는 t-BaTiO3 단일 입자 시스템 도입"
+     },
+     {
+      "label": "결과",
+      "text": "4H-SiC 단결정 표면 조도 Si면 0.120 nm, C면 0.157 nm 달성"
+     },
+     {
+      "label": "시사점",
+      "text": "외부 화학물질 주입 없이 마찰역학 자체를 화학반응 동력원으로 재정의"
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "0.45 nm",
+      "label": "반응소결 SiC 표면 조도 Ra"
+     },
+     {
+      "value": "0.120 nm",
+      "label": "4H-SiC Si면 표면 조도 Ra"
+     },
+     {
+      "value": "0.157 nm",
+      "label": "4H-SiC C면 표면 조도 Ra"
+     }
+    ],
+    "review": {
+     "verdict": "마찰력을 화학 에너지로 직접 전환한 독창적 발상의 친환경 CMP 연구",
+     "strengths": [
+      "추가 산화제 및 외부 전원 투입을 완전히 배제하여 슬러리 원가 및 환경적 한계 극복",
+      "DFT 및 분자 시뮬레이션으로 압전 산화종 형성과 기계적 연마의 연속적 상호작용 검증"
+     ],
+     "limits": [
+      "연마 공정 장기화에 따른 BaTiO3 입자의 압전 피로 현상과 파쇄 저항성 데이터 부족",
+      "대구경 웨이퍼 가공 시 요구되는 실용적 수준의 절대 재료 제거율(MRR) 지표 미제시"
+     ],
+     "for_us": "당사 슬러리 배합 연구에서 t-BaTiO3 입자를 소량 도입하여 기계적 가공 에너지가 산화 촉매로 기능하는지 파일럿 테스트를 구성해볼 가치가 있습니다. 산화제 농도를 절반 이하로 줄인 조건에서 SiC 기판의 표면 조도 변화를 측정해야 합니다. 단, 고경도 입자의 장비 내 펌프 라인 마모성을 동시에 모니터링해야 합니다."
+    },
+    "title": "Piezocatalysis for Chemical–Mechanical Polishing of SiC: Dual Roles of t‐BaTiO3 as a Piezocatalyst and an Abrasive",
+    "journal": "Small",
+    "year": "2023",
+    "doi": "10.1002/smll.202310117",
+    "authors_list": [
+     "Tao Hu",
+     "Jinxi Feng",
+     "Wen Yan",
+     "Shuanghong Tian",
+     "Jingxiang Sun",
+     "Xiaosheng Liu",
+     "Di Wei",
+     "Ziming Wang",
+     "Yang Yu",
+     "Jason Chun‐Ho Lam",
+     "Shaorong Liu",
+     "Zhong Lin Wang",
+     "Ya Xiong"
+    ],
+    "corresponding_display": "Jinxi Feng",
+    "corresponding_label": "Corresponding",
+    "affiliation": "Sun Yat-sen University",
+    "cited_by": 35,
+    "openalex": "https://openalex.org/W4390410464",
+    "verified": true
+   }
+  ],
+  "study": {
+   "why_it_matters": [
+    {
+     "label": "왜 구리인가",
+     "text": "미세 배선 공정에서 비저항 상승을 막기 위한 필수 배선 재료"
+    },
+    {
+     "label": "공정의 딜레마",
+     "text": "Cu의 높은 연성으로 인한 스크래치와 과부식 디싱 취약성"
+    },
+    {
+     "label": "약액 삼총사",
+     "text": "산화제, 착화제, 부식억제제의 계면 동역학적 균형이 수율 결정"
+    }
+   ],
+   "concept": {
+    "title": "동적 패시베이션 및 화학-기계적 평형 (Modified Kaufman Model)",
+    "equation": "MRR = k_chem * [Complexing Agent] / (1 + K_inh * [BTA]) + k_mech * P * V * [Oxidant]",
+    "equation_note": "산화 피막 형성 속도, 킬레이트화 용해 속도, 억제제 흡착 피복률의 경쟁에 의해 순수 연마 속도가 결정됨",
+    "points": [
+     {
+      "label": "산화제의 역할",
+      "text": "금속 구리를 산화물(Cu2O/CuO)로 전환시켜 과도한 소성 변형 억제"
+     },
+     {
+      "label": "착화제의 역할",
+      "text": "산화 피막을 수용성 착이온으로 전환하여 기계적 탈락을 유도"
+     },
+     {
+      "label": "억제제의 역할",
+      "text": "오목부에 불용성 Cu-BTA 고분자 피막을 형성하여 정적 식각 방지"
+     }
+    ],
+    "curve": {
+     "title": "BTA 농도에 따른 구리 제거율 및 단차 완화 거동",
+     "shape": "decreasing",
+     "x_label": "부식억제제(BTA) 농도 (wt%)",
+     "y_label": "재료 제거율 (MRR, nm/min)",
+     "regions": [
+      {
+       "from": 0.0,
+       "to": 0.2,
+       "label": "과부식 위험 구역"
+      },
+      {
+       "from": 0.2,
+       "to": 0.6,
+       "label": "최적 평탄화 구역"
+      },
+      {
+       "from": 0.6,
+       "to": 1.0,
+       "label": "연마 정지 구역"
+      }
+     ],
+     "marks": [
+      {
+       "at": 0.4,
+       "label": "최적 공정 제어점"
+      }
+     ],
+     "caption": "BTA 흡착 농도가 임계값을 넘어서면 연마 피막의 전단 제거가 차단되어 연마율이 급감함."
+    },
+    "diagram": null
+   },
+   "readings": [
+    {
+     "focus": "화학적 흡착 및 포집 메커니즘을 **다공성 계면 물질 전달** 관점에서 비교 분석",
+     "title": "Carbon capture and storage (CCS): the way forward",
+     "journal": "Energy & Environmental Science",
+     "year": "2018",
+     "doi": "10.1039/c7ee02342a",
+     "authors_list": [
+      "Mai Bui",
+      "Claire S. Adjiman",
+      "André Bardow",
+      "Edward John Anthony",
+      "Andy Boston",
+      "Solomon Brown",
+      "Paul S. Fennell",
+      "Sabine Fuss",
+      "Amparo Galindo",
+      "Leigh A. Hackett",
+      "Jason P. Hallett",
+      "Howard J. Herzog",
+      "George Jackson",
+      "Jasmin Kemper",
+      "Samuel C. M. Krevor",
+      "Geoffrey C. Maitland",
+      "Michael Matuszewski",
+      "Ian S. Metcalfe",
+      "Camille Petit",
+      "Graeme Douglas Puxty",
+      "Jeffrey A. Reimer",
+      "David M. Reiner",
+      "Edward S. Rubin",
+      "Stuart Ashley Scott",
+      "Nilay Shah",
+      "Berend Smit",
+      "J. P. Martin Trusler",
+      "Paul A. Webley",
+      "Jennifer L. Wilcox",
+      "Niall Mac Dowell"
+     ],
+     "corresponding_display": "Niall Mac Dowell",
+     "corresponding_label": "Corresponding",
+     "affiliation": "Imperial College London",
+     "cited_by": 4998,
+     "openalex": "https://openalex.org/W2784350055",
+     "verified": true,
+     "type": "Seminal",
+     "authors": "Mai Bui et al."
+    },
+    {
+     "focus": "세리아의 산소 저장 용량(OSC)과 **표면 결함의 촉매 산화환원** 메커니즘 이해",
+     "title": "Fundamentals and Catalytic Applications of CeO 2 -Based Materials",
+     "journal": "Chemical Reviews",
+     "year": "2016",
+     "doi": "10.1021/acs.chemrev.5b00603",
+     "authors_list": [
+      "Tiziano Montini",
+      "Michele Melchionna",
+      "Matteo Monai",
+      "Paolo Fornasiero"
+     ],
+     "corresponding_display": "Paolo Fornasiero",
+     "corresponding_label": "Corresponding",
+     "affiliation": "University of Trieste",
+     "cited_by": 2988,
+     "openalex": "https://openalex.org/W2342691188",
+     "verified": true,
+     "type": "Review",
+     "authors": "Tiziano Montini et al."
+    },
+    {
+     "focus": "구연산 착화제와 H2O2 공존 시 **CeO2 광촉매 분해 속도(1.78 mmol/g/h)** 및 계면 반응성",
+     "title": "Nano-CeO2 for the Photocatalytic Degradation of the Complexing Agent Citric Acid in Cu Chemical Mechanical Polishing",
+     "journal": "Applied Sciences",
+     "year": "2024",
+     "doi": "10.3390/app14188285",
+     "authors_list": [
+      "Yihang Liu",
+      "Zongmao Lu",
+      "Jiajie Wang",
+      "Jinghui Lai",
+      "Ziyang Li",
+      "Chu Zhang",
+      "Yuhang Qi"
+     ],
+     "corresponding_display": "Yuhang Qi",
+     "corresponding_label": "Corresponding",
+     "affiliation": "Hebei University of Technology",
+     "cited_by": 3,
+     "openalex": "https://openalex.org/W4402577428",
+     "verified": true,
+     "type": "Recent",
+     "authors": "Yihang Liu et al."
+    }
+   ],
+   "patents": [
+    {
+     "key_claim": "산화제, 착화제, 억제제 및 계면활성제 복합 첨가를 통한 **다성분 슬러리 안정화** 및 슬러리 물성 제어 구조",
+     "number": "CN118256157A",
+     "title": "A chemical mechanical polishing liquid and its use",
+     "assignee": "安集微电子科技（上海）股份有限公司",
+     "year": "2022",
+     "verified": true
+    },
+    {
+     "key_claim": "2종 이상의 킬레이트제와 유기 4급 암모늄염을 결합한 **Cu 벌크 연마 조성물**의 식각 억제 청구 범위",
+     "number": "JP2020141137A5",
+     "title": "Patent JP2020141137A5",
+     "assignee": "",
+     "year": "2022",
+     "verified": true
+    }
+   ],
+   "plan": [
+    {
+     "time": "08:30",
+     "minutes": 20,
+     "task": "Kaufman 모델 기반 Cu 산화 피막 형성 및 착화 용해 속도론 수식 정리"
+    },
+    {
+     "time": "08:50",
+     "minutes": 25,
+     "task": "세리아 표면 Ce3+ 산소 결함 형성과 계면 흡착 반응에 관한 문헌(R2, P1) 비교 검토"
+    },
+    {
+     "time": "09:15",
+     "minutes": 15,
+     "task": "구연산 광촉매 분해 반응(R3) 및 안집(T1) 특허 청구항의 첨가제 구성 매핑"
+    }
+   ],
+   "self_check": [
+    {
+     "q": "Cu CMP 슬러리에서 산화제 과다 투입 시 연마율이 오히려 저하되는 현상의 물리화학적 이유는 무엇인가?",
+     "a": "산화제 농도가 임계치를 초과하면 기계적 전단력으로 박리할 수 있는 최적 두께를 넘어 단단하고 치밀한 패시베이션 산화막(CuO)이 급격히 성장하여 착화제의 침투 및 기계적 연마를 차단하기 때문입니다."
+    },
+    {
+     "q": "BTA(Benzotriazole) 피막이 패턴 밀도 차이에 따른 단차를 해소하는 작동 원리는 무엇인가?",
+     "a": "돌출부는 패드와의 직접적인 기계적 마찰로 Cu-BTA 불용성 피막이 지속적으로 파괴되어 산화 및 연마가 빠르게 진행되지만, 오목부는 패드가 닿지 않아 피막이 유지되어 정적 식각이 억제되기 때문입니다."
+    },
+    {
+     "q": "산화세리아 입자의 Ce3+ 농도 증가가 실리카 CMP 연마율 향상으로 이어지는 계면 반응론적 경로는?",
+     "a": "표면 Ce3+ 이온과 산소 공공 자리가 오르토규산의 수산화기 해리를 촉진하여 강한 Si-O-Ce 결합을 형성하고, 이를 통해 규산염을 단량체가 아닌 고분자 사슬 단위로 탈락시키기 때문입니다."
+    }
+   ],
+   "theme": "Cu CMP: 산화제·착화제·부식억제제"
+  },
+  "news": []
+ }
+}
