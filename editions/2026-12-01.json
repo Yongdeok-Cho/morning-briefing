@@ -1,0 +1,827 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T18:33+09:00",
+ "summary": "배리어 계면 제거 기구와 고선택비 슬러리 설계",
+ "theme": "배리어(Ta/TaN, Co, Ru) CMP",
+ "day": 6,
+ "total_days": 22,
+ "rows": [
+  {
+   "name": "TSMC",
+   "code": "TSM",
+   "price": 365.3699951171875,
+   "chg": 3.4046524322123086,
+   "cap": 1894.981566464,
+   "cur": "$"
+  },
+  {
+   "name": "ASML",
+   "code": "ASML",
+   "price": 1316.1300048828125,
+   "chg": -0.7308640538537611,
+   "cap": 507.259846656,
+   "cur": "$"
+  },
+  {
+   "name": "Intel",
+   "code": "INTC",
+   "price": 59.20000076293945,
+   "chg": 3.1358870892172606,
+   "cap": 314.64800256,
+   "cur": "$"
+  },
+  {
+   "name": "SK Hynix",
+   "code": "000660",
+   "price": 1260000.0,
+   "chg": 1.8593371059013744,
+   "cap": 888518.406569984,
+   "cur": "₩"
+  },
+  {
+   "name": "Samsung",
+   "code": "005930",
+   "price": 193200.0,
+   "chg": 0.7824726134585289,
+   "cap": 1258104.368922624,
+   "cur": "₩"
+  },
+  {
+   "name": "AMAT",
+   "code": "AMAT",
+   "price": 331.6300048828125,
+   "chg": 2.9778897290498927,
+   "cap": 263.180730368,
+   "cur": "$"
+  }
+ ],
+ "tocs": [
+  null,
+  null
+ ],
+ "notices": [],
+ "data": {
+  "edition_summary": "배리어 계면 제거 기구와 고선택비 슬러리 설계",
+  "market_insight": {
+   "headline": "장비 속도 조절과 소재 병목의 충돌",
+   "bullets": [
+    "**선행 장비 조정** — AMAT 목표가 하향 속 노드 미세화 전환, ==소모품 수요 비동기화== 심화",
+    "**고단화 패키징** — 어드밴스드 패키징 전용 슬러리 플랫폼 출시로 ==계면 평탄화 층수 급증==",
+    "**입자 제어 수렴** — 첨단 공정 세정 및 결함 허용치 축소로 ==입자 제거 슬러리 6~8% 성장=="
+   ],
+   "longread": {
+    "title": "설비 증설 지연의 이면: 웨이퍼당 패터닝 스텝과 계면 화학의 가격 결정력",
+    "dek": "장비 밸류에이션 하향과 캐펙스 속도 조절 속에서도 다층 배선과 패키징 평탄화가 요구하는 단위 소모량은 줄지 않는다.",
+    "paragraphs": [
+     "전방 팹의 투자 집행 속도가 둔화되고 장비 업체의 가치 평가가 조정을 받는 국면을 두고 단순한 전방 수요 위축으로 결론짓는 해석은 표면적이다. 실제 양산 현장에서는 미세 선폭 전환과 수직 적층 패키징의 결합으로 인해 웨이퍼 1매가 거쳐야 하는 화학기계적 연마 스텝의 수가 지속적으로 증가하고 있다. 선행 설비의 발주는 보수적으로 집행될지라도, 이미 라인에 투입된 웨이퍼 상에서 이종 금속과 절연막의 경계를 정리해야 하는 공정 빈도는 구조적으로 확대된다.",
+     "첨단 노드로 진입할수록 금속 배선 간격이 좁아지며 확산 방지막의 두께 마진은 극한으로 수렴한다. 구리와 배리어 금속, 층간 절연막이 동시에 노출되는 연마 환경에서는 국소 부위의 미세한 마모율 차이가 배선 단면적 손실과 직결된다. 시장이 설비 발주 지표의 둔화에 주목하는 사이, 단위 면적당 표면 결함과 금속 잔류물을 통제하는 **입자 제거 슬러리** 및 세정 케미컬의 진입 장벽은 진동이나 압력 같은 거시 변수가 아닌 분자 계면 결합의 영역으로 이동하고 있다.",
+     "Qnity의 패키징 전용 플랫폼 출시나 엔테그리스의 슬러리 특허 방어가 시사하듯, 밸류체인의 헤게모니는 단일 제거 속도에서 다층 선택비 정밀 제어로 옮겨가고 있다. 미세 입자 제어와 부식 방지제 설계의 복잡도가 증가함에 따라 소재 공급사의 대체 비용은 기하급수적으로 상승한다. 장비 증설이 정체된 구간일수록 수율 마진을 단독으로 방어해내는 배합 기술의 가격 결정력은 장비 제조사 대비 상대적으로 견고하게 유지된다.",
+     "반면 차세대 패키징의 양산 수율 확보가 지연되어 패널 또는 웨이퍼 투입 자체가 급격히 감축되거나, 기계적 연마 입자를 완전히 배제하는 연마 공정이 양산 라인의 신뢰성 검증을 조기에 통과한다면 소모성 슬러리의 구조적 단가 상승 논리는 지연될 수 있다."
+    ],
+    "pull_quote": "장비 주문의 속도가 둔화되는 구간에서도 다층 박막이 요구하는 평탄화 계면의 절대 면적은 줄어들지 않는다.",
+    "watch": [
+     "AMAT 등 전방 연마 장비 업체의 수주 잔고 대비 소모품 매출 비중 변화",
+     "첨단 패키징 라인 내 다층 적층 수직 배선 스텝의 웨이퍼당 CMP 횟수",
+     "첨단 노드 입자 제거 슬러리 시장의 실제 연평균 성장률(CAGR 6~8%) 달성 여부"
+    ]
+   }
+  },
+  "industry_needs": [
+   {
+    "need": "첨단 패키징 평탄화 안정화",
+    "pain": "다종 다층 박막 적층 시 발생하는 계면 단차와 응력 불균일",
+    "refs": [
+     1
+    ]
+   },
+   {
+    "need": "결함 유발 잔류 입자 제거",
+    "pain": "미세 배선 노드 전환에 따른 나노 입자 흡착 및 전기적 단락 결함",
+    "refs": [
+     4,
+     5
+    ]
+   },
+   {
+    "need": "무지립·친환경 연마 전환",
+    "pain": "지립에 의한 스크래치 결함 및 유독성 배합 성분의 환경·보건 리스크",
+    "refs": [
+     6,
+     7,
+     13
+    ]
+   }
+  ],
+  "cmp_tech": [
+   {
+    "tag": "Advanced Packaging CMP",
+    "title": "적층 패키징을 위한 **다층 평탄화** 슬러리 플랫폼",
+    "lede": "어드밴스드 패키징의 수직 배선 다층화에 대응하여 계면 결함을 제어하는 평탄화 슬러리 기술이 상용화되고 있다.",
+    "points": [
+     {
+      "label": "배경",
+      "text": "패키징 고단화로 이종 재료가 교차 노출되는 연마 스텝의 수가 급증함"
+     },
+     {
+      "label": "핵심 기술",
+      "text": "단차 해소와 결함 억제를 동시에 겨냥한 다층 배선 전용 슬러리 제형화"
+     },
+     {
+      "label": "효과",
+      "text": "수직 적층 공정 중 발생하는 이종 접합부 침식 및 배선 손실 제어"
+     },
+     {
+      "label": "시사점",
+      "text": "패키징 영역이 기존 BEOL 수준의 엄격한 화학적 선택비를 요구하기 시작함"
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "6–8%",
+      "label": "첨단 노드 입자 제거 슬러리 시장 연평균 성장률"
+     }
+    ],
+    "refs": [
+     1,
+     4
+    ],
+    "players": [
+     {
+      "name": "Qnity",
+      "role": "슬러리",
+      "activity": "첨단 패키징용 Stackplane CMP 슬러리 플랫폼 출시",
+      "refs": [
+       1
+      ]
+     },
+     {
+      "name": "Entegris",
+      "role": "소재",
+      "activity": "대만 및 중국에서 CMP 슬러리 기술 특허권 방어 성공",
+      "refs": [
+       2
+      ]
+     }
+    ],
+    "longread": {
+     "title": "후공정 평탄화의 전공정화: 패키징 계면이 요구하는 선택비의 임계점",
+     "dek": "수직 다층 적층 구조의 도입은 전공정 트랜지스터 배선 수준의 표면 제어 정밀도를 패키징 라인에 강제한다.",
+     "paragraphs": [
+      "첨단 패키징이 이종 집적의 핵심 축으로 부상하면서 평탄화 공정의 물리적 환경은 급격히 가혹해지고 있다. 과거 후공정 연마가 거친 단차 해소에 집중했다면, 적층 다이 간의 전기적 연결 통로를 형성하는 다층 배선 공정에서는 금속 비아와 절연층 사이의 접촉면 결함이 칩 전체의 수율을 직접적으로 결정한다. 미세 선폭 배선과 유전체가 복합적으로 노출된 구조에서 단일 메커니즘 연마제는 필연적으로 과연마나 금속층의 디싱 현상을 초래한다.",
+      "Qnity가 선보인 패키징 슬러리 플랫폼과 같은 시도들은 이러한 이종 박막 간 연마 불균일을 화학적 억제제와 킬레이트 복합체로 통제하려는 시도다. 이종 재료 계면에서 산화 전위 차이로 유발되는 갈바닉 부식을 억제하지 못하면 접합 부위의 금속 손실과 보이드 형성을 피할 수 없다. 슬러리 내 첨가제가 특정 금속 표면에 선택적 흡착층을 형성하여 기계적 마모로부터 보호하는 동시에 절연막과의 마찰 계수를 정밀하게 유지해야 하는 이유가 여기에 있다.",
+      "결과적으로 패키징 평탄화는 저순도 범용 슬러리의 영역에서 고선택비 정밀 화학의 영역으로 완전히 전환되었다. 지립의 입도 분포 제어와 분산 안정성은 물론, 세정 공정과의 정합성까지 고려한 토털 슬러리 시스템만이 첨단 패키징 라인의 공정 윈도우를 확보할 수 있다. 특허 장벽을 강화하는 글로벌 선도 소재사들의 움직임은 이러한 고부가가치 계면 제어 기술의 배타적 권리를 선점하려는 전략적 포석으로 풀이된다.",
+      "그러나 칩렛 적층 방식이 하이브리드 본딩 대신 비평탄 허용 공차를 넓힌 신규 본딩 인터페이스로 우회하거나, 유기 인터포저 중심의 저온 저압 공정이 안착될 경우 고난도 CMP 단계 수 자체가 축소될 가능성은 상존한다."
+     ],
+     "pull_quote": "패키징 라인의 다층 박막 평탄화는 이제 전공정 구리 배선 연마와 동일한 수준의 계면 화학 제어를 요구한다.",
+     "watch": [
+      "어드밴스드 패키징 라인 내 하이브리드 본딩 도입 속도",
+      "선도 소재 기업의 패키징 전용 슬러리 플랫폼 양산 적용 평가",
+      "특허 분쟁 이후의 주요 권역별 슬러리 공급망 재편 추이"
+     ]
+    },
+    "diagram": {
+     "title": "첨단 적층 구조의 금속 비아 평탄화 단면",
+     "abrasive": "Colloidal Silica",
+     "pad": "Polyurethane Pad",
+     "polish_stop_after": 0,
+     "layers": [
+      {
+       "name": "과잉 금속층",
+       "material": "Cu",
+       "role": "벌크 연마 대상",
+       "thickness": 0.8,
+       "remove": true
+      },
+      {
+       "name": "확산 방지막",
+       "material": "TaN",
+       "role": "확산 억제 및 배리어",
+       "thickness": 0.05,
+       "remove": false
+      },
+      {
+       "name": "패키징 배선",
+       "material": "Cu",
+       "host": "SiO2",
+       "pattern": "inlaid",
+       "dishing": true,
+       "role": "수직 연결 배선",
+       "thickness": 1.2
+      },
+      {
+       "name": "절연 기판층",
+       "material": "SiO2",
+       "role": "층간 유전체",
+       "thickness": 2.0,
+       "remove": false
+      }
+     ],
+     "caption": "**다층 접합 계면**에서 확산 방지막 노출 시 정밀 연마 정지를 달성하는 박막 구조."
+    }
+   },
+   {
+    "tag": "Next-Gen Planarization",
+    "title": "무지립 기술과 **화학적 결합** 제어 연마",
+    "lede": "입자 유발 결함을 배제하기 위한 무지립 기술과 산화제 기반 화학적 표면 변형 메커니즘 연구가 가속화되고 있다.",
+    "points": [
+     {
+      "label": "배경",
+      "text": "나노 스크래치 억제 및 세정 단계 입자 잔류 한계를 극복하기 위한 무지립 수요 증가"
+     },
+     {
+      "label": "핵심 기술",
+      "text": "산화제와 촉매 반응을 활용한 표면 변질층 형성과 화학 결합 기반 제거"
+     },
+     {
+      "label": "효과",
+      "text": "기계적 쟁기질 마모 억제를 통한 표면 손상 최소화 및 원자 수준 조도 달성"
+     },
+     {
+      "label": "시사점",
+      "text": "지립 충돌 에너지에 의존하던 기존 슬러리 설계 패러다임의 화학적 전환 필요"
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "0.079 nm",
+      "label": "화학 표면 산화 기반 달성 조도 Sa"
+     },
+     {
+      "value": "0.66 nm",
+      "label": "표면 손상층 두께 TEM 측정치"
+     }
+    ],
+    "refs": [
+     6,
+     16
+    ],
+    "players": [
+     {
+      "name": "ChEmpower",
+      "role": "슬러리",
+      "activity": "차세대 칩 제조를 겨냥한 무지립 CMP 기술 개발 추진",
+      "refs": [
+       6
+      ]
+     },
+     {
+      "name": "Fujifilm",
+      "role": "소재",
+      "activity": "미국 내 반도체 소재 생산 능력 확대를 위해 1800만 달러 투자",
+      "refs": [
+       16
+      ]
+     }
+    ],
+    "longread": {
+     "title": "기계적 쟁기질의 한계와 화학적 원자 제거의 물리화학적 조건",
+     "dek": "스크래치 없는 초평탄 표면을 얻기 위해서는 지립의 운동에너지가 아닌 표면 반응층의 결합 에너지 조절이 중심이 되어야 한다.",
+     "paragraphs": [
+      "지립을 매개로 박막 표면을 깎아내는 전통적인 기계적 마모 방식은 나노미터급 임계 선폭에서 심각한 한계에 부딪힌다. 연마 입자가 가하는 국소적 전단 응력은 전위 결함과 미세 스크래치를 발생시키며, 연마 후 세정 공정에서 입자 탈착을 어렵게 만드는 주요 요인으로 작용한다. ChEmpower가 지립을 배제한 CMP 기술을 겨냥하고 학계에서 화학적 변형층 기반 제거 메커니즘을 심층 규명하는 배경에는 이러한 물리적 접촉 한계가 자리잡고 있다.",
+      "마모 메커니즘 연구에 따르면 전이금속류 박막의 제거 거동은 구리나 코발트처럼 기계적 쟁기질 효과에 지배받는 군과 탄탈륨이나 루테늄처럼 화학 결합 형성에 의존하는 군으로 명확히 나뉜다. 기계적 쟁기질 모드에서는 산화제 농도에 따른 부식과 기계적 강도 저하가 제거율을 주도하지만, 화학 결합 모드에서는 계면 산화물 형성 및 이온 강도에 따른 결합 활성화가 제거 속도와 조도를 결정짓는다. 즉 물리적 압력이 낮아지더라도 화학적 결합 에너지를 제어하면 안정적인 막 제거가 가능하다.",
+      "광촉매 산화 반응을 적용하여 난삭재 단결정 표면을 비정질 산화막으로 전이시킨 후 1 nm 미만의 손상층과 극저 조도를 구현한 연구 결과는 지립 충돌 없는 평탄화의 이론적 가능성을 뒷받침한다. 슬러리 내 산화 반응이 금속 표면의 최상층 원자 결합을 약화시키는 속도와, 이를 복합화하여 기계적 충격 없이 탈착시키는 화학적 배위 속도의 동역학적 균형을 맞추는 것이 차세대 저결함 연마 설계의 핵심 과제다.",
+      "다만 순수 화학적 결합 또는 무지립 방식은 물리적 압입력 부재로 인해 배선 패턴 내 국소 고단차 영역을 빠르게 평탄화하는 속도 마진이 극히 좁아, 양산 라인의 스루풋 기준을 충족하지 못하고 특정 한정 단계에 머무를 위험이 있다."
+     ],
+     "pull_quote": "지립 충돌을 통한 박막 파괴를 멈추고 표면 결합 에너지를 화학적으로 낮추는 순간 결함 제어의 차원이 달라진다.",
+     "watch": [
+      "무지립 연마 기술의 주요 파운드리 양산 팹 평가 진입 시점",
+      "Fujifilm 등 주요 소재사의 첨단 CMP 제형 내 기능성 첨가제 투자 방향",
+      "배리어 금속별 화학 결합 지배 모드 적용 연구의 상용화 가능성"
+     ]
+    },
+    "diagram": {
+     "title": "화학 결합 모드 기반 배리어 금속 계면 반응",
+     "abrasive": "Chemical Reactive Agent",
+     "pad": "Polyurethane Pad",
+     "polish_stop_after": 0,
+     "layers": [
+      {
+       "name": "화학 반응 개질층",
+       "material": "Ru",
+       "role": "원자 제거 반응층",
+       "thickness": 0.01,
+       "remove": true
+      },
+      {
+       "name": "배리어 금속 본층",
+       "material": "Ru",
+       "role": "금속 확산 방지",
+       "thickness": 0.04,
+       "remove": false
+      },
+      {
+       "name": "유전체 절연막",
+       "material": "low-k",
+       "role": "층간 절연층",
+       "thickness": 1.5,
+       "remove": false
+      }
+     ],
+     "caption": "**화학 반응층** 형성을 통해 물리적 지립 응력을 배제하고 원자 수준 평탄화를 도모하는 계면."
+    }
+   }
+  ],
+  "papers": [
+   {
+    "toc": {
+     "problem": "다이아몬드 난가공성",
+     "approach": "광촉매 유도 친환경 산화 연마",
+     "outcome": "극저조도 초평탄화",
+     "outcome_figure": "Sa 0.079 nm"
+    },
+    "points": [
+     {
+      "label": "문제",
+      "text": "단결정 다이아몬드의 높은 경도로 인한 낮은 가공 속도 및 표면 거칠기"
+     },
+     {
+      "label": "접근",
+      "text": "과산화수소와 다이아몬드 지립, 프러시안 블루/티타니아 광촉매 기반 연마 슬러리 적용"
+     },
+     {
+      "label": "결과",
+      "text": "수산화 라디칼로 연질 비정질층 형성하여 Sa 0.079 nm 및 손상층 0.66 nm 달성"
+     },
+     {
+      "label": "시사점",
+      "text": "표면 화학 개질을 극대화하면 극단적 난가공 박막에서도 고제거율과 저결함이 양립 가능함"
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "0.079 nm",
+      "label": "연마 후 표면 조도 Sa"
+     },
+     {
+      "value": "1168 nm·h⁻¹",
+      "label": "재료 제거율 MRR"
+     },
+     {
+      "value": "0.66 nm",
+      "label": "TEM 확인 손상층 두께"
+     }
+    ],
+    "review": {
+     "verdict": "광촉매 산화 반응을 이용해 극경도 기판의 기계적 한계를 화학적 상변화로 영리하게 우회한 연구.",
+     "strengths": [
+      "자외선 조사 하 프러시안 블루/티타니아 촉매를 통해 수산화 라디칼 생성 기구를 분광학적으로 명확히 입증함",
+      "원자 수준의 표면 조도(Sa 0.079 nm)와 매우 얇은 손상층(0.66 nm)을 단일 공정에서 동시에 구현함"
+     ],
+     "limits": [
+      "실제 회전하는 CMP 패드-웨이퍼 접촉 계면 전체에 균일한 자외선 광량을 전달하기 위한 챔버 장비 개조 난제",
+      "고속 회전 공정에서 광촉매 입자의 장기 분산 안정성 및 지립과의 응집 방지 평가 결여"
+     ],
+     "for_us": "광조사 방식 자체를 팹 라인에 도입하기는 어려우나, 전이금속 촉매를 슬러리 내에 고착시켜 라디칼 생성을 촉진하는 배합 아이디어는 배리어 메탈 연마에 직접 응용할 수 있다. 우선 루테늄이나 탄탈륨 계면에서 유사한 펜톤 유사 반응을 유도할 수 있는 전이금속 착체 화합물을 첨가하여 과산화수소의 분해 활성도를 측정해야 한다. 이후 정적 산화 시험을 통해 표면 개질층의 경도 저하와 박막 제거 속도의 비례 관계를 검증하는 절차를 권장한다."
+    },
+    "title": "Atomic surface of diamond induced by novel green photocatalytic chemical mechanical polishing with high material removal rate",
+    "journal": "International Journal of Extreme Manufacturing",
+    "year": "2024",
+    "doi": "10.1088/2631-7990/ad97f7",
+    "authors_list": [
+     "Zhibin Yu",
+     "Zhenyu Zhang",
+     "Zinuo Zeng",
+     "Cheng Fan",
+     "Yang Gu",
+     "Chunjing Shi",
+     "Hongxiu Zhou",
+     "Fanning Meng",
+     "Junyuan Feng"
+    ],
+    "corresponding_display": "Zhenyu Zhang",
+    "corresponding_label": "Corresponding",
+    "affiliation": "Dalian University of Technology",
+    "cited_by": 109,
+    "openalex": "https://openalex.org/W4405328067",
+    "verified": true
+   },
+   {
+    "toc": {
+     "problem": "금속별 연마기구 차이",
+     "approach": "마찰학 및 AFM 기반 제거모드 분류",
+     "outcome": "두 가지 제거 모드 규명",
+     "outcome_figure": "2개 그룹 분류"
+    },
+    "points": [
+     {
+      "label": "문제",
+      "text": "반도체 고도화로 연마 대상 금속이 급증하여 일관된 제거 기구 수립 난항"
+     },
+     {
+      "label": "접근",
+      "text": "6종 대표 금속의 마찰 거동과 산화제 농도별 표면 특성을 원자간력현미경 등으로 분석"
+     },
+     {
+      "label": "결과",
+      "text": "Cu·Co·Ni는 기계적 쟁기질 모드로, Ta·Ru·Ti는 화학 결합 모드로 분류 규명"
+     },
+     {
+      "label": "시사점",
+      "text": "배리어층 금속의 종류에 따라 기계적 응력 제어와 계면 화학 결합 제어를 차별화해야 함"
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "6종",
+      "label": "분류 대상 대표 금속 수"
+     },
+     {
+      "value": "2개",
+      "label": "규명된 재료 제거 모드 수"
+     }
+    ],
+    "review": {
+     "verdict": "금속의 기계적 마모와 화학 반응의 복잡한 상관관계를 단순한 2대 메커니즘으로 정리해 낸 실용적 연구.",
+     "strengths": [
+      "과산화수소 첨가에 따른 부식 촉진-억제 거동과 기계적 강도 변화를 마모 모드와 체계적으로 연결함",
+      "Ta, Ru와 같은 배리어 금속이 기계적 쟁기질이 아닌 화학적 결합 및 이온 강도에 지배받음을 증명함"
+     ],
+     "limits": [
+      "실제 CMP 슬러리에 필수적으로 포함되는 유기 착화제 및 부식 방지제가 혼합되었을 때의 복합 반응 해석 누락",
+      "금속 간 갈바닉 결합 상태에서의 이종 금속 접촉 부식 거동에 대한 동역학적 고찰 부재"
+     ],
+     "for_us": "당사 배리어 슬러리 개발 시 TaN과 Ru를 대할 때 지립의 마찰력 증대에만 의존하던 기존 접근을 즉각 수정해야 한다. 화학 결합 지배 그룹에 대해서는 지립 경도를 낮추고 슬러리 내 이온 강도와 계면 흡착성 산화 첨가제의 농도를 조절하여 계면 본딩 형성을 촉진하는 방향으로 설계를 분기해야 한다. 먼저 제타전위와 이온 강도 매트릭스를 구성하고, 연마 헤드 압력 의존도가 낮은 조건에서 제거율이 유지되는지 확인하는 실험부터 진행해야 한다."
+    },
+    "title": "Two material removal modes in chemical mechanical polishing: mechanical plowing vs. chemical bonding",
+    "journal": "Friction",
+    "year": "2023",
+    "doi": "10.1007/s40544-023-0799-6",
+    "authors_list": [
+     "Yuan Wu",
+     "Liang Jiang",
+     "Wenhui Li",
+     "Jiaxin Zheng",
+     "Yushan Chen",
+     "Linmao Qian"
+    ],
+    "corresponding_display": "Liang Jiang",
+    "corresponding_label": "Corresponding",
+    "affiliation": "Southwest Jiaotong University",
+    "cited_by": 61,
+    "openalex": "https://openalex.org/W4389792108",
+    "verified": true
+   }
+  ],
+  "study": {
+   "why_it_matters": [
+    {
+     "label": "왜 배리어인가",
+     "text": "배선 두께가 줄어들수록 배리어 층의 미세 잔류물과 디싱이 칩의 전기 저항을 좌우함"
+    },
+    {
+     "label": "메커니즘 연결",
+     "text": "금속별 산화막의 물리화학적 특성에 따라 연마 모드가 쟁기질에서 화학 결합으로 전이됨"
+    }
+   ],
+   "concept": {
+    "title": "산화-착화 평형 기반 재료 제거 모델",
+    "equation": "MRR = k_chem · [Ox] · [L] / (1 + K_ads · [Inh]) + k_mech · P · V",
+    "equation_note": "산화제([Ox])와 착화제([L])의 착물 형성 반응 속도에 억제제 흡착 평형(K_ads·[Inh]) 및 기계적 에너지(P·V) 항이 결합된 연마 속도론 모델",
+    "points": [
+     {
+      "label": "화학적 전이층 형성",
+      "text": "과산화수소에 의해 금속 최외각이 다공성 산화물 또는 수화물 층으로 빠르게 전이됨"
+     },
+     {
+      "label": "착화 용출 메커니즘",
+      "text": "시트르산 등의 유기 리간드가 산화층 금속 이온과 결합하여 가용성 킬레이트를 형성함"
+     },
+     {
+      "label": "기계 화학적 시너지",
+      "text": "취약해진 표면 착물층이 미세 마찰에 의해 탈착되며 새로운 반응 계면이 지속 노출됨"
+     }
+    ],
+    "curve": {
+     "title": "산화제 농도에 따른 연마 속도 및 표면 거칠기 거동",
+     "shape": "valley",
+     "x_label": "H2O2 Concentration (wt%)",
+     "y_label": "Surface Roughness & Removal Rate",
+     "regions": [
+      {
+       "from": 0.0,
+       "to": 0.3,
+       "label": "부식 활성화 구간"
+      },
+      {
+       "from": 0.3,
+       "to": 0.7,
+       "label": "안정 산화막 형성"
+      },
+      {
+       "from": 0.7,
+       "to": 1.0,
+       "label": "과부동태화 저하"
+      }
+     ],
+     "marks": [
+      {
+       "at": 0.5,
+       "label": "최적 공정 윈도우"
+      }
+     ],
+     "caption": "산화제 농도 증가에 따라 초기 표면 부식으로 조도가 악화되다가 치밀한 산화막 형성 후 **최적 평탄도**에 도달하는 거동."
+    },
+    "diagram": null
+   },
+   "readings": [
+    {
+     "focus": "pH 8 알칼리 조건에서 **시트르산 착화제**와 H2O2가 코발트 산화막(Co3O4) 용출 및 제거율 향상에 미치는 전기화학적 상호작용",
+     "title": "Citric Acid as a Complexing Agent in Chemical Mechanical Polishing Slurries for Cobalt Films for Interconnect Applications",
+     "journal": "ECS Journal of Solid State Science and Technology",
+     "year": "2017",
+     "doi": "10.1149/2.0111709jss",
+     "authors_list": [
+      "R. Popuri",
+      "K. V. Sagi",
+      "S. R. Alety",
+      "Brown Peethala",
+      "Hari Prasad Amanapu",
+      "R. Patlolla",
+      "Suryadevara V. Babu"
+     ],
+     "corresponding_display": "Suryadevara V. Babu",
+     "corresponding_label": "Senior Author",
+     "affiliation": "Clarkson University",
+     "cited_by": 79,
+     "openalex": "https://openalex.org/W2744766191",
+     "verified": true,
+     "type": "Seminal",
+     "authors": "R. Popuri et al."
+    },
+    {
+     "focus": "단일벽 탄소 구조 기반 미래 소자 적층 시 요구되는 **저온 공정 적합성** 및 극저 손상 평탄화 계면 요건",
+     "title": "Challenges and prospects of 2D electronics for future monolithic complementary field-effect transistors",
+     "journal": "Nature Communications",
+     "year": "2026",
+     "doi": "10.1038/s41467-026-71986-9",
+     "authors_list": [
+      "Md Mobaidul Islam",
+      "Yongin Cho",
+      "Anamika Sen",
+      "Prashant Bisht",
+      "Junoh Shim",
+      "Joo‐On Oh",
+      "Geonyong Park",
+      "Antonio Rossi",
+      "Hyeongwu Lee",
+      "Lin Jiang",
+      "Camilla Coletti",
+      "Bo‐In Park",
+      "Heeyeop Chae",
+      "SangHoon Shin",
+      "Heekyeong Park",
+      "Sunkook Kim"
+     ],
+     "corresponding_display": "Heekyeong Park",
+     "corresponding_label": "Corresponding",
+     "affiliation": "Kyonggi University",
+     "cited_by": 25,
+     "openalex": "https://openalex.org/W7154723230",
+     "verified": true,
+     "type": "Review",
+     "authors": "Md Mobaidul Islam et al."
+    },
+    {
+     "focus": "구리 배선 CMP에서 Cu 대 Ta/TaN, Co, Ru 간 **선택비 조절을 위한 5대 착화제** 분류별 배위 결합 기구",
+     "title": "Influence of Complexing Agents on the Material Removal Rate Selectivity in CMP for Copper Interconnects",
+     "journal": "ECS Journal of Solid State Science and Technology",
+     "year": "2026",
+     "doi": "10.1149/2162-8777/ae70a8",
+     "authors_list": [
+      "Jiaji Geng",
+      "Wenyue QI",
+      "Baimei Tan"
+     ],
+     "corresponding_display": "Baimei Tan",
+     "corresponding_label": "Corresponding",
+     "affiliation": "Hebei University of Technology",
+     "cited_by": 1,
+     "openalex": "https://openalex.org/W7161805013",
+     "verified": true,
+     "type": "Recent",
+     "authors": "Jiaji Geng et al."
+    }
+   ],
+   "patents": [
+    {
+     "key_claim": "금속 연마용 슬러리에서 **4급 암모늄 양이온 폴리머 염**을 제1 유기 연마 촉진제로 도입하여 선택적 연마 속도를 가속하는 구성",
+     "number": "US20260015524A1",
+     "title": "Slurry composition for polishing metal and method of manufacturing integrated …",
+     "assignee": "Samsung Electronics Co., Ltd.",
+     "year": "2022",
+     "verified": true
+    },
+    {
+     "key_claim": "텅스텐 기판 처리용 조성물에서 **2개 이상의 오늄 구조** 분자와 아미노 알코올(0.8~4 wt%)을 특정 pH(6.0~13.5)에서 복합 적용하는 구성",
+     "number": "JP7530969B2",
+     "title": "Processing solution, chemical mechanical polishing method, and semiconductor …",
+     "assignee": "富士フイルム株式会社",
+     "year": "2020",
+     "verified": true
+    }
+   ],
+   "plan": [
+    {
+     "time": "08:30",
+     "minutes": 30,
+     "task": "R1 문헌 독해: 코발트-시트르산 착물 형성 반응의 pH별 포베 다이어그램 및 동전위 곡선 해석"
+    },
+    {
+     "time": "09:00",
+     "minutes": 30,
+     "task": "R3 및 P2 문헌 비교: Cu/배리어 금속군별 5대 착화제 흡착 구조 및 화학 결합 제거 모드 정격 정리"
+    },
+    {
+     "time": "09:30",
+     "minutes": 20,
+     "task": "T1 및 T2 특허 검토: 오늄염 및 양이온 폴리머 첨가제가 금속 산화 피막에 미치는 정전기적 차폐 효과 도출"
+    }
+   ],
+   "self_check": [
+    {
+     "q": "P2 논문에서 분류한 화학 결합 제거 모드 지배 금속군(Ta, Ru, Ti)의 제거율을 높이기 위해 제어해야 하는 슬러리 내 핵심 화학 인자는 무엇인가?",
+     "a": "기계적 연마 압력보다는 산화제 첨가에 의한 계면 화학 결합 촉진 및 슬러리의 이온 강도 조절이다."
+    },
+    {
+     "q": "R1 연구에서 알칼리성(pH 8) 조건의 Co CMP 시 과산화수소 단독 대비 시트르산이 공존할 때 제거율이 급증하는 전기화학적 이유는 무엇인가?",
+     "a": "형성된 코발트 산화막이 시트르산 리간드와 결합하여 가용성의 [Co(C6H5O7)2]3- 착이온을 형성함으로써 마모된 Co의 재부착을 막고 화학적 용출을 촉진하기 때문이다."
+    },
+    {
+     "q": "T1 특허에서 제안된 4급 암모늄 양이온 폴리머 염의 주된 역할은 연마 계면에서 어떻게 작용하는가?",
+     "a": "금속 표면의 정전기적 전하 상태를 제어하는 유기 연마 촉진제(Booster)로 작용하여 특정 금속막의 연마 제거 속도와 선택도를 향상시킨다."
+    }
+   ],
+   "theme": "배리어(Ta/TaN, Co, Ru) CMP"
+  },
+  "news": [
+   {
+    "title": "Qnity launches Stackplane CMP slurry platform for advanced packaging",
+    "source": "scanx.trade",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbWtKeEdUdFIxLWtQS2tnZTVGLUtrbkdhRzVKdzNVZGp3U3Q0R0NMczlsVFQ0aGN0Smt4MnZ4QWtqa0VRMzVwdDlscVpJWmxqMlRjcXdoTUFnbzhWUGRCYndGLThOeHlpWDY5MGFxVV9FazhUTzRSR3NDQTlxdUp1dGluMkI3S3Jqam15MHc3azlJWlRBWktfQjlEV0xIaWFFcE8xaGpaWk56Rm9HQndTejdmTTY3eVRCZk1MU2E0dE8?oc=5",
+    "date": "2026-12-01",
+    "lang": "en"
+   },
+   {
+    "title": "Entegris patents upheld in Taiwan, China for CMP slurry tech",
+    "source": "scanx.trade",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbG5xTXpRTTQ1WnV4VURFZ3k2ang2MHhOdHEzM21qVGdBdzFyTENHQUpwWWtpUVhIblo5bU9CLVBxMml4X2tXcEY0NHhXdnBNcE9xeFdCdVlYb3RMNHNMZm91UUsybmtreWtVeU80dGxMek1xX21qcHBZZ1ZLS29VSUNPQkhZaXJpdWo5MExuN1Y0MVl5QW1nTjJCMzlJY2hEb013RHdraGlTaTY1ZUE?oc=5",
+    "date": "2026-12-01",
+    "lang": "en"
+   },
+   {
+    "title": "The Latest News In The R&D Field",
+    "source": "Semiecosystem",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZNEtzYk5xTTZBQmZ5N2pYODE4VFZQTzVnS25pYVZ6QXVKdUxNZ1dDM2dsRTVFOUpHOFg3YXdBUXBQQzBZeHd2N2cwakJHOUlLV1BEUjdfbnVLSGMyeU96cFc0UV9kbmQ4RmszNEJoWlNjNnlBbFh1NEFzcw?oc=5",
+    "date": "2026-12-01",
+    "lang": "en"
+   },
+   {
+    "title": "Particle Removal Slurries Market Forecast to 2035: Advanced-Node Wafer Starts to Drive 6–8% CAGR",
+    "source": "IndexBox",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWEpkZzlrQjZIYWdOMjZQVnFnZ1hwT0JDa2pFMHlkQVZjVk1saWVCSUt3SGV0MU1WbEhHM0w3Tk92MXEzeVdWY0JSSEhfQURLZ1U4UWl0dkxiTkpKUWhoMzNaNGJZSVJXRkt2LTdWVHdFNnF6aC0tYlZZSHhOMEFPdWdzRmpWQVBrY085Uzc3dEIzV1BCQmQ3M3ZjdWNXRl9oVW1PTk1MTVRqbzVSalNmM3pJT1BCMlZ1VkdEUUZEYkR0Zw?oc=5",
+    "date": "2026-12-01",
+    "lang": "en"
+   },
+   {
+    "title": "입자 제거 슬러리 시장 2035년 전망: 첨단 노드 웨이퍼 투입이 연평균 6~8% 성장 견인",
+    "source": "IndexBox",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeEF4d1o3MlBteHQ2VS1XdUNWU09wMVVMcWxEa2pCdEVpZnhRLV96XzQ4OHNpcVNBbWZqN2pBcGtYZ1BQc0F4VVJOV2dDdUFZRjFtcDVldGp1SlRGNE5ocC12ZkxjN29UUVNIMU0tNW44QzZLTW9mV3pTc21hdVJOVFB6YnhZOTlYdFh1eVhyaFpOb2F4Q29JeTJQNkRsUDJMMU9fenRId1llR0xqOFROT3ZMa1AzMF9JQXJoZUpDT0N4LWk0NXc?oc=5",
+    "date": "2026-12-01",
+    "lang": "ko"
+   },
+   {
+    "title": "ChEmpower targets next-gen chip making with abrasive-free CMP technology",
+    "source": "Electronic Products & Technology",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNDVvWnBSZ1dNYVZzLWVrLWI2ODRkaGlVc2dmT1NpNENyV19jZDV0N1hhQjZGa1BobEFUNE9VbEZTVG5ObW95aHFDVnlYZ2l0SjNCN0paVWtWVnVvQTJhbG5rSmQ5c1VKdHhKWkkwdE93VHRaTUlFeTB3U3RNN3dxQldTek91Q2k4UEdMc1JiLWN1V2xjcy1B?oc=5",
+    "date": "2026-11-27",
+    "lang": "en"
+   },
+   {
+    "title": "반올림, 삼성 반도체 공정 노동자 산업보건 문제 심각 주장",
+    "source": "안전신문",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hWnpacURjYzRNOGtNdjJsVW5aQTE1SDhNSWZpNlNETm82eWlXYUIyNUlzNnNVTHhERzAyRTc1VHV3YzBUTDlZLTFOWEZDRGNQOVIzMlJvZEI4dlJmTXkyRkxHRDFIRXJVZzdYUi1CZG8?oc=5",
+    "date": "2026-11-27",
+    "lang": "ko"
+   },
+   {
+    "title": "어플라이드 머티어리얼즈(AMAT) 목표가 하향 릴레이…실적 성장과 밸류에이션 조정 사이",
+    "source": "인포스탁데일리",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGVTJQTjFDYWtYREZscVVTbnNhVlZ6Y004VjZ5Z0xWLXNCR1piUDh0cDczdGRGcndnRUEtSFQ2UWE4S1ZEWFVCOXRrM3hyVDhWZWg2aFdNQzdVak91bjdVOXYxYjh5SEJlaGpiZ1llOFZVTGR6UFE?oc=5",
+    "date": "2026-11-27",
+    "lang": "ko"
+   },
+   {
+    "title": "Semiconductor Fabrication Materials Market in South Korea: Size, Trends and Forecast to 2035",
+    "source": "IndexBox",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRDVyN3BuanNuM2JBMjFRLUxRXzZia2RHUW5mNUxZWTZhWkdaVzg4Q19pOHZiVmdqMnd5Z2JwMEFUWkt3cFZiNURzZmJYVWV2TWpKYk9vNnFLNUprd0p1MTFRaDcyMmNTOUNkY1dMeFUzajhRZTE2ODJyTTdlQVNrcXhoZjhaQkFMdkFuemZNZWFpaldaOWJuRTNNUjlJMHpYcHhjUmlaOThhY2xING1xaHNDUEZGNTRIYjdURFdMMEFISWotRVQw?oc=5",
+    "date": "2026-11-26",
+    "lang": "en"
+   },
+   {
+    "title": "\"아들에게 '빨리 낫고 제주도 가자' 약속했는데\"…삼성 반도체 노동자 유족, 산재신청",
+    "source": "프레시안",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Vbkp4aXRMQWVSQklseTFvQ3Bja2M1WmJ5NnJrRU5wWVlWbks2aDhPYkIwR2VwcUJPSXBkeFlNLVc4UUczNVVjVWJheWZMNlBLZzNfNThhX3lTcFdGakJ6Nm5WdTZUcjk0TEk0?oc=5",
+    "date": "2026-11-26",
+    "lang": "ko"
+   },
+   {
+    "title": "Small beer",
+    "source": "Bits&Chips",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DUFV5RHhqamU2YjRHNzhxWTFMaGJaU1VOTnQyWXBSTDNrbnozTllYZFBLUWVNck1XZjhMd0E4RDYyUXpTUjFwY0F6UTV1Sm1kbFctNA?oc=5",
+    "date": "2026-11-25",
+    "lang": "en"
+   },
+   {
+    "title": "Chip Industry Technical Paper Roundup: Nov. 25",
+    "source": "Semiconductor Engineering",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ1lZRWUyc3NPTG5KYi0tX1NJMWY2djdneGtHNWlNeVN3RTQwem5rNUtxMXpZQ0s4NzVsSnpGWnNTNG5DU2pmRWFxVnoxa0lHb01Pa3hrRWhyM0xaR2pPbmE5aUJsSEdxc2xkakRhRXpMdWlGTmV4aHNxeDMxRWhUeA?oc=5",
+    "date": "2026-11-25",
+    "lang": "en"
+   },
+   {
+    "title": "삼성전자 반도체 공장서 일하다 ‘혈액암 진단’, 37일 만에 사망했다···“화성사업장서만 12명 발병”",
+    "source": "경향신문",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uYk9DRkpzeVhndDN4VGQ2ekdILVRJRGVyM0JKX0hNZ3kwSFNjcFdtUXhBTGNrdV9GVk15YjFoY0xZY3p1TU54WVFJcWlORExzZ2F2dGVlYVBvd9IBX0FVX3lxTE5BTDl1MG9kbHVYY2o1eXl0Qm83c3V2VV85ZWVzaUdwZjlkSU9XTjFtMnd4eFlOdDlIRkNHNTN6dGdSNS1Ea1I4NVBnTmJZZWk4RmpKMmtkcC1FcW9mWFhJ?oc=5",
+    "date": "2026-11-25",
+    "lang": "ko"
+   },
+   {
+    "title": "'진단 한 달만에 사망'... 삼성과의 싸움에 나선 이유",
+    "source": "OhmyNews",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5sM2lsWUowT1F5djhkZkgxakV2SV8zUDJpNTBSRDNiTU1qNGk1dVRtMmtMaS11SHowTHJmN1BHT3lYOGtxR0ctYTc4S05ZWEdHcGlwdHlJRU1va3dqbGJaVHpsNTRSUTNtT1ZiR0ZnMEFadnZsX0tn?oc=5",
+    "date": "2026-11-25",
+    "lang": "ko"
+   },
+   {
+    "title": "장비 만지고 공정 익히고…교통대 ‘취업 경쟁력’ 높인다",
+    "source": "공뉴스",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53T3dUc28yV25iSEVZakVOTy1LS0R3elhLd05TaDVSOVQxd3NvY1p2RHFPRkJWZWNZaDQwQnpvX2ljcU91U1NIUGJTcGZ6ZE9KYmJIVXUyd1RMR1RjX3laVEJWcS1HU2RmcEVyYg?oc=5",
+    "date": "2026-11-25",
+    "lang": "ko"
+   },
+   {
+    "title": "Fujifilm invests $18 million to expand US semiconductor materials production",
+    "source": "Indian Chemical News",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR05sQWpWeWFvYXJBMi15Zzc0OTIyWUZiNUt4MXNNU0xJdjVJSVhjcm9mejZiUkVRd1lqOUZWaGcydVFuSUp3bUFWZ20tVFFORUxYZ1hnRnBFSGxLSENlVjN6WHRQaGo3R0hkOGpFU0VjNjVPRTRMQzNGRml0YVczLVBPdWRvWXV5d2xrbzYzbWJ6SExxMnpWbll3WmJ2LVdDM0JJSXhNY0FURndtTE5zOTF1Zml0ZHlNNzY4MWJrNy1OemVva294N3J30gHQAUFVX3lxTFBpZG9pa2paRzFyWHJ5aW41Q0pSNU44d1gwX3FFZ3ZjdC0yQlN3SlNkRzY5SHgyRElqZ0ZoTHUyNEx1dUFZeU9SeWM0X3UtQmZEZHFXU1h3TmRIQ2t4WVZvWGs4LVlrd0s2UGFIenZjNk9WamxIdnR4X0FiQWVENmhEQnN5amtfNFdTR0JjdEM2UW9SMEhqWGd5TTFXMGZRZ0VNWEdGT1BVN2xrcTNHcEJIc1NYZlJCcHFiRnN0cGd2M0FnM1dkVHZFczVMWXFVNjU?oc=5",
+    "date": "2026-11-24",
+    "lang": "en"
+   },
+   {
+    "title": "올해 신규 인수 ‘0건’…바이아웃 명가 한앤코의 변신",
+    "source": "마켓인",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nUU1KcFlkSWlrd09GRUgwTTVfNTY2dzl3YllNZ21lcnZyaDlBQ3UtdnRQMHM3SV85b0dUT1pxTkYxNVplQlVJZzBVUFROeHFqdWFockx0OG5yeS1tVk5waDFNT0JFNkhtYmtGdGhGOEIxdw?oc=5",
+    "date": "2026-11-24",
+    "lang": "ko"
+   },
+   {
+    "title": "송하윤 부회장, 모나미 주식 3만3499주 ↑…지분율 5.59%",
+    "source": "데이터투자",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1aV25mSjFHQl9nNVphZjFmdy1vTE12bVNBQXpjREVtQlAydWd4VERYZVFZQml0STJEZGpfVEtoUnRwZi0tTWxjRktkWjVwWTZINGJZOUllZEhQbm04Rlc0LUVCaEl6TjJ5ak9SSmlYdWFCRm8?oc=5",
+    "date": "2026-11-24",
+    "lang": "ko"
+   },
+   {
+    "title": "김귀자 부사장, 유나이티드제약 주식 5115주 ↑…지분율 0.37%",
+    "source": "데이터투자",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGZXQzWTFIRm9kZUswQ3owUE5sQUdQdF84SjVNN05sVUNFdGJlZzM1ZElpaS0zM3p6VWdKbDZicUMyYldvdndpRHd5X3d6T241enQ1RDF5NWVtR0tDSk5Wenh5ekdRRF9XcXlEdlAwc3JXQkU?oc=5",
+    "date": "2026-11-24",
+    "lang": "ko"
+   },
+   {
+    "title": "김영운 부사장, 에이치엔에스하이텍 주식 500주 ↑…지분율 0.03%",
+    "source": "데이터투자",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5IX2J4REVzQnRsZ0UxRHRwc2tWcTZDR0J2QlY5QUFpcXE5QlBLYTdWQ3QtbU5RUVZyXzkySEN6YkRDXzMxNHZZV19SeUhmbktUUWNxaG5lbWZOa2hrZG91ZWNydDdNOHEtdTlyWUE5S2JYWU0?oc=5",
+    "date": "2026-11-24",
+    "lang": "ko"
+   },
+   {
+    "title": "G-III 어패럴 그룹, 주당 0.10달러 분기 현금 배당 결의",
+    "source": "데이터투자",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tMndSQnFuOV9qLUJ4OG9UZkVaTjg4eGRHUzk5TUE2TkVZVFBQQ2pOZWFwQ2ZlS3FtSm9RUWIweVVWaFMyU2pRdzdiUUhCajhKaXVYSG1PVXRfVUhCN2c2NDhjUjg0MWlQdnZ4ZDMwb3BHU2M?oc=5",
+    "date": "2026-11-24",
+    "lang": "ko"
+   },
+   {
+    "title": "[2026년 11월]에코심플렉스, 수도권매립지관리공사와 9억원 규모 공급계약",
+    "source": "데이터투자",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJT2JQQ0k5YWh4Y1FzU1ZFWHFrdTI2QWtCVzg5T0w2eWZzOUZreXJselJUVWNucFhBQnF3VzNkZ2k0bTY4T2VKcDlRVDlRcXZLNVZySjZCWlJWSWxPVEhSelZRTElWQlU2QWpGT3hxOXExRzQ?oc=5",
+    "date": "2026-11-24",
+    "lang": "ko"
+   },
+   {
+    "title": "남광토건, 보통주 8858주 자사주 소각 결정",
+    "source": "데이터투자",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mQTJiUDhDS284T3hTX2RKall3LW1Nd09fWVFrajlJTmc4YjFWSVNHdGg5eFA5d1FMdl8zLUdhWmc1MS00MEQtODhVbjNmaDExTW01NHl5TnJtQm0yTVY0b1NfOWJweE9tU0FEWUNrMUdQSGM?oc=5",
+    "date": "2026-11-24",
+    "lang": "ko"
+   },
+   {
+    "title": "풍강, 12억원 규모 자기주식 처분 결정",
+    "source": "데이터투자",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02amh1MlNPRy1SUzFEek5EQVV5RmhxN3N4djY5RXJMcFdLNWpHY0VjZWtPQnlQcXhHMHFLTU5xVHh0ZzlqSUFzTHlZaHpUb2pKel9xdURFZkhTRWYzZkxzaUhwc3JzTDd3V3pCTnZNT09LSEE?oc=5",
+    "date": "2026-11-24",
+    "lang": "ko"
+   }
+  ]
+ }
+}
