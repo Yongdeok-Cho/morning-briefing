@@ -1,0 +1,836 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T01:23+09:00",
+ "summary": "소모품 병목과 연마 계면의 물리화학",
+ "theme": "패드 소재·컨디셔닝과 표면 거칠기",
+ "day": 8,
+ "total_days": 22,
+ "rows": [
+  {
+   "name": "TSMC",
+   "code": "TSM",
+   "price": 369.1600036621094,
+   "chg": -2.421231625283642,
+   "cap": 1914.638434304,
+   "cur": "$"
+  },
+  {
+   "name": "ASML",
+   "code": "ASML",
+   "price": 1305.530029296875,
+   "chg": -2.0240128107410884,
+   "cap": 503.17443072,
+   "cur": "$"
+  },
+  {
+   "name": "Intel",
+   "code": "INTC",
+   "price": 59.26408004760742,
+   "chg": -5.238120914556272,
+   "cap": 315.020050432,
+   "cur": "$"
+  },
+  {
+   "name": "SK Hynix",
+   "code": "000660",
+   "price": NaN,
+   "chg": NaN,
+   "cap": 910378.7163648,
+   "cur": "₩"
+  },
+  {
+   "name": "Samsung",
+   "code": "005930",
+   "price": NaN,
+   "chg": NaN,
+   "cap": 1273081.725190144,
+   "cur": "₩"
+  },
+  {
+   "name": "AMAT",
+   "code": "AMAT",
+   "price": 330.385009765625,
+   "chg": -4.391419116848342,
+   "cap": 262.192693248,
+   "cur": "$"
+  }
+ ],
+ "tocs": [
+  null,
+  null
+ ],
+ "notices": [],
+ "data": {
+  "edition_summary": "소모품 병목과 연마 계면의 물리화학",
+  "market_insight": {
+   "headline": "하드웨어 조정기 이면에 숨겨진 소모품 패권 경쟁",
+   "bullets": [
+    "**패드 공급망 확충** — 엔테그리스의 미국·대만 생산능력 2배 증설은 공정 집약도 상승을 입증, ==소모품 교체 주기 단축==에 선제 대응.",
+    "**특허 방어벽 구축** — 엔테그리스의 대만·중국 슬러리 특허 방어 성공으로 첨단 노드 슬러리 진입 장벽 공고화.",
+    "**포스트 세정 시장 연동** — 미세 입자 제어 슬러리가 2035년까지 6~8% 성장 전망을 보이며 결함 제어가 수율 핵심 축으로 부상."
+   ],
+   "longread": {
+    "title": "설비 증설 지연 속에서 심화되는 CMP 소모품의 단위 면적당 가치",
+    "dek": "장비사 밸류에이션 조정 이면에서 패드 증설과 슬러리 특허 분쟁이 가리키는 소모품 독점화 경로",
+    "paragraphs": [
+     "AMAT의 목표주가 하향과 글로벌 반도체 장비 및 파운드리 지표의 일시적 조정은 시장 참여자들로 하여금 캐펙스 집행 사이클의 둔화를 점치게 만든다. 그러나 이는 웨이퍼 투입량과 공정 스텝 수의 질적 변화를 간과한 단편적 해석이다. 첨단 패키징과 고단화 메모리 구조가 정착되면서 단위 면적당 요구되는 화학기계적 평탄화(CMP)의 횟수와 엄격성은 오히려 구조적으로 상승 곡선을 그리고 있다.",
+     "엔테그리스가 미국과 대만에서 CMP 패드 제조 용량을 2배 이상 확대하기로 결정하고, 대만 및 중국 법원에서 슬러리 핵심 특허를 방어해 낸 정황은 단순한 설비 투자가 아니다. 이는 선행 파운드리와 고대역폭 메모리 라인에서 패드의 마모와 슬러리 유동성이 공정 한계선에 다다랐음을 방증한다. 후지필름의 대만 신공장 완공 및 미국 내 1,800만 달러 규모 증설 역시 계면 화학 소재의 현지화 및 조달 안정화가 첨단 팹 유치의 본질적 병목임을 드러낸다.",
+     "동시에 IndexBox의 분석에 나타나듯, 첨단 노드 웨이퍼 투입 증가에 따른 입자 제거 슬러리 시장의 6~8% 성장 전망은 결함 제어의 난도가 임계치를 넘었음을 시사한다. 장비 증설이 멈춰도 회로의 종횡비 증가와 다층 적층에 수반되는 웨이퍼당 CMP 체류 시간은 늘어나며, 이는 장비 공급사 대비 소모품 제조사의 가격 결정력을 구조적으로 강화한다. 입자 잔류와 디싱(Dishing)을 억제하는 고선택비 배합 기술이 장비의 물리적 한계를 메우는 핵심 기제로 전환되고 있다.",
+     "만약 선단 공정 로드맵에서 결함 허용 기준이 완화되거나, 연마 입자를 완전히 배제하는 연마제 무함유(Abrasive-free) 기술 등이 예상보다 빠르게 상용화되어 전통적인 패드-슬러리 계면 기구를 대체한다면, 현재 진행되는 대규모 패드 증설과 슬러리 특허 장벽의 ==경제적 해자==는 급격히 잠식될 위험이 존재한다."
+    ],
+    "pull_quote": "장비 증설의 속도가 둔화되는 국면에서도 다층 박막화가 요구하는 단위 웨이퍼당 연마 체류 시간과 소모품 소비율은 줄어들지 않는다.",
+    "watch": [
+     "엔테그리스 미국·대만 신규 패드 증설 라인의 본격 가동 및 공급 점유율 변화",
+     "ChEmpower 등 연마제 무함유(Abrasive-free) 연마 공열 기술의 상용 팹 침투 속도",
+     "파운드리 첨단 노드 라인의 입자 결함 허용 한계 강화 추이"
+    ]
+   }
+  },
+  "industry_needs": [
+   {
+    "need": "첨단 패키징 전용 평탄화",
+    "pain": "적층 패키징의 이종 소재 단차로 인한 디싱 및 수율 저하",
+    "refs": [
+     6,
+     12
+    ]
+   },
+   {
+    "need": "소모품 글로벌 공급망 안정화",
+    "pain": "미국·대만 생산 기지 분산에 따른 품질 균일도 확보 필요",
+    "refs": [
+     1,
+     8,
+     10
+    ]
+   },
+   {
+    "need": "웨이퍼 표면 잔류 입자 극소화",
+    "pain": "미세 노드 진입에 따른 나노스케일 결함 허용 한계 초과",
+    "refs": [
+     15,
+     16
+    ]
+   }
+  ],
+  "cmp_tech": [
+   {
+    "tag": "첨단 패키징 슬러리",
+    "title": "이종 접합 계면 제어를 위한 **스택플레인** 플랫폼 분석",
+    "lede": "첨단 패키징 구조에서 발생하는 이종 재료의 연마 속도 불균일을 해소하기 위한 화학적 배합 설계 고도화.",
+    "points": [
+     {
+      "label": "배경",
+      "text": "HBM 및 다층 패키징 증가로 인한 마이크로 범프와 유전체 계면의 평탄화 요구 확대."
+     },
+     {
+      "label": "핵심 기술",
+      "text": "선택적 화학 흡착층 형성을 통한 서로 다른 박막 간 침식률 균형 유지."
+     },
+     {
+      "label": "효과",
+      "text": "단차 발생 억제 및 적층 공정 중 발생하는 다이 간 접합 불량 최소화."
+     },
+     {
+      "label": "시사점",
+      "text": "메탈 배선과 유전막을 동시 연마하는 다성분계 배합 설계 기술 내재화 필수."
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "6–8%",
+      "label": "입자 제거 슬러리 연평균 시장 성장률"
+     }
+    ],
+    "refs": [
+     6,
+     12,
+     15
+    ],
+    "players": [
+     {
+      "name": "Qnity",
+      "role": "슬러리",
+      "activity": "첨단 패키징 전용 Stackplane CMP 슬러리 플랫폼 출시 발표",
+      "refs": [
+       12
+      ]
+     },
+     {
+      "name": "케이씨텍",
+      "role": "장비",
+      "activity": "HBM 투자 확대에 따른 전임상 평탄화 장비 및 관련 소재 포트폴리오 부각",
+      "refs": [
+       6,
+       7
+      ]
+     },
+     {
+      "name": "엔테그리스",
+      "role": "슬러리",
+      "activity": "대만 및 중국에서 CMP 슬러리 관련 핵심 특허 유효성 입증",
+      "refs": [
+       11
+      ]
+     }
+    ],
+    "longread": {
+     "title": "첨단 패키징 CMP에서 계면 선택비가 결정하는 수율의 상한선",
+     "dek": "이종 소재 동시 노출 환경에서 디싱을 억제하기 위한 화학적 흡착막 제어와 전단 응력 전달",
+     "paragraphs": [
+      "패키징 레벨에서의 CMP는 전공정(FEOL)의 유전체 평탄화와는 완전히 다른 화학적 및 기계적 메커니즘을 요구한다. 구리와 저유전율 산화막, 폴리머가 동시에 노출되는 첨단 패키징 평탄화에서는 연마제 입자의 물리적 타격력보다 부식 방지제와 킬레이트제가 형성하는 수 나노미터 두께의 표면 패시베이션 층의 역학적 안정성이 결과의 성패를 가른다. Qnity가 발표한 Stackplane 플랫폼은 이러한 복합 계면에서 박막별 연마 속도(Removal Rate)의 상대적 비율을 정밀하게 제어하려는 업계의 전형적인 시도를 대변한다.",
+      "종래의 슬러리 시스템은 단일 타깃 물질의 고속 제거에 집중되어 있었으나, 다층 접합 구조에서는 취약한 유전막 침식(Erosion)과 금속 라인의 과도한 디싱이 심각한 인터커넥트 저항 편차를 유발한다. 부동태 피막이 전단 응력을 견디는 한계 강도와, 연마 입자가 진입하여 기계적 박리를 일으키는 에너지 장벽 사이의 밸런스를 잡지 못하면 국소적 압력 집중으로 인한 층간 박리가 발생한다. 따라서 고밀도 입자 슬러리의 분산도 제어와 계면활성제 복합체의 정교한 정렬이 요구된다.",
+      "케이씨텍과 같은 장비 및 소재 통합 기업의 관점에서 볼 때, 첨단 패키징용 슬러리는 정밀 압력 제어가 가능한 연마 헤드 기술과 결합될 때 비로소 진가를 발휘한다. 저압 연마 환경에서 화학적 에칭 속도를 일정 수준으로 묶어두면서 패드와 웨이퍼 접촉면 사이의 유체역학적 슬러리 유입을 극대화하는 슬러리 유동 특성이 뒷받침되지 않으면 후속 본딩 결합력 저하라는 2차 피해로 직결된다.",
+      "그러나 무연마제(Abrasive-free) CMP 기술이 전기화학적 보조 기구와 결합하여 평탄화 균일도를 확보하는 단계에 도달하거나, 계면 접합 공정이 CMP 단계를 건너뛰는 하이브리드 본딩 대체재로 선회할 경우, 복잡한 다성분계 ==복합 슬러리 제형==의 상업적 가치는 급속히 축소될 수 있다."
+     ],
+     "pull_quote": "다층 복합 박막의 평탄화는 연마 입자의 기계적 충돌보다 표면 패시베이션 피막이 감내할 수 있는 임계 전단 응력의 차이에서 결판난다.",
+     "watch": [
+      "첨단 패키징 라인 내 Stackplane 등 전용 플랫폼의 채택률",
+      "하이브리드 본딩용 CMP 단계에서의 침식 허용치 축소 동향",
+      "국내 소부장 밸류체인의 첨단 패키징 맞춤형 슬러리 평가 진척도"
+     ]
+    },
+    "diagram": {
+     "title": "첨단 패키징 이종 접합 박막의 CMP 구조",
+     "abrasive": "Silica",
+     "pad": "Polyurethane Pad",
+     "polish_stop_after": 1,
+     "layers": [
+      {
+       "name": "Passivation Overlay",
+       "material": "SiO2",
+       "role": "표면 보호층",
+       "thickness": 0.8,
+       "remove": true
+      },
+      {
+       "name": "Cu Interconnect",
+       "material": "Cu",
+       "host": "SiO2",
+       "pattern": "inlaid",
+       "dishing": true,
+       "role": "전도 배선",
+       "thickness": 1.2
+      },
+      {
+       "name": "Barrier Layer",
+       "material": "TaN",
+       "role": "확산 방지",
+       "thickness": 0.1,
+       "remove": false
+      },
+      {
+       "name": "Substrate Wafer",
+       "material": "Si",
+       "role": "지지 기판",
+       "thickness": 5.0,
+       "remove": false
+      }
+     ],
+     "caption": "연마 공정 시 구리 라인의 디싱 방지와 산화막 평탄화를 동시에 달성하기 위한 **다층 박막 연마 정지 메커니즘**."
+    }
+   },
+   {
+    "tag": "연마 패드 메커니즘",
+    "title": "열 형상기억 폴리우레탄을 활용한 **무다이아몬드 패드 컨디셔닝** 패러다임",
+    "lede": "다이아몬드 디스크에 의한 마모성 컨디셔닝을 지양하고 열역학적 형상 회복으로 조도를 유지하는 차세대 기술.",
+    "points": [
+     {
+      "label": "배경",
+      "text": "전통적 다이아몬드 디스크 드레싱으로 인한 패드 마모 debris 및 수명 단축 문제 해소."
+     },
+     {
+      "label": "핵심 기술",
+      "text": "폴리우레탄 원료의 열 형상기억 특성을 자극하여 온도 인가로 표면 아스페리티 자가 복원."
+     },
+     {
+      "label": "효과",
+      "text": "패드 잔여 이물 저감, 공정 수명 연장 및 미세 결함 발생 경로 원천 차단."
+     },
+     {
+      "label": "시사점",
+      "text": "패드와 슬러리 계면 거칠기의 안정화가 슬러리 분산 안정성과 직결됨을 확인."
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "> 2x",
+      "label": "엔테그리스 CMP 패드 생산능력 확대 배수"
+     }
+    ],
+    "refs": [
+     5,
+     8,
+     10
+    ],
+    "players": [
+     {
+      "name": "엔테그리스",
+      "role": "패드",
+      "activity": "미국 및 대만 공장에서 CMP 패드 생산 용량 2배 이상 증설 진행",
+      "refs": [
+       8,
+       10
+      ]
+     },
+     {
+      "name": "후지필름",
+      "role": "소재",
+      "activity": "대만 반도체 소재 공장 완공 및 미국 내 생산 인프라 확충 지속",
+      "refs": [
+       1,
+       24
+      ]
+     }
+    ],
+    "longread": {
+     "title": "기계적 절삭에서 열역학적 표면 회복으로: CMP 패드 트라이볼로지의 진화",
+     "dek": "미시적 조도 제어가 슬러리 입자의 계면 유입과 나노 스크래치 형성에 미치는 결정적 영향",
+     "paragraphs": [
+      "CMP 공정의 제거율을 결정하는 트라이볼로지 모델의 핵심은 패드 아스페리티(돌기)와 연마 입자, 웨이퍼 표면 간의 삼체 접촉(Three-body contact) 기구다. 전통적으로 폴리우레탄 패드는 연마가 진행됨에 따라 플라스틱 변형을 겪으며 돌기가 눕는 현상(Pad glazing)이 발생한다. 이를 해결하기 위해 사용해 온 다이아몬드 컨디셔너 디스크는 패드 표면을 미세하게 깎아내어 새로운 돌기를 형성하지만, 필연적으로 대량의 폴리우레탄 마모 입자(Debris)를 양산하며 패드 자체의 두께를 소모시킨다.",
+      "ECS 논문에서 제시된 형상기억 폴리우레탄 기술은 다이아몬드 절삭에 의존하던 패드 조도 재생 방식을 열역학적 상전이 및 탄성 회복 과정으로 치환할 수 있음을 실험적으로 증명했다. 노출 시간보다 가열 온도의 상승이 표면 돌기 복원에 훨씬 지배적인 영향을 미친다는 사실은, 고분자 사슬의 완화 시간(Relaxation time)이 열적 활성화 에너지 장벽을 넘는 속도론적 과정에 의해 규정됨을 의미한다. 이는 패드 마모 잔여물로 인한 마이크로 스크래치 위험을 구조적으로 배제하는 기술적 돌파구를 제공한다.",
+      "엔테그리스가 대규모 패드 증설을 단행하는 배경에는 이처럼 패드 표면 형상과 홈(Groove)의 구조적 지속성이 차세대 미세 노드에서 슬러리 입자 분산도 유지의 결정적 요인으로 부각되었기 때문이다. 패드 아스페리티의 높이 분포가 균일해야만 슬러리 내 연마 입자가 국소 응집을 일으키지 않고 단분산 상태로 연마 영역에 진입할 수 있다. 패드 조도의 안정화는 곧 슬러리의 화학적 분산 안정성이 실제 연마력으로 변환되는 효율을 담보한다.",
+      "다만, 열풍 또는 국소 가열 시스템의 팹 내 도입은 장비 내부의 열 구배를 유발하여 슬러리 자체의 반응 속도와 pH 밸런스를 국소적으로 흔들 수 있다는 치명적 역효과를 수반한다. 만약 열 인가에 따른 슬러리 화학종의 변성이 조도 회복에 따른 이점을 상쇄한다면, ==열 구동형 컨디셔닝== 모델은 양산 라인의 엄격한 공정 윈도우를 통과하지 못할 수 있다."
+     ],
+     "pull_quote": "다이아몬드로 패드를 깎아내어 얻는 조도는 새로운 돌기뿐 아니라 팹 수율을 위협하는 미세 마모 입자까지 함께 낳는다.",
+     "watch": [
+      "엔테그리스 등 메이저 패드 사의 무컨디셔너/열복원 특허 출원 추이",
+      "열 인가식 패드 복원 장치와 슬러리 온도 제어 모듈 간의 간섭 시험 데이터",
+      "다이아몬드 디스크 마모 입자가 유발하는 결함 검출 빈도 통계"
+     ]
+    },
+    "diagram": {
+     "title": "형상기억 패드 표면 아스페리티의 열 회복 기구",
+     "abrasive": "Alumina",
+     "pad": "Polyurethane Pad",
+     "polish_stop_after": 1,
+     "layers": [
+      {
+       "name": "Recovered Asperity",
+       "material": "poly-Si",
+       "role": "표면 돌기층",
+       "thickness": 0.5,
+       "remove": true
+      },
+      {
+       "name": "Deformed Bulk Pad",
+       "material": "SiO2",
+       "role": "탄성 지지층",
+       "thickness": 2.0,
+       "remove": false
+      },
+      {
+       "name": "Subpad Support",
+       "material": "Si",
+       "role": "베이스 플레이트",
+       "thickness": 3.0,
+       "remove": false
+      }
+     ],
+     "caption": "물리적 절삭 없이 온도 제어를 통해 표면 아스페리티를 재생하는 **열 형상기억 폴리우레탄 연마 패드 계면 모델**."
+    }
+   }
+  ],
+  "papers": [
+   {
+    "toc": {
+     "problem": "알루미나 분산 불안정",
+     "approach": "실리카 졸 표면 흡착 개질",
+     "outcome": "제타전위 -39.1 mV 확보",
+     "outcome_figure": "SiO2 10 wt%"
+    },
+    "points": [
+     {
+      "label": "문제",
+      "text": "알루미나 연마제는 높은 재료 제거율을 지니나 낮은 현탁 안정성이 성능 제한 요소임."
+     },
+     {
+      "label": "접근",
+      "text": "실리카 졸과 3종 유기 분산제(CTAB, SDS, PVP)의 분산 거동 영향을 체계적으로 비교 평가."
+     },
+     {
+      "label": "결과",
+      "text": "실리카 졸 함량 10 wt%에서 제타전위 -39.1 mV와 균일 입자 분포를 보이며 최적 분산 달성."
+     },
+     {
+      "label": "시사점",
+      "text": "정전기적·화학적 상호작용으로 형성된 치밀한 흡착층이 알루미나의 응집을 억제함을 규명."
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "10 wt %",
+      "label": "최적 분산 달성 실리카 졸 SiO2 함량"
+     },
+     {
+      "value": "-39.1 mV",
+      "label": "최적 상태에서의 알루미나 현탁액 제타전위"
+     }
+    ],
+    "review": {
+     "verdict": "무기 나노 콜로이드를 단분자 계면활성제 대체재로 활용하여 알루미나의 고제거율과 분산 안정성을 양립시킨 수작.",
+     "strengths": [
+      "CTAB, SDS, PVP 등 기존 유기 분산제 대비 실리카 졸의 탁월한 분산 성능을 명확히 대조 입증.",
+      "단순 정전기 차폐를 넘어 화학적 결합을 동반한 치밀한 흡착층 형성 메커니즘을 규명."
+     ],
+     "limits": [
+      "실리카 졸 10 wt% 초과 시 분산성이 다시 저하되는 응집 메커니즘에 대한 구조적 고찰 부족.",
+      "실제 CMP 연마 환경에서의 제거율(MRR) 및 웨이퍼 결함 데이터가 초록에 제시되지 않음."
+     ],
+     "for_us": "당사 알루미나 슬러리 배합에 10 wt% 미만의 산성/중성 실리카 졸을 투입하여 제타전위 반전 거동을 추적한다. 알루미나 표면의 양전하와 실리카 졸의 음전하가 이루는 정전기적 헤테로 응집점을 피해 급속 혼합 방식을 도입해야 한다. 형성된 실리카-알루미나 하이브리드 입자의 슬러리 경시 안정성과 실제 금속 박막 연마 시 스크래치 저감률을 즉시 비교 평가한다."
+    },
+    "title": "Preparation of Stable Alumina Suspensions for Chemical Mechanical Polishing",
+    "journal": "Langmuir",
+    "year": "2026",
+    "doi": "10.1021/acs.langmuir.6c01217",
+    "authors_list": [
+     "Fang Luo",
+     "Wenqi Tang",
+     "Zean Teng",
+     "Haonan Li",
+     "Qihang Zhang",
+     "Yue Hu",
+     "Jiao Zhang",
+     "Chaopeng Fu"
+    ],
+    "corresponding_display": "Wenqi Tang",
+    "corresponding_label": "Corresponding",
+    "affiliation": "Shanghai Jiao Tong University",
+    "cited_by": 0,
+    "openalex": "https://openalex.org/W7162933328",
+    "verified": true
+   },
+   {
+    "toc": {
+     "problem": "4H-SiC 연마 한계",
+     "approach": "세리아-과망간산칼륨-양이온 조합",
+     "outcome": "MRR 777 nm/h 달성",
+     "outcome_figure": "Sq 0.06 nm"
+    },
+    "points": [
+     {
+      "label": "문제",
+      "text": "화합물 반도체 SiC 기판의 극도로 높은 경도로 인한 낮은 제거율 및 표면 제어 곤란."
+     },
+     {
+      "label": "접근",
+      "text": "2 wt% 세리아에 0.025 mol/L KMnO4와 양이온 계면활성제를 첨가한 산성(pH 4.0) 슬러리 설계."
+     },
+     {
+      "label": "결과",
+      "text": "최대 재료 제거율(MRRmax) 777 nm/h 및 표면 조도(Sq) 0.06 nm의 초정밀 가공 구현."
+     },
+     {
+      "label": "시사점",
+      "text": "강산화제와 양이온 계면활성제의 조합이 세리아 표면 반응 활성화와 결함 억제를 유도."
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "777 nm/h",
+      "label": "4H-SiC 최대 재료 제거율(MRRmax)"
+     },
+     {
+      "value": "0.06 nm",
+      "label": "가공 후 달성된 표면 조도(Sq)"
+     },
+     {
+      "value": "2 wt%",
+      "label": "배합에 사용된 세리아(CeO2) 농도"
+     },
+     {
+      "value": "0.025 mol/L",
+      "label": "투입된 과망간산칼륨(KMnO4) 산화제 농도"
+     },
+     {
+      "value": "pH 4.0",
+      "label": "최적 슬러리 산도 조건"
+     }
+    ],
+    "review": {
+     "verdict": "세리아의 화학적 스캐빈징과 강산화제의 산화막 형성, 양이온 계면활성제의 흡착 제어를 결합한 교과서적 조성 설계.",
+     "strengths": [
+      "고경도 4H-SiC 기판에서 0.06 nm라는 원자 단위 극저조도(Sq)를 구현.",
+      "산소 전달 능력이 우수한 세리아와 KMnO4의 시너지를 정량적 농도로 규명."
+     ],
+     "limits": [
+      "망간 이온 잔류로 인한 오염 문제 및 후속 포스트 CMP 세정성 평가 부재.",
+      "양이온 계면활성제의 구체적 화학 구조 및 분자량에 따른 영향 누락."
+     ],
+     "for_us": "세리아 기반 옥사이드 슬러리 시스템에 산화환원 전위 조절제와 양이온 첨가제를 결합하는 기법을 벤치마킹한다. 강산화 환경에서 세리아 입자의 표면 Ce3+/Ce4+ 비가 분산 안정성에 미치는 변화를 먼저 측정해야 한다. 고경도 막질 연마 시 계면활성제가 입자의 전단 응력을 완충하여 조도를 0.1 nm 이하로 제압하는 메커니즘을 금속 산화막 배합에 전용한다."
+    },
+    "title": "Study on Ceria Slurry for Chemical Mechanical Polishing of 4H-SiC",
+    "journal": "China Semiconductor Technology International Conference (CSTIC)",
+    "year": "2024",
+    "doi": "10.1109/cstic61820.2024.10531969",
+    "authors_list": [
+     "Sihui Qin",
+     "Baoguo Zhang",
+     "Yijun Wang",
+     "Yang Liu",
+     "Dexing Cui",
+     "Min Liu",
+     "Wenhao Xian"
+    ],
+    "corresponding_display": "Wenhao Xian",
+    "corresponding_label": "Senior Author",
+    "affiliation": "Hebei University of Technology",
+    "cited_by": 2,
+    "openalex": "https://openalex.org/W4398225149",
+    "verified": true
+   }
+  ],
+  "study": {
+   "why_it_matters": [
+    {
+     "label": "왜",
+     "text": "패드 표면 거칠기와 아스페리티 접촉 역학은 슬러리 입자가 웨이퍼 계면에 전달하는 실효 하중을 결정함."
+    },
+    {
+     "label": "연결",
+     "text": "안정적인 패드 조도 유지 메커니즘을 이해해야 슬러리 배합 시 불필요한 결함 유발 첨가제를 줄일 수 있음."
+    }
+   ],
+   "concept": {
+    "title": "Greenwood-Williamson 접촉 역학 모델 기반 실효 접촉 면적과 프레스톤 제거율",
+    "equation": "MRR = k_p \\cdot P \\cdot V = K \\sum_{i} \\int_{d}^{\\infty} (z - d)^{3/2} \\phi(z) dz",
+    "equation_note": "MRR은 프레스톤 계수(k_p), 압력(P), 속도(V)의 곱으로 표현되며, 미시적으로는 패드 표면 아스페리티 높이 분포 phi(z)와 웨이퍼 분리 거리 d에 의해 접촉 돌기들의 압입 깊이 적분치로 결정됨.",
+    "points": [
+     {
+      "label": "의미",
+      "text": "거칠기가 지나치게 낮으면 글레이징으로 슬러리 포집 능력이 상실되고, 과도하면 국소 응력 집중으로 스크래치가 급증함."
+     },
+     {
+      "label": "한계",
+      "text": "전통적인 기계적 드레싱은 다이아몬드 압입에 의해 패드 자체의 소성 변형 및 유기 파편 생성을 피할 수 없음."
+     },
+     {
+      "label": "확장",
+      "text": "형상기억 고분자의 열 복원 기구를 접목하면 아스페리티 분포 phi(z)를 기계적 절삭 없이 통계적 최적 범위로 복구 가능."
+     }
+    ],
+    "curve": {
+     "title": "패드 표면 조도(Ra)에 따른 재료 제거율(MRR) 및 결함 밀도 상관관계",
+     "shape": "valley",
+     "x_label": "패드 표면 거칠기 (Ra, µm)",
+     "y_label": "공정 결함 지수 (Defect Index)",
+     "regions": [
+      {
+       "from": 0.0,
+       "to": 0.3,
+       "label": "글레이징 영역"
+      },
+      {
+       "from": 0.3,
+       "to": 0.7,
+       "label": "최적 연마 윈도우"
+      },
+      {
+       "from": 0.7,
+       "to": 1.0,
+       "label": "응력집중 결함구역"
+      }
+     ],
+     "marks": [
+      {
+       "at": 0.5,
+       "label": "최적 조도 (Sq 0.06nm 달성점)"
+      }
+     ],
+     "caption": "표면 조도가 너무 낮으면 미끄러짐과 잔류물이 늘어나고, 너무 높으면 이상 압입으로 결함이 급증하여 0.5 µm 부근에서 결함 지수가 최저를 형성함."
+    },
+    "diagram": null
+   },
+   "readings": [
+    {
+     "focus": "트라이볼로지 총론 중 윤활 및 마모 표면 공학 섹션에서 **삼체 접촉 메커니즘**의 이론적 수식 전개 검토.",
+     "title": "A review of recent advances in tribology",
+     "journal": "Friction",
+     "year": "2020",
+     "doi": "10.1007/s40544-020-0367-2",
+     "authors_list": [
+      "Yonggang Meng",
+      "Jun Xu",
+      "Zhongmin M. Jin",
+      "Braham Prakash",
+      "Yuanzhong Hu"
+     ],
+     "corresponding_display": "Jun Xu",
+     "corresponding_label": "Corresponding",
+     "affiliation": "State Key Laboratory of Tribology",
+     "cited_by": 652,
+     "openalex": "https://openalex.org/W3014192865",
+     "verified": true,
+     "type": "Seminal",
+     "authors": "Yonggang Meng et al."
+    },
+    {
+     "focus": "하이드로겔 네트워크의 기계적 이종성과 불완전성을 극복하기 위한 **고분자 가교 결합** 및 강도 보강 메커니즘 분석.",
+     "title": "Evolution of Hybrid Hydrogels: Next-Generation Biomaterials for Drug Delivery and Tissue Engineering",
+     "journal": "Gels",
+     "year": "2024",
+     "doi": "10.3390/gels10040216",
+     "authors_list": [
+      "Md Mohosin Rana",
+      "Hector De la Hoz Siegler"
+     ],
+     "corresponding_display": "Hector De la Hoz Siegler",
+     "corresponding_label": "Corresponding",
+     "affiliation": "University of Calgary",
+     "cited_by": 262,
+     "openalex": "https://openalex.org/W4393094445",
+     "verified": true,
+     "type": "Review",
+     "authors": "Md Mohosin Rana et al."
+    },
+    {
+     "focus": "폴리우레탄의 열 형상기억 거동 시험에서 노출 시간 대비 **온도 인가 조건**이 돌기 회복률에 미친 유의차 확인.",
+     "title": "Development of Novel Conditioning Method Using Thermal Shape Memory Characteristics of Polyurethane CMP Pad",
+     "journal": "ECS Journal of Solid State Science and Technology",
+     "year": "2024",
+     "doi": "10.1149/2162-8777/ad2cfc",
+     "authors_list": [
+      "Jangwon Seo",
+      "Sanghuck Jeon",
+      "Jongwook Yoon",
+      "Joonho An",
+      "Yongsoo Choi",
+      "Hyunho Seok",
+      "Seunghwan Lee",
+      "Pengzhan Liu",
+      "Wookyung Jeon",
+      "Taesung Kim"
+     ],
+     "corresponding_display": "Taesung Kim",
+     "corresponding_label": "Corresponding",
+     "affiliation": "Sungkyunkwan University",
+     "cited_by": 8,
+     "openalex": "https://openalex.org/W4392153739",
+     "verified": true,
+     "type": "Recent",
+     "authors": "Jangwon Seo et al."
+    }
+   ],
+   "patents": [
+    {
+     "key_claim": "금속 표면 연마 시 디싱 및 결함률 저감을 위해 패드 미세 구조의 특정 탄성 계수와 홈 패턴을 규정한 청구항 확인.",
+     "number": "JP7260698B2",
+     "title": "chemical mechanical polishing pad",
+     "assignee": "ローム アンド ハース エレクトロニック マテリアルズ シーエムピー ホウルディングス インコーポレイテッド",
+     "year": "2017",
+     "verified": true
+    },
+    {
+     "key_claim": "기판 홀더 회전 및 직교 세정 장치를 통해 연마 후 기판 표면의 잔류 입자를 분리하는 하우징 및 유체 공급 구조 분석.",
+     "number": "CN104956467B",
+     "title": "Method and apparatus for the base-plate cleaning after chemical-mechanical …",
+     "assignee": "应用材料公司",
+     "year": "2013",
+     "verified": true
+    }
+   ],
+   "plan": [
+    {
+     "time": "08:30",
+     "minutes": 30,
+     "task": "R3 논문을 정독하며 폴리우레탄 패드의 열 회복 조건과 기존 다이아몬드 디스크 컨디셔닝의 조도 유지 성능 비교 정리"
+    },
+    {
+     "time": "09:00",
+     "minutes": 30,
+     "task": "P1의 실리카 졸 개질 알루미나 분산 데이터와 T1 특허의 패드 기계적 특성을 매핑하여 당사 슬러리 접촉 응력 해석표 작성"
+    },
+    {
+     "time": "09:30",
+     "minutes": 30,
+     "task": "T2 특허의 세정 기구와 IndexBox 입자 제거 슬러리 시장 동향을 바탕으로 고분산 슬러리의 세정성 검증 프로토콜 설계"
+    }
+   ],
+   "self_check": [
+    {
+     "q": "실리카 졸을 이용해 알루미나 현탁액을 안정화할 때 최적의 분산 안정성을 보이는 SiO2 농도와 달성되는 제타전위는 얼마인가?",
+     "a": "SiO2 함량 10 wt%에서 균일한 입자 분포와 함께 -39.1 mV의 제타전위를 달성하여 최적의 분산 안정성을 보인다."
+    },
+    {
+     "q": "ECS 논문(R3)에 따르면 열 형상기억 폴리우레탄 패드의 표면 복원 시험에서 시간과 온도 중 어느 인자가 더 지배적인 영향을 미치는가?",
+     "a": "열 회복 측면에서 노출 시간을 늘리는 것보다 가열 온도를 상승시키는 것이 패드 표면 돌기 복원에 훨씬 더 큰 영향을 미친다."
+    },
+    {
+     "q": "4H-SiC 연마 연구(P2)에서 2 wt% 세리아와 0.025 mol/L KMnO4, 양이온 계면활성제를 적용해 얻은 최대 연마율과 표면 조도는 각각 얼마인가?",
+     "a": "최대 재료 제거율(MRRmax)은 777 nm/h이며, 달성된 최종 표면 조도(Sq)는 0.06 nm이다."
+    }
+   ],
+   "theme": "패드 소재·컨디셔닝과 표면 거칠기"
+  },
+  "news": [
+   {
+    "title": "Fujifilm Completes New Semiconductor Materials Plant in Taiwan",
+    "source": "THE ELEC, Korea Electronics Industry Media",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84eVJJX2gwQzhSUzB3R1h5UE13enRFajlqcmxlWk02eENUMUlwM1B1TjFBdkxMX1VsZ000d052el9TenlpUFpsWHhtSjVGWGRXdGE5REVtcWVoR1JHakVMcVNIdVZfM1U?oc=5",
+    "date": "2026-12-02",
+    "lang": "en"
+   },
+   {
+    "title": "Why is Entegris stock soaring today",
+    "source": "StockStory",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdVNEV0Ytb0NLT0l1Xy1QUzhUUG16NGYwaXRGX3lQS3RzVXFaZUNfVXhVZVoxR2FBY21mWmE3ZTRoUVF2bGpFQXhCR1dDcTVPY2xUNy1YYWVBdW1BM3M2eVRGU0ZnNVZkN3h6MjVPc1IyZjhsNHdNTFRYTVh5cExfVTVQRS1NRFYtcTlPbWRaWExoVFVsWW9US0xuenBIUQ?oc=5",
+    "date": "2026-12-02",
+    "lang": "en"
+   },
+   {
+    "title": "인테그리스 뉴욕 증시서 6% 상승 마감",
+    "source": "شبكة تواصل الإخبارية",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83bFBfdWV6VktDMHNuSnZXUWZYdXdUMFdTS2hfS3JlQXZlVTRxbUcxM09QTHV3R3BpXy1PMEtCMTBkYW5mUy1Qa0hMZ2tQVlhRZDhJ?oc=5",
+    "date": "2026-12-02",
+    "lang": "ko"
+   },
+   {
+    "title": "인테그리스 뉴욕 증시서 6% 상승 마감 : 기업주식정보",
+    "source": "재경일보",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pT25fZ1ZuTVdIWWdUZFpXNnlfMmlOWnhqVGhaeWw2Z0tTLWpXbEJKOUt5OG5PT1NzV28xRy1aUE9QQUxEYnJkb0pSRQ?oc=5",
+    "date": "2026-12-02",
+    "lang": "ko"
+   },
+   {
+    "title": "엔테그리스, CMP 패드 생산능력 2배 이상 확대 목표",
+    "source": "토큰포스트",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iN1BRVVNxWklPclNaVlNSYjhjNlNkMzFsWC1seG9UU3liV0p2a19IbVZJRkVTS0dNU0JobDhaSzd6akZvQndXUEVfeUhYcEVHVmFr0gFYQVVfeXFMTUJ0SW5IcGl1LUhMZTJjU0tsZTZQQTJPekVsbkRrUzVjeXBGcmpNR1ZIMTJfOWFqLUVSVUIzUjMtWkg0TEIwbGkwaGlHNGJFMzh5TEpRUWEzUw?oc=5",
+    "date": "2026-12-02",
+    "lang": "ko"
+   },
+   {
+    "title": "삼성전자·SK하이닉스 HBM 투자 수혜 기대…소부장 종목으로 매수세 확산",
+    "source": "핀포인트뉴스",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuUFVDalY5aGpWMEFhQ1c0eHBnR1JaOVhmbEJUV2E5eUF0UXFEUlhYUkRmRkJnT1NMWktFZWVtVFZ5MXR6ci1VMDE2aDZiWk5OaXFMZFRaUks4ZlpXTDhIcEdKanl2RGFaMFlmVzFQRzhzYXNGN1hV0gF3QVVfeXFMUG5QVUNqVjloalYwQWFDVzR4cGdHUlo5WGZsQlRXYTl5QXRRcURSWFhSRGZGQmdPU0xaS0VlZW1UVnkxdHpyLVUwMTZoNmJaTk5pcUxkVFpSSzhmWldMOEhwR0pqeXZEYVowWWZXMVBHOHNhc0Y3WFU?oc=5",
+    "date": "2026-12-02",
+    "lang": "ko"
+   },
+   {
+    "title": "케이씨텍 주가, 급등세... 무슨 회사길래?",
+    "source": "금강일보",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PbElDdThFRlZQemIteVlnOExoWEs2V2dGQXBHWjFlbkIzbmVjVnNWLWZRdTRJSHRTY2w0UkM1MDZ3clFuYUFPd1BnSFhKZU5QcHktVUZqQ1VkVFpFRVBjdlFfMVQzRTdpTWc?oc=5",
+    "date": "2026-12-02",
+    "lang": "ko"
+   },
+   {
+    "title": "Entegris to more than double CMP pad manufacturing capacity in US & Taiwan",
+    "source": "Indian Chemical News",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaHJHTTM3UDhvQ3V2bHo5NkRrSTdBaTlMQVY0NXZqZE1GTXpjUFIyblBYdl93TXRHZ0pnVEI2clNnNUpHVEljQmVQWnh3NXp5MDRGa3Z2ZWhnel9ZUzlxWTdSZFAtRHp5QW54R2E2aEFHOERhSEFjOFQwLTMtWFBGWFA2UU01VzJKYUtZc0tkU1REd182cHI4SHpVRldEbnhwQmFOSE1mTWhsQWFoZGR0ZDNWTV9FSWNfM2NOU05FeUVZalFzS2fSAcYBQVVfeXFMT2hyR00zN1A4b0N1dmx6OTZEa0k3QWk5TEFWNDV2amRNRk16Y1BSMm5QWHZfd010R2dKZ1RCNnJTZzVKR1RJY0JlUFp4dzV6eTA0Rmt2dmVoZ3pfWVM5cVk3UmRQLUR6eUFueEdhNmhBRzhEYUhBYzhUMC0zLVhQRlhQNlFNNVcySmFLWXNLZFNURHdfNnByOEh6VUZXRG54cEJhTkhNZk1obEFhaGRkdGQzVk1fRUljXzNjTlNORXlFWWpRc0tn?oc=5",
+    "date": "2026-12-01",
+    "lang": "en"
+   },
+   {
+    "title": "Entegris to double CMP pad manufacturing capacity in US, Taiwan",
+    "source": "Investing.com",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYkgxY0gyMmllbGZYTVFBd0xlZ0hISDkxQ0VzcjJqMzFsdnRjemtrbzZKbkQ3X3NNUC1YaF84X3Mxb04zdTlJa1A2cVN1OTJQdUM4Q25UZHBTR25XSFRXTU5nazNMT3hRZm5uWjhKS0VfZEhVQ0Z6NnlOQUs4blFmZGxBS192alZpcHFGcWg3NU9xcnBDdVdnc1hLcmh0QWJoMHRHZnpvLUx4TGVGYWRmdlVpaWVWekNpNHJB?oc=5",
+    "date": "2026-12-01",
+    "lang": "en"
+   },
+   {
+    "title": "Entegris Announces Major Expansion of CMP Pad Manufacturing Capacity in the U.S. and Taiwan",
+    "source": "Business Wire",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPb1JscllFd0VWcmZKYWZTQmI5b2ptVnpHYzBJbHh2SUFsR0tKZFNBNDVRV2YtLUx6aWpxQWtiR0lZcTBFZ29xNS1KTmVPejlrZFlTdW9LMl9LZEhpb0FLbUt4WlU5eHF4aXBaNktCM2dRT1F0aGJzaGNIQTFveHphR19lN2Q1ZXAyLXh2b2Q5ZjFDWi0wR2N0dDFnSnIwb0NyNV9MbmZoQXV1SnFGeHpYV2s0RHd4bXVDNGNwRm5SeDJWUGVSN3BFOFRuLTBlU2I0bWo3ZWpEb0dhTWE5VVRzVXRn?oc=5",
+    "date": "2026-12-01",
+    "lang": "en"
+   },
+   {
+    "title": "Entegris patents upheld in Taiwan, China for CMP slurry tech",
+    "source": "scanx.trade",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbG5xTXpRTTQ1WnV4VURFZ3k2ang2MHhOdHEzM21qVGdBdzFyTENHQUpwWWtpUVhIblo5bU9CLVBxMml4X2tXcEY0NHhXdnBNcE9xeFdCdVlYb3RMNHNMZm91UUsybmtreWtVeU80dGxMek1xX21qcHBZZ1ZLS29VSUNPQkhZaXJpdWo5MExuN1Y0MVl5QW1nTjJCMzlJY2hEb013RHdraGlTaTY1ZUE?oc=5",
+    "date": "2026-12-01",
+    "lang": "en"
+   },
+   {
+    "title": "Qnity launches Stackplane CMP slurry platform for advanced packaging",
+    "source": "scanx.trade",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbWtKeEdUdFIxLWtQS2tnZTVGLUtrbkdhRzVKdzNVZGp3U3Q0R0NMczlsVFQ0aGN0Smt4MnZ4QWtqa0VRMzVwdDlscVpJWmxqMlRjcXdoTUFnbzhWUGRCYndGLThOeHlpWDY5MGFxVV9FazhUTzRSR3NDQTlxdUp1dGluMkI3S3Jqam15MHc3azlJWlRBWktfQjlEV0xIaWFFcE8xaGpaWk56Rm9HQndTejdmTTY3eVRCZk1MU2E0dE8?oc=5",
+    "date": "2026-12-01",
+    "lang": "en"
+   },
+   {
+    "title": "Entegris announces expansion of CMP pad manufacturing capacity in US, Taiwan",
+    "source": "TipRanks",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb3oyU0FZWHFId1FiNURvUjFZaGk1bHU0dlVydFFXYjEweGFUcHR1YUFNZS02cWx3S1JCaE5VQU5MeElyMmZhYmZ2SXdMbVBXYXZtcHlsbFdab3hBZ2pvRWRqUkNPYnZHcWpqRnNCLWdHRlRhSURnVVprczJnRW1XeFlNMVR3dUtqUThZcm1mWm9lWkhYemlua3dEWFQxVTlXOG9MR2FhMEpRbl9LeHlFaXpSZkY0Yy1OLXVIa2xtZXNFZUk?oc=5",
+    "date": "2026-12-01",
+    "lang": "en"
+   },
+   {
+    "title": "The Latest News In The R&D Field",
+    "source": "Semiecosystem",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZNEtzYk5xTTZBQmZ5N2pYODE4VFZQTzVnS25pYVZ6QXVKdUxNZ1dDM2dsRTVFOUpHOFg3YXdBUXBQQzBZeHd2N2cwakJHOUlLV1BEUjdfbnVLSGMyeU96cFc0UV9kbmQ4RmszNEJoWlNjNnlBbFh1NEFzcw?oc=5",
+    "date": "2026-12-01",
+    "lang": "en"
+   },
+   {
+    "title": "Particle Removal Slurries Market Forecast to 2035: Advanced-Node Wafer Starts to Drive 6–8% CAGR",
+    "source": "IndexBox",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWEpkZzlrQjZIYWdOMjZQVnFnZ1hwT0JDa2pFMHlkQVZjVk1saWVCSUt3SGV0MU1WbEhHM0w3Tk92MXEzeVdWY0JSSEhfQURLZ1U4UWl0dkxiTkpKUWhoMzNaNGJZSVJXRkt2LTdWVHdFNnF6aC0tYlZZSHhOMEFPdWdzRmpWQVBrY085Uzc3dEIzV1BCQmQ3M3ZjdWNXRl9oVW1PTk1MTVRqbzVSalNmM3pJT1BCMlZ1VkdEUUZEYkR0Zw?oc=5",
+    "date": "2026-12-01",
+    "lang": "en"
+   },
+   {
+    "title": "입자 제거 슬러리 시장 2035년 전망: 첨단 노드 웨이퍼 투입이 연평균 6~8% 성장 견인",
+    "source": "IndexBox",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeEF4d1o3MlBteHQ2VS1XdUNWU09wMVVMcWxEa2pCdEVpZnhRLV96XzQ4OHNpcVNBbWZqN2pBcGtYZ1BQc0F4VVJOV2dDdUFZRjFtcDVldGp1SlRGNE5ocC12ZkxjN29UUVNIMU0tNW44QzZLTW9mV3pTc21hdVJOVFB6YnhZOTlYdFh1eVhyaFpOb2F4Q29JeTJQNkRsUDJMMU9fenRId1llR0xqOFROT3ZMa1AzMF9JQXJoZUpDT0N4LWk0NXc?oc=5",
+    "date": "2026-12-01",
+    "lang": "ko"
+   },
+   {
+    "title": "ChEmpower targets next-gen chip making with abrasive-free CMP technology",
+    "source": "Electronic Products & Technology",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNDVvWnBSZ1dNYVZzLWVrLWI2ODRkaGlVc2dmT1NpNENyV19jZDV0N1hhQjZGa1BobEFUNE9VbEZTVG5ObW95aHFDVnlYZ2l0SjNCN0paVWtWVnVvQTJhbG5rSmQ5c1VKdHhKWkkwdE93VHRaTUlFeTB3U3RNN3dxQldTek91Q2k4UEdMc1JiLWN1V2xjcy1B?oc=5",
+    "date": "2026-11-27",
+    "lang": "en"
+   },
+   {
+    "title": "반올림, 삼성 반도체 공정 노동자 산업보건 문제 심각 주장",
+    "source": "안전신문",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hWnpacURjYzRNOGtNdjJsVW5aQTE1SDhNSWZpNlNETm82eWlXYUIyNUlzNnNVTHhERzAyRTc1VHV3YzBUTDlZLTFOWEZDRGNQOVIzMlJvZEI4dlJmTXkyRkxHRDFIRXJVZzdYUi1CZG8?oc=5",
+    "date": "2026-11-27",
+    "lang": "ko"
+   },
+   {
+    "title": "어플라이드 머티어리얼즈(AMAT) 목표가 하향 릴레이…실적 성장과 밸류에이션 조정 사이",
+    "source": "인포스탁데일리",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGVTJQTjFDYWtYREZscVVTbnNhVlZ6Y004VjZ5Z0xWLXNCR1piUDh0cDczdGRGcndnRUEtSFQ2UWE4S1ZEWFVCOXRrM3hyVDhWZWg2aFdNQzdVak91bjdVOXYxYjh5SEJlaGpiZ1llOFZVTGR6UFE?oc=5",
+    "date": "2026-11-27",
+    "lang": "ko"
+   },
+   {
+    "title": "Small beer",
+    "source": "Bits&Chips",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DUFV5RHhqamU2YjRHNzhxWTFMaGJaU1VOTnQyWXBSTDNrbnozTllYZFBLUWVNck1XZjhMd0E4RDYyUXpTUjFwY0F6UTV1Sm1kbFctNA?oc=5",
+    "date": "2026-11-25",
+    "lang": "en"
+   },
+   {
+    "title": "Chip Industry Technical Paper Roundup: Nov. 25",
+    "source": "Semiconductor Engineering",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ1lZRWUyc3NPTG5KYi0tX1NJMWY2djdneGtHNWlNeVN3RTQwem5rNUtxMXpZQ0s4NzVsSnpGWnNTNG5DU2pmRWFxVnoxa0lHb01Pa3hrRWhyM0xaR2pPbmE5aUJsSEdxc2xkakRhRXpMdWlGTmV4aHNxeDMxRWhUeA?oc=5",
+    "date": "2026-11-25",
+    "lang": "en"
+   },
+   {
+    "title": "삼성 반도체 공장서 15년 일하다 혈액암 사망…유족·시민단체 산재 인정 촉구",
+    "source": "KBS 뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1NjJVSGptR1VnVzgyWEtmSW9lQnppUi1YMy0xQjBzODI0d3RLbE9DWUNHTTFIb0RLem1nYzI2STZscmFsMUtVVlJ2VmU4NTkxOGJVN2ducVBrY28?oc=5",
+    "date": "2026-11-25",
+    "lang": "ko"
+   },
+   {
+    "title": "삼성전자 반도체 공장서 일하다 ‘혈액암 진단’, 37일 만에 사망했다···“화성사업장서만 12명 발병”",
+    "source": "경향신문",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uYk9DRkpzeVhndDN4VGQ2ekdILVRJRGVyM0JKX0hNZ3kwSFNjcFdtUXhBTGNrdV9GVk15YjFoY0xZY3p1TU54WVFJcWlORExzZ2F2dGVlYVBvd9IBX0FVX3lxTE5BTDl1MG9kbHVYY2o1eXl0Qm83c3V2VV85ZWVzaUdwZjlkSU9XTjFtMnd4eFlOdDlIRkNHNTN6dGdSNS1Ea1I4NVBnTmJZZWk4RmpKMmtkcC1FcW9mWFhJ?oc=5",
+    "date": "2026-11-25",
+    "lang": "ko"
+   },
+   {
+    "title": "Fujifilm invests $18 million to expand US semiconductor materials production",
+    "source": "Indian Chemical News",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR05sQWpWeWFvYXJBMi15Zzc0OTIyWUZiNUt4MXNNU0xJdjVJSVhjcm9mejZiUkVRd1lqOUZWaGcydVFuSUp3bUFWZ20tVFFORUxYZ1hnRnBFSGxLSENlVjN6WHRQaGo3R0hkOGpFU0VjNjVPRTRMQzNGRml0YVczLVBPdWRvWXV5d2xrbzYzbWJ6SExxMnpWbll3WmJ2LVdDM0JJSXhNY0FURndtTE5zOTF1Zml0ZHlNNzY4MWJrNy1OemVva294N3J30gHQAUFVX3lxTFBpZG9pa2paRzFyWHJ5aW41Q0pSNU44d1gwX3FFZ3ZjdC0yQlN3SlNkRzY5SHgyRElqZ0ZoTHUyNEx1dUFZeU9SeWM0X3UtQmZEZHFXU1h3TmRIQ2t4WVZvWGs4LVlrd0s2UGFIenZjNk9WamxIdnR4X0FiQWVENmhEQnN5amtfNFdTR0JjdEM2UW9SMEhqWGd5TTFXMGZRZ0VNWEdGT1BVN2xrcTNHcEJIc1NYZlJCcHFiRnN0cGd2M0FnM1dkVHZFczVMWXFVNjU?oc=5",
+    "date": "2026-11-24",
+    "lang": "en"
+   }
+  ]
+ }
+}
