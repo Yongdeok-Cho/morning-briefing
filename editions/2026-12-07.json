@@ -1,0 +1,820 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T11:02+09:00",
+ "summary": "무어의 한계와 후공정 CMP 전환",
+ "theme": "Post-CMP 세정과 잔류 입자 제거",
+ "day": 12,
+ "total_days": 22,
+ "rows": [
+  {
+   "name": "TSMC",
+   "code": "TSM",
+   "price": 358.4100036621094,
+   "chg": -4.690861508702115,
+   "cap": 1858.883813376,
+   "cur": "$"
+  },
+  {
+   "name": "ASML",
+   "code": "ASML",
+   "price": 1323.3499755859375,
+   "chg": -3.2794430777186303,
+   "cap": 510.042537984,
+   "cur": "$"
+  },
+  {
+   "name": "Intel",
+   "code": "INTC",
+   "price": 58.5099983215332,
+   "chg": -7.21535514219789,
+   "cap": 310.980640768,
+   "cur": "$"
+  },
+  {
+   "name": "SK Hynix",
+   "code": "000660",
+   "price": 1241000.0,
+   "chg": -0.9577015163607342,
+   "cap": 875120.05476352,
+   "cur": "₩"
+  },
+  {
+   "name": "Samsung",
+   "code": "005930",
+   "price": 188400.0,
+   "chg": -0.211864406779661,
+   "cap": 1226847.073337344,
+   "cur": "₩"
+  },
+  {
+   "name": "AMAT",
+   "code": "AMAT",
+   "price": 321.6000061035156,
+   "chg": -6.533358912471542,
+   "cap": 255.2209408,
+   "cur": "$"
+  }
+ ],
+ "tocs": [
+  null,
+  null
+ ],
+ "notices": [],
+ "data": {
+  "edition_summary": "무어의 한계와 후공정 CMP 전환",
+  "market_insight": {
+   "headline": "무어의 벽 이후 재편되는 CMP 소모품 밸류체인",
+   "bullets": [
+    "**패키징 전선 이동** — 골드만삭스는 2028년 이후 반도체 병목이 패키징 및 전력 공급으로 이동할 것으로 전망함 ==선폭 미세화 한계==.",
+    "**패드 증설 경쟁** — 엔테그리스는 미국과 대만에서 CMP 패드 제조 용량을 2배 이상 확대한다고 발표함 ==캐파 선제적 확충==.",
+    "**소재 거점 전진 배치** — 후지필름은 대만 신주에 새로운 반도체 소재 공장을 준공하여 생산능력을 2배 확대함 ==공급망 현지화=="
+   ],
+   "longread": {
+    "title": "선폭 축소의 한계와 평탄화 소모품의 구조적 헤지",
+    "dek": "글로벌 팹과 장비주의 급락 이면에서 CMP 패드와 후공정 고밀도 배선 소재는 새로운 사이클을 준비하고 있습니다.",
+    "paragraphs": [
+     "선단 파운드리와 리소그래피 대장주의 주가 하락을 단순한 반도체 설비투자 둔화로 해석하는 시각은 장기 소모품 시장의 동역학을 간과한 것입니다. 골드만삭스가 제시했듯 2028년 이후 반도체 격전지가 패키징과 전력 공급망으로 이동하는 환경에서 물리적 집적 한계는 단위 웨이퍼당 연마 단계의 축소가 아닌 다층 재배선과 이종 접합의 폭증을 부릅니다. 전공정 노광 장비의 진입 장벽이 극단화될수록 업계는 평탄화 품질에 의존하여 유효 집적도를 확보해야 합니다.",
+     "인테그리스가 미국과 대만에서 CMP 패드 생산능력을 2배 이상 확대하고 타이요홀딩스가 12인치 웨이퍼에서 500nm 선폭의 재배선층을 형성한 행보는 이러한 기술적 전이를 방증합니다. 하이브리드 본딩과 초미세 RDL 공정에서는 미세 잔류물이나 나노 단위의 단차가 접합 결함으로 직결되므로 고정밀 패드와 슬러리 소모량은 구조적으로 늘어납니다. 장비 투자 사이클의 변동성 속에서도 소모품 시장이 선제적 설비 확장에 나서는 이유가 여기에 있습니다.",
+     "후지필름이 대만 신주 공장을 완공하며 현지 생산능력을 배가한 것 역시 파운드리 클러스터 밀착을 통한 공급망 안정화와 직결됩니다. 화학적 선택비와 표면 오염 제어가 핵심 경쟁력으로 부상하면서 소재 제조사와 팹 간의 실시간 피드백 루프가 과거 어느 때보다 중요해졌습니다. 단순한 물량 공급을 넘어 계면 화학 차원의 품질 보증 체계를 구축하는 공급사만이 다가올 후공정 중심 시장에서 가격 결정력을 유지할 수 있습니다.",
+     "그러나 이 가설은 후공정 혁신 기술의 양산 수율 확보가 지연되거나 전공정 미세화 수명이 예상을 뛰어넘어 연장될 경우 지연될 수 있습니다. 어드밴스드 패키징 도입 비용이 소자의 성능 개선 이익을 상회하여 고객사가 공정 전환을 늦춘다면 선제적으로 집행된 대규모 패드 및 슬러리 설비 투자는 고정비 부담으로 전락할 위험을 배제할 수 없습니다."
+    ],
+    "pull_quote": "장비 발주가 주춤해도 고밀도 적층과 하이브리드 본딩이 요구하는 표면 평탄화 면적은 줄어들지 않습니다.",
+    "watch": [
+     "2028년 전후 어드밴스드 패키징 양산 라인의 CMP 스텝 수 증가 추이",
+     "인테그리스 및 후지필름의 신규 증설 라인 가동률과 소모품 수급 균형",
+     "RDL 미세화에 따른 하이브리드 본딩 계면 결함 검출 규격의 변화"
+    ]
+   }
+  },
+  "industry_needs": [
+   {
+    "need": "CMP 패드 공급 안정화",
+    "pain": "선단 공정 및 패키징 확대로 패드 수요가 급증하여 현지 생산 인프라 확보가 시급함",
+    "refs": [
+     15,
+     20
+    ]
+   },
+   {
+    "need": "하이브리드 본딩 오염 제어",
+    "pain": "웨이퍼 접합 계면의 나노미터급 잔류 유기물 및 무기 오염으로 접합 불량이 발생함",
+    "refs": [
+     9
+    ]
+   },
+   {
+    "need": "초미세 RDL 평탄화 구현",
+    "pain": "500nm급 서브마이크론 재배선 공정 도입 시 단차 제어와 결함 방지가 극도로 까다로움",
+    "refs": [
+     8
+    ]
+   }
+  ],
+  "cmp_tech": [
+   {
+    "tag": "Advanced Packaging CMP",
+    "title": "초미세 재배선과 이종 집합을 위한 **하이브리드 본딩** 평탄화 기술",
+    "lede": "무어의 법칙 한계를 돌파하기 위한 후공정 패키징에서 Cu-유전체 계면의 나노급 단차 제어가 핵심 과제로 대두되었습니다.",
+    "points": [
+     {
+      "label": "배경",
+      "text": "골드만삭스는 2028년 이후 주요 병목이 패키징과 전력 공급으로 전이될 것으로 분석함"
+     },
+     {
+      "label": "핵심 기술",
+      "text": "타이요홀딩스의 500nm 선폭 RDL 형성 및 PiFM 기반 본딩 표면 오염 계측 기술"
+     },
+     {
+      "label": "효과",
+      "text": "접합면 결함 및 단차를 억제하여 고밀도 이종 칩 간 전기적 연결 신뢰성 확보"
+     },
+     {
+      "label": "시사점",
+      "text": "Cu 디싱 제어와 유기·무기 잔류물 세정 성능을 동시에 충족하는 전용 슬러리 개발 필수"
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "500 nm",
+      "label": "RDL CD"
+     },
+     {
+      "value": "2028년",
+      "label": "패키징 전환 분기점"
+     }
+    ],
+    "refs": [
+     1,
+     8,
+     9
+    ],
+    "players": [
+     {
+      "name": "Entegris",
+      "role": "패드",
+      "activity": "미국 및 대만 패드 캐파 2배 증설 및 CMP 슬러리 특허 방어 성공",
+      "refs": [
+       15,
+       22
+      ]
+     },
+     {
+      "name": "Fujifilm",
+      "role": "소재",
+      "activity": "대만 신주 공장 준공을 통해 반도체 소재 생산능력 2배 확대",
+      "refs": [
+       12,
+       16
+      ]
+     },
+     {
+      "name": "ChEmpower",
+      "role": "슬러리",
+      "activity": "차세대 칩 제조를 겨냥한 무연마입자 CMP 기술 개발 추진",
+      "refs": [
+       24
+      ]
+     }
+    ],
+    "longread": {
+     "title": "패키징 경계면을 지배하는 화학 기계적 평탄화의 새 규칙",
+     "dek": "배선 폭 500nm RDL과 하이브리드 본딩의 결합은 슬러리 화학의 잔류물 제로화를 요구합니다.",
+     "paragraphs": [
+      "패키징 기술이 칩 상호 연결의 보조 수단에서 성능 확장의 주 전장으로 부상함에 따라 CMP의 역할 규정 역시 전면 수정되고 있습니다. 골드만삭스의 분석처럼 2028년 이후 시스템 경쟁력이 패키징과 전력 전달 효율에서 결정된다면 서브마이크론 배선 평탄화는 선택이 아닌 필수입니다. 타이요홀딩스가 12인치 웨이퍼 상에서 500nm 선폭의 RDL 형성에 성공한 것은 후공정 평탄화의 스펙트럼이 전공정 메탈 CMP 수준의 정밀도를 요구하고 있음을 증명합니다.",
+      "이종 접합 공정의 가장 큰 난제는 Cu와 유전막 사이의 연마 선택비 불균형으로 발생하는 디싱과 부식 결함입니다. 상온 본딩 단계에서 공극을 방지하기 위해서는 Cu 전극의 리세스 깊이가 수 나노미터 범위 내에서 정밀하게 유지되어야 하며 계면 오염이 철저히 배제되어야 합니다. PiFM과 같은 고정밀 분광 계측 장비가 후공정 표면 잔류 오염 분석에 투입되는 배경에는 미세 오염조차 접합 강도를 떨어뜨리는 치명적인 결함으로 이어지기 때문입니다.",
+      "슬러리 제조사 관점에서 이는 연마 속도 확보보다 ==표면 잔류 결함 극소화==가 우선시되는 패러다임 전환을 의미합니다. 엔테그리스가 패드 증설과 함께 특허를 방어하고 ChEmpower가 무연마입자 연마 방식을 탐색하는 흐름은 연마 입자 자체에 의한 스크래치와 표면 흡착 리스크를 줄이려는 시도와 맞닿아 있습니다. 기계적 충격을 줄이면서도 복합 유전체와 Cu 배선 간의 선택적 화학 에칭 밸런스를 잡는 콜로이드 설계가 경쟁 우위의 척도가 되고 있습니다.",
+      "그러나 이 같은 기술적 낙관론은 RDL 소재인 감광성 절연막과 Cu 배선 간의 열팽창 계수 차이로 인한 계면 박리 문제가 해결되지 않을 경우 한계에 부딪힐 수 있습니다. CMP 단계에서 완벽한 평탄도를 구현하더라도 후속 열처리 단계에서 열응력 제어에 실패한다면 고정밀 평탄화 공정의 경제적 효용성은 급격히 감소할 것입니다."
+     ],
+     "pull_quote": "접합면의 나노미터급 유기 오염을 방치한 평탄화는 패키징 수율을 담보할 수 없습니다.",
+     "watch": [
+      "500nm 이하 RDL 양산 라인 도입 시의 Cu 단차 허용 오차 축소 추이",
+      "무연마입자 연마 기술의 양산 적용 가능성 및 결함 감소 데이터",
+      "후공정 본딩 공정 내 실시간 표면 오염 분석 기술의 인라인 표준화 여부"
+     ]
+    },
+    "diagram": {
+     "title": "Sub-Micron RDL Dual Damascene Structure",
+     "abrasive": "SiO2",
+     "pad": "Polyurethane",
+     "polish_stop_after": 1,
+     "layers": [
+      {
+       "name": "Overburden Cu",
+       "material": "Cu",
+       "role": "벌크 도전층",
+       "thickness": 0.8,
+       "remove": true
+      },
+      {
+       "name": "Barrier Layer",
+       "material": "TaN",
+       "role": "확산 방지막",
+       "thickness": 0.03,
+       "remove": true
+      },
+      {
+       "name": "RDL Dielectric",
+       "material": "SiO2",
+       "role": "유전체 절연막",
+       "thickness": 1.0,
+       "remove": false
+      },
+      {
+       "name": "Embedded Cu Trace",
+       "material": "Cu",
+       "host": "SiO2",
+       "pattern": "inlaid",
+       "dishing": true,
+       "role": "신호 배선",
+       "thickness": 0.5
+      }
+     ],
+     "caption": "초미세 RDL 형성을 위해 Cu 오버버든과 배리어층을 순차 연마하여 **완전 평탄화**를 구현하는 구조."
+    }
+   },
+   {
+    "tag": "Compound Semiconductor CMP",
+    "title": "GaN 및 광소자 기반 기판 가공을 위한 **고산화 슬러리** 최적화",
+    "lede": "차세대 전력 반도체 및 광집적회로의 기계화학적 난가공성을 극복하기 위한 슬러리 산화 메커니즘 고도화가 요구됩니다.",
+    "points": [
+     {
+      "label": "배경",
+      "text": "GaN 및 LNOI 광학 소자 등 차세대 화합물 기반 고성능 디바이스 수요 확대"
+     },
+     {
+      "label": "핵심 기술",
+      "text": "산성 조건 하 과황산칼륨(K2S2O8) 산화제와 실리카 연마입자의 화학적 시너지 활용"
+     },
+     {
+      "label": "효과",
+      "text": "과산화수소 대비 연마 제거율의 대폭 상승 및 표면 조도(Sq) 개선 동시 달성"
+     },
+     {
+      "label": "시사점",
+      "text": "강한 산화 전위 설계를 통해 기계적 가공 압력을 줄이면서 저결함 표면 가공 유도"
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "K2S2O8",
+      "label": "고제거율 산화제"
+     },
+     {
+      "value": "Acidic SiO2",
+      "label": "최적 슬러리계"
+     }
+    ],
+    "refs": [
+     4,
+     "P1",
+     "P2"
+    ],
+    "players": [
+     {
+      "name": "Fujimi",
+      "role": "소재",
+      "activity": "연마된 반도체 기판 표면 처리를 위한 신규 조성물 특허 등록",
+      "refs": [
+       "T1"
+      ]
+     },
+     {
+      "name": "Fujifilm",
+      "role": "소재",
+      "activity": "금속층 제거성 및 내부식성이 우수한 반도체 디바이스용 처리액 특허 보유",
+      "refs": [
+       "T2"
+      ]
+     }
+    ],
+    "longread": {
+     "title": "고경도 난가공성 기판의 결함 제어와 산화환원 속도론",
+     "dek": "기계적 연마 압력에 의존하던 전통적 방식에서 산화막 개질 속도를 극대화하는 화학적 전략으로 전환해야 합니다.",
+     "paragraphs": [
+      "GaN과 니오브산리튬(LNOI) 같은 차세대 광소자 및 전력 반도체 소재는 높은 화학적 안정성과 결합 에너지로 인해 전통적인 연마 공정에서 낮은 제거율과 표면 손상을 야기합니다. CSTIC 2024에서 발표된 연구 결과는 산성 분위기에서 실리카 입자와 강력한 산화제인 K2S2O8의 조합이 기존 H2O2 대비 월등한 재료 제거율(MRR)과 낮은 표면 조도를 동시에 달성함을 규명했습니다. 강한 기계적 연삭력 대신 표면의 화학적 산화 반응 속도를 끌어올리는 것이 결함 제어의 본질임을 시사합니다.",
+      "산화환원 적정 장비 시장의 수요 성장은 슬러리 내 산화제의 분해 동역학과 산화 환원 전위(ORP) 관리가 공정 재현성에 미치는 결정적 영향을 반영합니다. 강력한 산화 전위를 가진 화학종은 기판 표면에 얇고 무른 산화 변질층을 빠르게 형성하여 연마입자의 미세 스크래치 형성을 차단합니다. 산소 라디칼이나 황산 라디칼을 효율적으로 발생시키면서도 슬러리 콜로이드 안정성을 유지하는 배합 기술이 화합물 CMP의 핵심 차별화 요소로 부각되고 있습니다.",
+      "나아가 광도파로와 고주파 소자에서 요구되는 광학적 손실 저감은 기판 표면의 서브나노급 조도 제어를 강제합니다. LNOI 기판 CMP 연구에서 확인되듯 도파로의 전파 손실을 최소화하기 위해서는 평탄화 공정의 파라미터 최적화가 필수적입니다. 기계적 응력에 의한 격자 결함 생성을 원천 차단하기 위해 계면에서의 화학 반응 에너지 장벽을 낮추는 배합 기술과 후속 세정 조성물의 연계 최적화가 완제품의 전기적·광학적 신뢰성을 최종 결정합니다.",
+      "다만 과황산염과 같은 고활성 산화제 도입은 연마 헤드 및 배관 라인의 부식을 촉진하고 슬러리 수명을 단축시키는 부작용을 동반할 확률이 높습니다. 강력한 산화 분위기 하에서 발생하는 슬러리 자체 분해와 겔화 문제를 억제하는 장기 저장 안정성이 검증되지 못한다면 양산 공정 도입은 제한적일 수밖에 없습니다."
+     ],
+     "pull_quote": "표면 화학 반응 속도를 지배하는 슬러리만이 난가공성 화합물 기판에 결함 없는 계면을 허용합니다.",
+     "watch": [
+      "고산화성 산화제 적용 시 슬러리 입자의 제타전위 및 콜로이드 경시 변화",
+      "GaN 및 LNOI CMP 공정의 화학적 산화 속도론 분석 및 폐수 처리 규제",
+      "반도체 품질 보증을 위한 자동 적정 기반 산화제 농도 인라인 관리 체계"
+     ]
+    },
+    "diagram": {
+     "title": "GaN Chemical Mechanical Planarization Mechanism",
+     "abrasive": "SiO2",
+     "pad": "Polyurethane",
+     "polish_stop_after": 0,
+     "layers": [
+      {
+       "name": "Oxidized GaOx",
+       "material": "low-k",
+       "role": "산화 변질층",
+       "thickness": 0.01,
+       "remove": true
+      },
+      {
+       "name": "GaN Substrate",
+       "material": "Si",
+       "role": "단결정 기판",
+       "thickness": 2.0,
+       "remove": false
+      }
+     ],
+     "caption": "K2S2O8 산화제에 의해 형성된 **연질 산화층**을 실리카 입자가 제거하며 원자 단위 조도를 구현하는 공정."
+    }
+   }
+  ],
+  "papers": [
+   {
+    "toc": {
+     "problem": "광소자 제작 복잡도",
+     "approach": "LNOI 기판 CMP 공정 매개변수화",
+     "outcome": "저손실 도파로 개발",
+     "outcome_figure": "저전파 손실"
+    },
+    "points": [
+     {
+      "label": "문제",
+      "text": "LNOI 기반 고대역폭 광집적회로 제작 시 가공 복잡도와 높은 도파 손실 발생"
+     },
+     {
+      "label": "접근",
+      "text": "CMP 공정 변수 최적화 및 광도파로·Y-분기 구조 전산 수치 시뮬레이션 수행"
+     },
+     {
+      "label": "결과",
+      "text": "CMP 적용을 통해 가공 복잡성을 낮추면서도 낮은 광학 전파 손실 유지 확인"
+     },
+     {
+      "label": "시사점",
+      "text": "CMP가 실리콘 외 고성능 광학 플랫폼 가공 기술로 확장 가능함을 입증"
+     }
+    ],
+    "key_figures": [],
+    "review": {
+     "verdict": "광소자 가공에서 CMP의 제조 공정 단순화 가능성을 열었으나 구체적 수치 지표가 부재합니다.",
+     "strengths": [
+      "LNOI 플랫폼에서 복잡한 식각 공정을 대체할 CMP 파라미터화의 타당성 제시",
+      "수치 시뮬레이션과 광학 도파로 구조 설계를 유기적으로 연계"
+     ],
+     "limits": [
+      "초록 내 광 전파 손실(dB/cm) 및 표면 조도(nm)의 정량적 측정 수치 미제시",
+      "전통적 건식 식각 소자 대비 광학 특성 비교 데이터 결여"
+     ],
+     "for_us": "당사 광학 및 세라믹 연마용 슬러리 평가 시 LNOI 기판의 재료 제거 거동과 가공 표면 조도를 사전 스크리닝해야 합니다. 기계적 충격에 취약한 압전 결정을 고려하여 중성 영역에서의 분산 안정성과 마이크로 스크래치 억제 성능을 우선 검증하는 것이 필요합니다."
+    },
+    "title": "Development of LNOI-based photonic devices by chemical mechanical polishing",
+    "journal": "HAL",
+    "year": "2026",
+    "doi": "",
+    "authors_list": [
+     "Vineck Kumar Posaria",
+     "Danuka Narasinghege Don",
+     "Jean-David Fayssaud",
+     "Aiman Zinaoui",
+     "Miguel Angel Suarez Sanabria",
+     "Samuel Queste",
+     "Laurent Robert",
+     "Stefania Oliveri",
+     "Ludovic Gauthier‐Manuel",
+     "Mathieu Chauvet",
+     "Nadège Courjal"
+    ],
+    "corresponding_display": "Nadège Courjal",
+    "corresponding_label": "Senior Author",
+    "affiliation": "Franche-Comté Électronique Mécanique Thermique et Optique - Sciences et Technologies",
+    "cited_by": 0,
+    "openalex": "https://openalex.org/W7224145832",
+    "verified": true
+   },
+   {
+    "toc": {
+     "problem": "GaN 가공성 한계",
+     "approach": "산성 조건 K2S2O8 산화제 적용",
+     "outcome": "MRR 향상 및 조도 감소",
+     "outcome_figure": "높은 MRR"
+    },
+    "points": [
+     {
+      "label": "문제",
+      "text": "GaN 웨이퍼 CMP 시 낮은 연마 제거율과 높은 표면 조도 문제 발생"
+     },
+     {
+      "label": "접근",
+      "text": "산성 및 염기성 조건에서 과산화수소와 과황산칼륨 산화제 성능 비교 평가"
+     },
+     {
+      "label": "결과",
+      "text": "산성 실리카 슬러리 내 K2S2O8 적용 시 H2O2 대비 높은 제거율과 낮은 Sq 달성"
+     },
+     {
+      "label": "시사점",
+      "text": "강력한 산화 전위를 가진 산화제 선정이 화합물 반도체 평탄화의 핵심 변수임"
+     }
+    ],
+    "key_figures": [],
+    "review": {
+     "verdict": "산화제 치환을 통해 GaN 연마의 고질적 제거율 한계를 해결한 실용적 접근입니다.",
+     "strengths": [
+      "동일 입자(SiO2) 조건에서 산화제 종류와 pH 환경에 따른 성능 차이를 명확히 대조",
+      "제거율 향상과 표면 조도(Sq) 개선이라는 상충 관계를 동시에 개선"
+     ],
+     "limits": [
+      "구체적인 MRR 수치 및 조도 값(Sq)의 정량적 데이터가 초록에 기술되지 않음",
+      "K2S2O8의 슬러리 내 장기 분해 안정성 및 부산물 영향에 대한 평가 부재"
+     ],
+     "for_us": "당사의 화합물 반도체용 실리카 슬러리 시스템에 과황산염 계열 산화제를 도입하여 배합 안정성을 평가해야 합니다. 산성 영역에서 산화제 첨가에 따른 제타전위 강하 여부와 저장 기간에 따른 산화 환원 전위 변화를 먼저 모니터링해야 합니다."
+    },
+    "title": "Study on the Slurry for Chemical Mechanical Polishing of GaN Wafer",
+    "journal": "China Semiconductor Technology International Conference (CSTIC)",
+    "year": "2024",
+    "doi": "10.1109/cstic61820.2024.10531991",
+    "authors_list": [
+     "Yang Liu",
+     "Baoguo Zhang",
+     "Sihui Qin",
+     "Yijun Wang",
+     "Wenhao Xian",
+     "Min Liu",
+     "Dexing Cui"
+    ],
+    "corresponding_display": "Dexing Cui",
+    "corresponding_label": "Senior Author",
+    "affiliation": "Hebei University of Technology",
+    "cited_by": 0,
+    "openalex": "https://openalex.org/W4398198390",
+    "verified": true
+   }
+  ],
+  "study": {
+   "why_it_matters": [
+    {
+     "label": "왜",
+     "text": "아무리 평탄화가 완벽해도 잔류 연마입자 하나가 후속 공정 단선과 접합 결함을 유발함"
+    },
+    {
+     "label": "연결",
+     "text": "PVA 브러시의 압축 거동과 표면 전하 제어 기술은 슬러리 잔류 결함의 최종 종착점임"
+    }
+   ],
+   "concept": {
+    "title": "PVA 브러시 압축 변형과 입자 탈착 접촉역학",
+    "equation": "F_{adh} = - \\frac{A_H \\cdot R_{p}}{6 D^2} + F_{el}, \\quad F_{friction} = \\mu \\cdot P(w) \\cdot A_{contact}(w)",
+    "equation_note": "A_H는 하마커 상수, R_p는 입자 반경, D는 분리 거리, F_el은 정전기적 이중층 힘, P(w)와 A_contact(w)는 브러시 압축 변위 w에 따른 접촉 압력 및 면적.",
+    "points": [
+     {
+      "label": "의미",
+      "text": "입자 부착력(반데르발스 힘)을 넘어서는 마찰 전단력을 브러시 압축을 통해 전달해야 입자가 탈착됨"
+     },
+     {
+      "label": "한계",
+      "text": "과도한 브러시 압축 하중은 접촉 면적과 마찰력을 높이나 기판 표면의 2차 스크래치를 유발함"
+     },
+     {
+      "label": "확장",
+      "text": "세정액의 pH를 조절하여 정전기적 반발력(F_el)을 양(+)의 값으로 전환해야 최소 하중으로 탈착 가능"
+     }
+    ],
+    "curve": {
+     "title": "브러시 압축 변위(Compression)에 따른 입자 제거율 및 결함 상관관계",
+     "shape": "peak",
+     "x_label": "브러시 압축 변위 (Compression Strain)",
+     "y_label": "세정 효율 (PRE) / 스크래치 발생량",
+     "regions": [
+      {
+       "from": 0.0,
+       "to": 0.3,
+       "label": "접촉 면적 부족"
+      },
+      {
+       "from": 0.3,
+       "to": 0.7,
+       "label": "최적 탈착 구간"
+      },
+      {
+       "from": 0.7,
+       "to": 1.0,
+       "label": "기계적 결함 급증"
+      }
+     ],
+     "marks": [
+      {
+       "at": 0.5,
+       "label": "최적 공정 윈도우"
+      }
+     ],
+     "caption": "압축 변위가 증가함에 따라 접촉 면적 확대로 **입자 제거율**이 정점에 도달하나, 과도 압축 시 스크래치 결함이 급증함."
+    },
+    "diagram": null
+   },
+   "readings": [
+    {
+     "focus": "제조된 나노입자의 **잠재적 위험성 및 체내 침착 메커니즘**과 반도체 팹 작업 환경 안전 규제",
+     "title": "The potential risks of nanomaterials: a review carried out for ECETOC.",
+     "journal": "Particle and Fibre Toxicology",
+     "year": "2006",
+     "doi": "10.1186/1743-8977-3-11",
+     "authors_list": [
+      "Paul J. A. Borm",
+      "David J. Robbins",
+      "Stephan Haubold",
+      "Thomas A. J. Kuhlbusch",
+      "Heinz J. Fissan",
+      "Ken Donaldson",
+      "Roel P. F. Schins",
+      "Vicki Stone",
+      "Wolfgang G. Kreyling",
+      "Jürgen M. Lademann",
+      "Jean Krutmann",
+      "David B. Warheit",
+      "Eva Oberdörster"
+     ],
+     "corresponding_display": "Paul J. A. Borm",
+     "corresponding_label": "Corresponding",
+     "affiliation": "Zuyd University of Applied Sciences",
+     "cited_by": 1631,
+     "openalex": "https://openalex.org/W2130538711",
+     "verified": true,
+     "type": "Seminal",
+     "authors": "Paul J. A. Borm et al."
+    },
+    {
+     "focus": "공액 미세다공성 고분자의 **영구 다공성 골격과 화학 흡착 기능**을 활용한 표면 화학적 응용 가능성",
+     "title": "Advances in Conjugated Microporous Polymers",
+     "journal": "Chemical Reviews",
+     "year": "2020",
+     "doi": "10.1021/acs.chemrev.9b00399",
+     "authors_list": [
+      "Jet‐Sing M. Lee",
+      "Andrew Ian Cooper"
+     ],
+     "corresponding_display": "Andrew Ian Cooper",
+     "corresponding_label": "Corresponding",
+     "affiliation": "University of Liverpool",
+     "cited_by": 1455,
+     "openalex": "https://openalex.org/W3003716272",
+     "verified": true,
+     "type": "Review",
+     "authors": "Jet‐Sing M. Lee et al."
+    },
+    {
+     "focus": "포스트 CMP 세정 시 PVA 스폰지 브러시의 **압축 변형 특성 및 기공 변화율**에 따른 잔류 슬러리 입자 제거율",
+     "title": "The compression deformation and particles removal of PVA brushes during the post-CMP cleaning process",
+     "journal": "Semiconductor Science and Technology",
+     "year": "2024",
+     "doi": "10.1088/1361-6641/ad78fa",
+     "authors_list": [
+      "Fuping Chen",
+      "Yin Wang",
+      "Fan Zhou",
+      "Guangming Chai",
+      "Haiyang Jin",
+      "Zengyuan Li",
+      "Jiani Zhang",
+      "Yinkui Jiang",
+      "Zihang Wu",
+      "Jiajie Liu",
+      "Frey Zhou",
+      "Shu Yang",
+      "Xiaoyan Zhang",
+      "Huijun Zhao",
+      "Xuejun Li",
+      "David Wei Zhang"
+     ],
+     "corresponding_display": "Fuping Chen",
+     "corresponding_label": "Corresponding",
+     "affiliation": "Fudan University",
+     "cited_by": 2,
+     "openalex": "https://openalex.org/W4402397783",
+     "verified": true,
+     "type": "Recent",
+     "authors": "Fuping Chen et al."
+    }
+   ],
+   "patents": [
+    {
+     "key_claim": "특정 구조단위를 갖는 폴리머와 황산도데실암모늄 및 폴리글리세롤 라우릴 에테르 계면활성제를 포함하는 연마 표면 처리용 조성물",
+     "number": "JP7645682B2",
+     "title": "Surface treatment composition, method for producing surface treatment …",
+     "assignee": "株式会社フジミインコーポレーテッド",
+     "year": "2021",
+     "verified": true
+    },
+    {
+     "key_claim": "우수한 내부식성과 금속층 제거성 및 후속 세정액 용해성을 제공하는 반도체 디바이스 처리액",
+     "number": "TWI923610B",
+     "title": "Treating liquid and method for treating subject",
+     "assignee": "日商富士軟片股份有限公司",
+     "year": "2020",
+     "verified": true
+    }
+   ],
+   "plan": [
+    {
+     "time": "08:30",
+     "minutes": 20,
+     "task": "R3 문헌을 정독하며 PVA 브러시 압축 변형과 기공률 변화가 슬러리 입자 제거력에 미치는 상관 매트릭스 도출"
+    },
+    {
+     "time": "08:50",
+     "minutes": 25,
+     "task": "T1 및 T2 특허 명세서의 계면활성제 분자 구조와 금속 잔류물 용해 메커니즘을 당사 포스트 세정액 처방과 대조 분석"
+    },
+    {
+     "time": "09:15",
+     "minutes": 15,
+     "task": "연구원 세미나를 위해 콜로이드 하마커 상수 기반 정전기적 반발력 극대화 방안 개조식 보고서 작성"
+    }
+   ],
+   "self_check": [
+    {
+     "q": "PVA 브러시 세정 시 압축 변위가 특정 임계값을 초과할 때 입자 제거율보다 결함 위험이 커지는 물리적 이유는 무엇인가?",
+     "a": "과도한 압축 변형은 브러시 기공을 폐쇄시켜 세정액의 배출 및 입자 포집 공간을 축소시키며 접촉 압력 급증으로 포집된 고경도 잔류 입자가 기판 표면을 긁어 물리적 스크래치를 발생시키기 때문입니다."
+    },
+    {
+     "q": "산화제 K2S2O8이 GaN 표면 연마 속도를 향상시키는 화학적 원리는 무엇인가?",
+     "a": "K2S2O8은 산성 분위기에서 높은 산화 전위를 통해 GaN 표면의 화학 결합을 절단하고 얇은 수산화물 또는 산화갈륨 변질층을 빠르게 형성하여 연마입자에 의한 기계적 박리를 용이하게 만들기 때문입니다."
+    },
+    {
+     "q": "특허 T1에서 폴리글리세롤 라우릴 에테르와 황산도데실암모늄을 병용할 때 기대되는 계면 현상은 무엇인가?",
+     "a": "비이온성 및 음이온성 계면활성제의 혼합 미셀 형성을 통해 연마 기판 표면과 잔류 나노입자 표면의 정전기적·입체적 반발력을 동시에 극대화하여 재흡착을 원천 방지하는 효과를 냅니다."
+    }
+   ],
+   "theme": "Post-CMP 세정과 잔류 입자 제거"
+  },
+  "news": [
+   {
+    "title": "Goldman Sachs: Moore's Law Hits a Wall, Semiconductor Battleground Shifts to Packaging and Power Delivery After 2028",
+    "source": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VN3pKSmRDYXN2cHp1NEdQTkFUa05QOV9aNXpYcVZQSFc2X3VfbElNWVBxSTQwcGQzWDh0bXF3bC1TTFdVNEpnNU14a2lPTFc1Ulc1YTBZNmNXU0Rtc0FIYTkxanFPRXVZVk1vN2F5eEFwZmZvVVE?oc=5",
+    "date": "2026-12-06",
+    "lang": "en"
+   },
+   {
+    "title": "Crossing the \"Moore's Wall\"! Goldman Sachs: After 2028,…",
+    "source": "Longbridge",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nVVBCM3J6SEZLUllJUzNvbllXNFhYMkdObWZHc2Joa0sxcTZmVE1BR1oybkMtYjV5Nm9qVEF5S2JxT1NuTklNcHY2RU4yMEJNNmc?oc=5",
+    "date": "2026-12-06",
+    "lang": "en"
+   },
+   {
+    "title": "Rising demand for bio-specialty chemicals to drive global corn steep liquor market growth through 2035",
+    "source": "ET Chemicals",
+    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQUWtRaFpIMzNZTXdYQU1QZkVuZXViOTVHX1Vvb3J0SVQ5OFg3WlVNUXFMZWZnb0xFTzk1V2tuX19DTXktdS02T3dtRjZ3MFVHMlpZU3VjWnZZdjJFNzJHTW50aDdzYXc4ZFBwMFNKQ1V0ZG0tNVNWRDRnOUFFRUZTSG5VZjM5M29Xb0ozTTlKV0FDX0k0UnV1LVp5NlJVZFNWczV4MDBNMU9oVjVvU0JGUkI4eG5SZHpDVDVyWU5MM3E2b3pSWFhzcldfNlI1cGFjamZhd21kU2ktMjRNblhyNWJjVVZzaUVMa2tpZGx1STZLcTNwbVdvdWxEZld6SW00T1hQdHVDcVVVR0loMUNqbWt30gGXAkFVX3lxTFA4LWt5UmhUbTdsX1JBTFF5Y0MzOHc4Z2lteHlzdncwVnZBdkc3ZlAxVXZXS29xX21HcUg0d3JjYng5blBLUjRGY1g5STA3X3RwZjZqVHVKVVhWejVpeFUxR3BDMmFNSnFnMGxubjJhNFljUGRRNlBBekxYR0ZXRnczOUV5Rl96bEczZ0tPbWllVGxLSzYxRExfeXAwSzZyYWo3ZFZZQUo0SE5jMFZXZVZtMC00eUtSN1JtZ1JudDVTU0pNTDVuaGkyaE1kMm80eHlVNExDazRsLXJ2Q0Y3Njd5VXhzYk5kcDNadk1xOWN1ZDVaM19yaXp6UVhscUFfaG5FMkV2MGltMDlkNl9hNU9FRVJfQURIbw?oc=5",
+    "date": "2026-12-05",
+    "lang": "en"
+   },
+   {
+    "title": "Redox Titration Equipment Market To 2035: Semiconductor QA Demands Fuel 5% CAGR - News and Statistics",
+    "source": "IndexBox",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTTU4X1JHbV83aXkteFpsUVZscmdyZHFMMUw2a293aktCX01YeHNMSUQ2X08yb3ZRaklsOWFBTUN2THlEa3M3aDh1MkhZczUwY0FLNURzWGJ4SzVxTVlTa242WnJESjhzeS10Vm9YZ0hVb01uQ3VUX1lzbmF0LTI2djRWdjBiRFRDMEFYN1hBODZ6VFBZOV9rY012TlVkYmt1bnA4QjI0ODhvd3BTR1QyYjhQWERjMnJqQ3RiM2ZDYk50VHV4YXNvRDlwbzY?oc=5",
+    "date": "2026-12-05",
+    "lang": "en"
+   },
+   {
+    "title": "Breaking Through the \"Moore's Wall\"! Goldman Sachs: Beyond 2028, These Technological Bottlenecks Will Define the Semiconductor Industry's Prime Growth Avenues",
+    "source": "富途牛牛",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYjBRTUxMbHhkemlLN3ZCbW5TMHRySkV6ZUo2a1M2b1lsZ2JFY3lxUXhDVmhyeHM1b2JPNmlQVzliV1dFV0hMN1lVbk03VFJ2Q25HWTB5a0cwR19fY3ZpdXd5WWxqa0NpSVRVNHBZTE5hbUcxU015a05WdDZLVEE1aXFqVWhlOG1ieFlUNGpWVHhwT0xXM0E0S1RNZnVRRWRJUUoyQg?oc=5",
+    "date": "2026-12-05",
+    "lang": "en"
+   },
+   {
+    "title": "인테그리스 뉴욕 증시서 6%대 급락 159달러선 마감",
+    "source": "شبكة تواصل الإخبارية",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCNHFvVzZOSWtwZDIwazMyNU1PYlZRRk1OTDY0Qm1JeVhwZmRFU1JEOGc4ME42RkV6RmlnWHZUOUF6WWpRTVZIeF9TOG5iTHZmZGg0?oc=5",
+    "date": "2026-12-05",
+    "lang": "ko"
+   },
+   {
+    "title": "Why Entegris (ENTG) Stock Is Up Today",
+    "source": "Quiver Quantitative",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82bkE3NlFlWGpHcWxmb2dydU5Fb2xGNDY5V2V3THVwR01qUlZROUlQbDFrNUdUWlJDcUVNQUEwLTN3Nm9jRVBfSkJtcHhhdlYwT0NWNktSaEZxYUxUMno5WHlLcVZzUzdsZEMtcUROVXFEamVwWml4M1E0eEQ3YTA?oc=5",
+    "date": "2026-12-04",
+    "lang": "en"
+   },
+   {
+    "title": "Using Next-generation Semiconductor-packaging Material \"FPIM Series,\" Taiyo Holdings Successfully Forms RDLs with 500-nm CD on 12-inch Wafer for First Time",
+    "source": "TradingView",
+    "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNbTUxTWtQVTFjdXRoc1dfRnBoMV9jaDdSa0pZZE9kZWFYWjRzRkptMXVHRWYydG1pallINXhzNlZJNS1jM2NvekRla3g2dURsREVySFc2OWFHOVl1VFpmSmxIN2JkZXMxcmhjT0N0b25oNEVYcy1mbWVwbDRhckc5UmRGTS1nQ0xJaWJDdjNkbUpnNVB0eHVPeVh5bElLUnB1SWtUeXEtRndKNm9KU2pCekt0Mjh0Wkd6UzY4TXQta0I5WWRFQUk3SHViMzBxNnB4blJUUzhxREI3MDZXcHAxMzdBR1VyMi1pZ1dBRXRXVHkxNDUyVUhJeHJ5ZThsSlFXT3ltODFqVXJPVUJ5ZmJWMDVuTVRwcW1acHZKT3ExN1R3T2EtR3FuSXN5cFhlclVNWHByTldabE4?oc=5",
+    "date": "2026-12-04",
+    "lang": "en"
+   },
+   {
+    "title": "Detecting Surface Contamination in Hybrid Bonding with PiFM",
+    "source": "AZoM",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wVEZpR1pnYlkzazF4OWxJR1lNbzRIbndHdm56YmV3R0V6bjh5c1Zqem11UERPelpHdEdTdVV1RHFmNVFiLWVUWS16N1hrOHp2MTdYZExWaTZPQ2lSLUE?oc=5",
+    "date": "2026-12-04",
+    "lang": "en"
+   },
+   {
+    "title": "인테그리스 뉴욕 증시서 11%대 급등하며 170달러선 안착",
+    "source": "شبكة تواصل الإخبارية",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqMm16a3h2N3NFdmh2cWR5X1BWaklpWjN4dUZaYk1QckkzVnQtMlJyb2tvUXRGT2NWUFZ1Z3NIOXFxQmtSSkU2dDF2eGhrNmd1UU9Z?oc=5",
+    "date": "2026-12-04",
+    "lang": "ko"
+   },
+   {
+    "title": "인테그리스 뉴욕 증시서 11%대 급등하며 170달러선 안착 : 기업주식정보",
+    "source": "재경일보",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYWXk2Z05sWGVIdkh5QlJyaFp1MWJwTlM1TmFBNEU1ZVV0X3dBYUxqSXpKTjN0eVVsUThfN25ka1VodHJlcV9BUER4WQ?oc=5",
+    "date": "2026-12-04",
+    "lang": "ko"
+   },
+   {
+    "title": "Fujifilm Doubles Taiwan Semiconductor Materials Capacity With New Hsinchu Plant",
+    "source": "ChemAnalyst",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcjZQdFlXWkdDdmN5RFN2YWhYbU5uYWNaRm9saHYweVhGUlBYakc5ekRmdW85TTA4OHFGQmdDY0J5VU5tSUdnNmRLalNuaTNqN0VDcVNkY2Uwc1U4R2h2eWNhSzV5VlFWMDByZnFyX0Y0WHRWWTU3RXNsSkJMQXBhcTQ2cW51ek94U25wS2RyWnBNSmh3d05uSTZEdDNmZ256dGM5MEY2QjJabnB6bXVhZHJHYTNudw?oc=5",
+    "date": "2026-12-03",
+    "lang": "en"
+   },
+   {
+    "title": "Qnity, UBS 기술 콘퍼런스서 AI 수요에 따른 성장·수익성 개선 강조",
+    "source": "Investing.com 한국어",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWVjYzT3BBZ2kzcFphYnZUVWthd0NGdWRHWkVaOFRKUlBtSEJSUmpOcU95SHZQSXRuNV9ib3VJalJzTmpNdGJvaFpway1pZ3hBYXpMZ05TTkVtMGxxVHhwU0hsLS1GeXhsaHItVFcwMA?oc=5",
+    "date": "2026-12-03",
+    "lang": "ko"
+   },
+   {
+    "title": "램리서치, 뉴욕 증시서 3.67% 하락 마감",
+    "source": "شبكة تواصل الإخبارية",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1adWpkZXdzT3JKQ2lvRUhDMERYZjRIVzctcm9scWxTaEJ4WmNaRlQyV0o3ZXRYdFNybmZMVndKdjVIRENBZS0zc2FGVVo2dTY0NHRn?oc=5",
+    "date": "2026-12-03",
+    "lang": "ko"
+   },
+   {
+    "title": "Entegris to more than double CMP pad manufacturing capacity in US & Taiwan",
+    "source": "Indian Chemical News",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVTYxX2dZVGZ6dGRwaV9UNG80S1JUX2FOTzd6VWJHc094dFpEajZaem00SXA5dXUycmZtcGlqOUJkWUJkQVJFNnYxaHZVa3BFQXBOcElTcHdfUUR0V1FFZUxoYzVDMVJWOFNkaUxZZHF0dXAtSnRIU1Frd1cwYmdTYVpaMGZ6MnFoN1V4U2ZpWHJTaUJWSVlvcnRPd1Nzekl1OUJoQkRhVEFjS3UxMWhLd2FpSGp0b092VnUyZWlBRdIBxgFBVV95cUxPaHJHTTM3UDhvQ3V2bHo5NkRrSTdBaTlMQVY0NXZqZE1GTXpjUFIyblBYdl93TXRHZ0pnVEI2clNnNUpHVEljQmVQWnh3NXp5MDRGa3Z2ZWhnel9ZUzlxWTdSZFAtRHp5QW54R2E2aEFHOERhSEFjOFQwLTMtWFBGWFA2UU01VzJKYUtZc0tkU1REd182cHI4SHpVRldEbnhwQmFOSE1mTWhsQWFoZGR0ZDNWTV9FSWNfM2NOU05FeUVZalFzS2c?oc=5",
+    "date": "2026-12-02",
+    "lang": "en"
+   },
+   {
+    "title": "Fujifilm Completes New Semiconductor Materials Plant in Taiwan",
+    "source": "THE ELEC, Korea Electronics Industry Media",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84eVJJX2gwQzhSUzB3R1h5UE13enRFajlqcmxlWk02eENUMUlwM1B1TjFBdkxMX1VsZ000d052el9TenlpUFpsWHhtSjVGWGRXdGE5REVtcWVoR1JHakVMcVNIdVZfM1U?oc=5",
+    "date": "2026-12-02",
+    "lang": "en"
+   },
+   {
+    "title": "엔테그리스, CMP 패드 생산능력 2배 이상 확대 목표",
+    "source": "토큰포스트",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iN1BRVVNxWklPclNaVlNSYjhjNlNkMzFsWC1seG9UU3liV0p2a19IbVZJRkVTS0dNU0JobDhaSzd6akZvQndXUEVfeUhYcEVHVmFr0gFYQVVfeXFMTUJ0SW5IcGl1LUhMZTJjU0tsZTZQQTJPekVsbkRrUzVjeXBGcmpNR1ZIMTJfOWFqLUVSVUIzUjMtWkg0TEIwbGkwaGlHNGJFMzh5TEpRUWEzUw?oc=5",
+    "date": "2026-12-02",
+    "lang": "ko"
+   },
+   {
+    "title": "케이씨텍 주가, 급등세... 무슨 회사길래?",
+    "source": "금강일보",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PbElDdThFRlZQemIteVlnOExoWEs2V2dGQXBHWjFlbkIzbmVjVnNWLWZRdTRJSHRTY2w0UkM1MDZ3clFuYUFPd1BnSFhKZU5QcHktVUZqQ1VkVFpFRVBjdlFfMVQzRTdpTWc?oc=5",
+    "date": "2026-12-02",
+    "lang": "ko"
+   },
+   {
+    "title": "[특징주] 케이씨텍, 엔비디아 AI 투자 지속 전망 속 소부장 매수세 유입",
+    "source": "와이드경제",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GVjBqTXdkb1pBdVNoRktIT05qZHZMTmQzZi1mbmJvcFY2SDhOQ3JDaTVsYjJkSnNUdVR0RUxlYVM0anczY1NYUzdSUmhxemtTNTAxbGpJSG9HTFhmejZvdnI3S2ItUjlOUXNrdQ?oc=5",
+    "date": "2026-12-02",
+    "lang": "ko"
+   },
+   {
+    "title": "Entegris Announces Major Expansion of CMP Pad Manufacturing Capacity in the U.S. and Taiwan",
+    "source": "Business Wire",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPb1JscllFd0VWcmZKYWZTQmI5b2ptVnpHYzBJbHh2SUFsR0tKZFNBNDVRV2YtLUx6aWpxQWtiR0lZcTBFZ29xNS1KTmVPejlrZFlTdW9LMl9LZEhpb0FLbUt4WlU5eHF4aXBaNktCM2dRT1F0aGJzaGNIQTFveHphR19lN2Q1ZXAyLXh2b2Q5ZjFDWi0wR2N0dDFnSnIwb0NyNV9MbmZoQXV1SnFGeHpYV2s0RHd4bXVDNGNwRm5SeDJWUGVSN3BFOFRuLTBlU2I0bWo3ZWpEb0dhTWE5VVRzVXRn?oc=5",
+    "date": "2026-12-01",
+    "lang": "en"
+   },
+   {
+    "title": "Entegris to double CMP pad manufacturing capacity in US, Taiwan",
+    "source": "Investing.com",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYkgxY0gyMmllbGZYTVFBd0xlZ0hISDkxQ0VzcjJqMzFsdnRjemtrbzZKbkQ3X3NNUC1YaF84X3Mxb04zdTlJa1A2cVN1OTJQdUM4Q25UZHBTR25XSFRXTU5nazNMT3hRZm5uWjhKS0VfZEhVQ0Z6NnlOQUs4blFmZGxBS192alZpcHFGcWg3NU9xcnBDdVdnc1hLcmh0QWJoMHRHZnpvLUx4TGVGYWRmdlVpaWVWekNpNHJB?oc=5",
+    "date": "2026-12-01",
+    "lang": "en"
+   },
+   {
+    "title": "Entegris patents upheld in Taiwan, China for CMP slurry tech",
+    "source": "scanx.trade",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbG5xTXpRTTQ1WnV4VURFZ3k2ang2MHhOdHEzM21qVGdBdzFyTENHQUpwWWtpUVhIblo5bU9CLVBxMml4X2tXcEY0NHhXdnBNcE9xeFdCdVlYb3RMNHNMZm91UUsybmtreWtVeU80dGxMek1xX21qcHBZZ1ZLS29VSUNPQkhZaXJpdWo5MExuN1Y0MVl5QW1nTjJCMzlJY2hEb013RHdraGlTaTY1ZUE?oc=5",
+    "date": "2026-12-01",
+    "lang": "en"
+   },
+   {
+    "title": "The Latest News In The R&D Field",
+    "source": "Semiecosystem",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZNEtzYk5xTTZBQmZ5N2pYODE4VFZQTzVnS25pYVZ6QXVKdUxNZ1dDM2dsRTVFOUpHOFg3YXdBUXBQQzBZeHd2N2cwakJHOUlLV1BEUjdfbnVLSGMyeU96cFc0UV9kbmQ4RmszNEJoWlNjNnlBbFh1NEFzcw?oc=5",
+    "date": "2026-12-01",
+    "lang": "en"
+   },
+   {
+    "title": "ChEmpower targets next-gen chip making with abrasive-free CMP technology",
+    "source": "Electronic Products & Technology",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNDVvWnBSZ1dNYVZzLWVrLWI2ODRkaGlVc2dmT1NpNENyV19jZDV0N1hhQjZGa1BobEFUNE9VbEZTVG5ObW95aHFDVnlYZ2l0SjNCN0paVWtWVnVvQTJhbG5rSmQ5c1VKdHhKWkkwdE93VHRaTUlFeTB3U3RNN3dxQldTek91Q2k4UEdMc1JiLWN1V2xjcy1B?oc=5",
+    "date": "2026-11-27",
+    "lang": "en"
+   }
+  ]
+ }
+}
