@@ -1,0 +1,857 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T15:52+09:00",
+ "summary": "패키징 전이와 연마 소모품의 역설",
+ "theme": "엔드포인트 검출: 광학·마찰·와전류",
+ "day": 13,
+ "total_days": 22,
+ "rows": [
+  {
+   "name": "TSMC",
+   "code": "TSM",
+   "price": 340.79998779296875,
+   "chg": -4.913371750009089,
+   "cap": 1767.549960192,
+   "cur": "$"
+  },
+  {
+   "name": "ASML",
+   "code": "ASML",
+   "price": 1333.5699462890625,
+   "chg": 0.7722802653621481,
+   "cap": 513.981513728,
+   "cur": "$"
+  },
+  {
+   "name": "Intel",
+   "code": "INTC",
+   "price": 55.63999938964844,
+   "chg": -4.9051427349443815,
+   "cap": 295.726579712,
+   "cur": "$"
+  },
+  {
+   "name": "SK Hynix",
+   "code": "000660",
+   "price": 1270000.0,
+   "chg": 2.9173419773095626,
+   "cap": 895570.13889024,
+   "cur": "₩"
+  },
+  {
+   "name": "Samsung",
+   "code": "005930",
+   "price": 187000.0,
+   "chg": 0.8086253369272237,
+   "cap": 1217730.468380672,
+   "cur": "₩"
+  },
+  {
+   "name": "AMAT",
+   "code": "AMAT",
+   "price": 312.05999755859375,
+   "chg": -2.9664205111523434,
+   "cap": 247.650009088,
+   "cur": "$"
+  }
+ ],
+ "tocs": [
+  "data:image/png;base64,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"
+ ],
+ "notices": [],
+ "data": {
+  "edition_summary": "패키징 전이와 연마 소모품의 역설",
+  "market_insight": {
+   "headline": "무어의 벽과 패키징 전환 속 CMP 소모품의 재평가",
+   "bullets": [
+    "**후공정 병목** — 무어의 법칙 한계 이후 패키징과 전력 공급이 전장으로 부상, 연마 공정의 ==적용 범위 확대== 견인",
+    "**생산능력 확충** — 엔테그리스의 패드 증설과 후지필름의 대만 공장 가동은 첨단 노드 소모품 수요 급증을 입증",
+    "**장비와 소재의 디커플링** — 전공정 설비 투자 둔화 우려에도 단위 소자당 CMP 스텝 수 증가로 소모품 단가는 방어"
+   ],
+   "longread": {
+    "title": "전공정의 둔화가 가리킨 후공정 CMP의 시간",
+    "dek": "골드만삭스의 무어의 벽 경고는 소모품 R&D에 위기가 아닌 구조적 기회로 작동한다.",
+    "paragraphs": [
+     "시장은 골드만삭스가 제시한 2028년 무어의 법칙 한계와 패키징 및 전력 공급으로의 전장 이동을 선단 공정 투자 사이클의 종말로 해석하려 든다. 이는 파운드리 거대 기업들의 설비 투자 증설 속도 조절과 노광 장비 수주 변동성에 매몰되어 공정의 물리적 본질을 간과한 시각이다. 수축(Scaling)이 멈추는 지점에서 입체적 적층과 전력선 이면 배치가 시작되며, 이는 웨이퍼당 거쳐야 하는 기계화학적 평탄화 스텝의 절대적 증가를 강제한다.",
+     "인테그리스가 미국과 대만에서 CMP 패드 생산능력을 2배 이상 확대하기로 결정하고 후지필름이 대만 신소재 공장을 완공한 배경은 명확하다. 회로 폭을 좁히는 물리적 한계를 극복하기 위해 다층 RDL과 하이브리드 본딩이 채택되면서 고평탄도 계면 형성이 수율의 절대 조건으로 떠올랐기 때문이다. 노광 설비 투자가 숨고르기에 들어가더라도 이종 집적 구조를 형성하기 위한 연마 소모품의 회전율은 오히려 가속화되는 비대칭성이 발생한다.",
+     "이러한 구조적 변화는 계면 화학과 트라이볼로지 영역에서 고제거율과 초저결함이라는 양립 불가능한 요구를 동시에 촉발한다. 구리 필러와 초미세 RDL 형성 공정에서는 기존 벌크 연마와 달리 국소적 단차와 표면 오염을 원자 수준에서 통제해야 한다. 결과적으로 단위 공정당 요구되는 슬러리의 반응 선택비와 분산 안정성 기준이 급격히 높아지며, 이는 범용 연마제에서 고부가가치 맞춤형 슬러리로의 단가 상승 사슬을 완성한다.",
+     "그러나 이 가설은 차세대 패키징에서 무연마 접합 기술이나 연마재 프리(Abrasive-free) 기술이 산업 표준으로 조기 안착할 경우 흔들릴 수 있다. 만약 켐파워(ChEmpower) 등이 시도하는 연마재 프리 공정이 양산성을 입증하여 기존 슬러리와 패드 기반의 재료 세트를 전면 대체한다면, 소모품 수량 증가에 베팅한 공급망의 설비 투자는 심각한 감가상각 부담으로 전환될 위험이 존재한다."
+    ],
+    "pull_quote": "장비 투자의 시계가 멈추더라도 적층과 후공정 배선이 늘어나는 한 연마 패드와 슬러리의 시간은 멈추지 않는다.",
+    "watch": [
+     "엔테그리스 패드 증설 라인의 가동 시점 및 가동률 추이",
+     "골드만삭스 지목 2028년 전력 공급망(BSPDN) 관련 연마재 프리 기술 도입 여부",
+     "파운드리 선단 노드 패키징 라인의 슬러리 소모 원단위 변화"
+    ]
+   }
+  },
+  "industry_needs": [
+   {
+    "need": "첨단 노드용 고성능 패드 공급 안정화",
+    "pain": "미국과 대만 중심의 패드 캐파 증설에도 불구하고 초정밀 노드용 패드의 수급 불확실성이 상존함",
+    "refs": [
+     1,
+     17,
+     22
+    ]
+   },
+   {
+    "need": "하이브리드 본딩 계면 표면 오염 제어",
+    "pain": "이종 집적 패키징 접합 계면의 나노미터급 잔류 오염으로 인한 본딩 불량과 접합 수율 저하",
+    "refs": [
+     4,
+     10
+    ]
+   },
+   {
+    "need": "미세 구리 필러 및 RDL 평탄화 기술",
+    "pain": "서브마이크론 배선 구현 시 국소적 디싱과 침식을 방지하면서 고속 연마를 달성해야 하는 한계",
+    "refs": [
+     2,
+     9
+    ]
+   }
+  ],
+  "cmp_tech": [
+   {
+    "tag": "Advanced Packaging CMP",
+    "title": "초미세 RDL 및 구리 필러 평탄화를 위한 **무결함 계면 제어**",
+    "lede": "무어의 법칙 한계 극복을 위한 첨단 패키징 전환 과정에서 500nm CD 미세 배선과 초정밀 구리 필러의 완벽한 평탄화가 요구된다.",
+    "points": [
+     {
+      "label": "배경",
+      "text": "패키징 전장 이동과 타이요 홀딩스의 500nm RDL 개발 등 계면 평탄화 요구 급증"
+     },
+     {
+      "label": "핵심 기술",
+      "text": "선택적 산화 피막 형성 및 초미세 유기 잔류물 억제를 통한 선택적 구리 화학 기계 연마"
+     },
+     {
+      "label": "효과",
+      "text": "하이브리드 본딩 시 표면 결함 최소화로 다층 적층 수율 극대화 달성"
+     },
+     {
+      "label": "시사점",
+      "text": "입자 분산 안정성과 킬레이트제 조율을 통한 저단차 제어가 차세대 패키징의 핵심 경쟁력"
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "500 nm",
+      "label": "RDL CD"
+     }
+    ],
+    "refs": [
+     2,
+     4,
+     9,
+     10
+    ],
+    "players": [
+     {
+      "name": "엔테그리스",
+      "role": "패드",
+      "activity": "미국 및 대만 패드 생산능력 2배 이상 확대 추진",
+      "refs": [
+       17,
+       22
+      ]
+     },
+     {
+      "name": "후지필름",
+      "role": "소재",
+      "activity": "대만 신주 신규 반도체 소재 공장 완공 및 캐파 2배 확대",
+      "refs": [
+       12,
+       14
+      ]
+     },
+     {
+      "name": "코스텍시스",
+      "role": "소재",
+      "activity": "글로벌 반도체 기업들에 초정밀 구리 필러 샘플 공급",
+      "refs": [
+       2
+      ]
+     }
+    ],
+    "longread": {
+     "title": "후공정 미세화가 요구하는 연마 화학의 패러다임 전환",
+     "dek": "서브마이크론 RDL과 하이브리드 본딩은 전공정 트랜지스터 연마와는 완전히 다른 화학적 메커니즘을 요구한다.",
+     "paragraphs": [
+      "첨단 패키징이 전공정 수축의 대안으로 자리 잡으면서 기판 상부 배선층의 밀도는 극적으로 증가하고 있다. 타이요 홀딩스가 웨이퍼 상에서 500nm 선폭의 감광성 절연재(FPIM) 기반 RDL 형성에 성공한 것은 후공정이 전공정 리소그래피 수준의 정밀도로 수렴하고 있음을 보여준다. 이 영역에서 구리 배선과 유기 절연막 간의 기계적 물성 차이는 기존 무기 절연막 CMP 대비 심각한 디싱(Dishing)과 침식(Erosion)을 유발하는 근본 원인이 된다.",
+      "구리와 폴리머 절연막의 경도 차이는 패드 접촉면에서 불균일한 압력 분포를 형성하며, 연마 중 유기물 잔류물과 금속 이온의 재흡착을 가속화한다. PiFM(광유도력 현미경) 등을 활용한 표면 오염 분석이 하이브리드 본딩의 전제 조건으로 떠오른 이유도 원자 수준의 오염층이 본딩 에너지를 급격히 떨어뜨리기 때문이다. 결국 배선과 절연막의 제거 속도 균형을 맞추는 반응 억제제의 계면 흡착 키네틱스가 패키징 수율을 결정짓는다.",
+      "이를 해결하기 위해서는 패시베이션 피막의 동역학적 파괴와 재생 속도를 정밀하게 제어해야 한다. 강한 기계적 하중을 가할 경우 부드러운 절연층이 손상되므로, 저압 조건에서 착화제 농도와 산화제의 해리도를 최적화하여 순수 화학적 연마 기여도를 제어하는 방식이 필수적이다. 분산된 콜로이드 연마 입자의 제타 전위를 극대화하여 슬러리 자체의 응집을 억제하고 표면 정전기적 반발력을 유지하는 것이 결함 억제의 선결 과제다.",
+      "그러나 이러한 화학적 정밀 제어 중심의 접근법은 유기 절연막의 소재 구성이 급변하거나 신규 절연재의 표면 에너지가 불균일할 경우 화학적 반응층 형성이 불안정해져 연마 재현성을 상실할 수 있다는 한계를 안고 있다."
+     ],
+     "pull_quote": "패키징 배선이 서브마이크론으로 진입하는 순간 슬러리는 단순 마모재가 아닌 나노미터 두께를 제어하는 ==화학적 밸브==가 된다.",
+     "watch": [
+      "RDL 형성용 유기 절연막과 구리 간 선택비 규격 강화 추이",
+      "하이브리드 본딩 전 세정 및 CMP 후 표면 오염 검사 장비 도입 속도",
+      "초정밀 구리 필러 적용 칩셋의 양산 평가 결과"
+     ]
+    },
+    "diagram": {
+     "title": "서브마이크론 Cu-RDL 평탄화 구조",
+     "abrasive": "Colloidal Silica",
+     "pad": "Polyurethane Pad",
+     "polish_stop_after": 1,
+     "layers": [
+      {
+       "name": "벌크 구리 오버버든",
+       "material": "Cu",
+       "role": "연마 제거층",
+       "thickness": 0.8,
+       "remove": true
+      },
+      {
+       "name": "확산 방지막",
+       "material": "TaN",
+       "role": "배리어층",
+       "thickness": 0.05,
+       "remove": true
+      },
+      {
+       "name": "패터닝 Cu 배선",
+       "material": "Cu",
+       "host": "low-k",
+       "pattern": "inlaid",
+       "dishing": true,
+       "role": "신호 배선",
+       "thickness": 0.5
+      },
+      {
+       "name": "절연 기저층",
+       "material": "SiO2",
+       "role": "기저 절연",
+       "thickness": 1.0
+      }
+     ],
+     "caption": "**유기 및 저유전율 절연막 상에서 Cu 배선의 과도한 디싱을 방지하며 배리어층에서 연마를 정지하는 다층 구조**"
+    }
+   },
+   {
+    "tag": "Advanced Consumables",
+    "title": "첨단 노드용 고성능 패드와 슬러리의 **트라이볼로지 정합성**",
+    "lede": "선단 공정 복잡도 증가에 따라 패드 공급망의 대규모 증설과 연마 결함 제어 소모품 기술 혁신이 결합되고 있다.",
+    "points": [
+     {
+      "label": "배경",
+      "text": "패드 시장의 연평균 8.6% 성장 및 2035년까지의 첨단 슬러리 수요 가속화 전망"
+     },
+     {
+      "label": "핵심 기술",
+      "text": "기공 구조 최적화를 통한 슬러리 포집력 증대 및 Abrasive-free 기술 대응"
+     },
+     {
+      "label": "효과",
+      "text": "패드-웨이퍼 접촉 계면의 국소 전단 응력 균일화로 마이크로 스크래치 저감"
+     },
+     {
+      "label": "시사점",
+      "text": "패드 물성과 슬러리 입자 역학의 공동 최적화 없이는 선단 노드 결함 규격 통과 불가"
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "8.6%",
+      "label": "패드 시장 CAGR"
+     }
+    ],
+    "refs": [
+     1,
+     3,
+     17,
+     24
+    ],
+    "players": [
+     {
+      "name": "엔테그리스",
+      "role": "패드",
+      "activity": "미국과 대만 내 패드 제조 시설 대규모 확장 공식화",
+      "refs": [
+       17,
+       22,
+       23
+      ]
+     },
+     {
+      "name": "ChEmpower",
+      "role": "슬러리",
+      "activity": "차세대 반도체 제조를 겨냥한 연마재 프리 CMP 기술 개발",
+      "refs": [
+       24
+      ]
+     },
+     {
+      "name": "케이씨텍",
+      "role": "장비",
+      "activity": "인공지능 투자 지속 전망 속 CMP 관련 시장 매수세 유입",
+      "refs": [
+       19,
+       20
+      ]
+     }
+    ],
+    "longread": {
+     "title": "패드 팽창과 연마재 프리 도전 사이의 접촉역학",
+     "dek": "물리적 연마 패드의 기공 제어와 화학적 분자 접촉의 진화가 맞부딪히는 경계면을 해부한다.",
+     "paragraphs": [
+      "엔테그리스의 대규모 CMP 패드 증설은 첨단 노드에서 물리적 접촉 패드가 여전히 공정 마진을 좌우하는 핵심 매개체임을 입증한다. 2033년까지 연평균 8.6% 성장할 것으로 전망되는 패드 시장의 본질은 단순 면적 확장이 아니라 고밀도 기공과 표면 텍스처의 균일성 플랫포밍이다. 연마 패드는 슬러리 입자를 웨이퍼 계면으로 수송하고 국소 전단 응력을 전달하는 동역학적 반응기 역할을 수행한다.",
+      "그러나 ChEmpower가 추진하는 연마재 프리(Abrasive-free) CMP 기술의 등장은 기존 트라이볼로지 공식에 근본적인 질문을 던진다. 고체 연마 입자에 의한 기계적 마모에 의존하지 않고 표면 화학 반응과 용해 속도 차이만으로 평탄화를 달성하려는 시도는 입자로 인한 마이크로 스크래치와 잔류 파티클 문제를 원천 배제하겠다는 의도다. 이는 소모품 시장의 무게중심을 고체 슬러리에서 순수 반응성 약액으로 이동시킬 잠재력을 갖는다.",
+      "두 기술 노선의 충돌 지점은 평탄화 효율과 제거율 간의 트레이드오프다. 입자 없는 연마는 단차 제거 속도와 글로벌 평탄화 효율에서 한계를 드러내기 쉬우며, 반대로 강성 패드 기반의 입자 연마는 미세 패턴 파손과 결함 밀도 상승이라는 대가를 치른다. 결국 차세대 소모품의 생존 조건은 패드의 탄성 계수와 미세 유로 설계가 슬러리 나노 입자의 침투 깊이를 원자 층 수준으로 구속할 수 있는가에 달려 있다.",
+      "만약 연마재 프리 기술이 금속 배선의 전기화학적 평탄화 속도 한계를 극복하지 못하고 복잡한 공정 제어 비용을 정당화하지 못한다면, 시장은 다시 고도로 정밀화된 나노 세리아 및 실리카 슬러리와 고기능성 폴리우레탄 패드의 조합으로 회귀할 것이다."
+     ],
+     "pull_quote": "스크래치를 없애기 위해 입자를 버릴 것인가, 아니면 입자의 궤적을 패드의 ==기공 유체역학==으로 완벽히 통제할 것인가.",
+     "watch": [
+      "글로벌 팹의 연마재 프리 슬러리 양산 평가 진입 여부",
+      "엔테그리스 대만 신규 라인의 패드 열변형률 물성 표준",
+      "첨단 노드 구리 및 텅스텐 공정의 소모품 결함 규격(Defect Budget) 강화 추이"
+     ]
+    },
+    "diagram": {
+     "title": "초정밀 CMP 접촉 계면 및 연마 정지 구조",
+     "abrasive": "Nano Silica",
+     "pad": "Grooved PU Pad",
+     "polish_stop_after": 0,
+     "layers": [
+      {
+       "name": "금속 과잉막",
+       "material": "W",
+       "role": "연마층",
+       "thickness": 0.4,
+       "remove": true
+      },
+      {
+       "name": "라이너 배리어",
+       "material": "TiN",
+       "role": "연마 정지층",
+       "thickness": 0.03
+      },
+      {
+       "name": "게이트 절연막",
+       "material": "SiO2",
+       "role": "절연 지지",
+       "thickness": 0.3
+      },
+      {
+       "name": "실리콘 기판",
+       "material": "Si",
+       "role": "기판",
+       "thickness": 2.0
+      }
+     ],
+     "caption": "**연마재와 패드 그루브를 통해 수송된 슬러리가 박막을 제거하고 배리어층에서 정밀 정지하는 구조**"
+    }
+   }
+  ],
+  "papers": [
+   {
+    "toc": {
+     "problem": "CMP 잔류 결함 제거",
+     "approach": "수계 세정 여과 및 혼합 최적화",
+     "outcome": "결함 최소화 입증",
+     "outcome_figure": "Sub-14nm"
+    },
+    "points": [
+     {
+      "label": "문제",
+      "text": "CMP 후 잔류 나노입자, 유기물 잔류물, 금속 이온이 소자 수율에 치명적 결함 유발"
+     },
+     {
+      "label": "접근",
+      "text": "Cu, Co, W 응용을 위한 수계 세정 배합과 여과 및 혼합 동역학의 실험적 검증"
+     },
+     {
+      "label": "결과",
+      "text": "동적 혼합 제어와 여과 최적화가 서브 14nm 로직 노드의 결함 억제에 핵심임을 확인"
+     },
+     {
+      "label": "시사점",
+      "text": "앙스트롬 시대 진입을 위해 스마트 여과 및 동적 공정 제어로의 세정 아키텍처 진화 필요"
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "Sub-14nm",
+      "label": "적용 로직 노드"
+     }
+    ],
+    "review": {
+     "verdict": "선단 노드 CMP 후 세정에서 유체역학적 여과와 화학 혼합의 결합 효과를 체계화한 현실적 공정 가이드다.",
+     "strengths": [
+      "Cu뿐 아니라 Co와 W 등 첨단 메탈 배선 전반을 포괄하는 수계 세정 아키텍처 분석",
+      "단순 화학 조성 논의를 넘어 혼합 동역학과 여과 메커니즘을 결함 최소화의 핵심 인자로 규명"
+     ],
+     "limits": [
+      "초록 내 결함 밀도 감소율이나 입자 제거 효율(PRE)에 대한 구체적 정량 데이터 미제시",
+      "스마트 여과 시스템의 물리적 구현 방식 및 실제 양산 적용성 평가 부족"
+     ],
+     "for_us": "당사 슬러리 개발 시 연마 입자의 분산 안정성뿐 아니라 세정 단계에서의 재탈착 용이성을 함께 평가해야 한다. 특히 구리와 텅스텐용 슬러리 평가 시 PCMP 수계 약액과의 계면 장력 변화를 사전 측정하는 테스트 벤치를 구축할 필요가 있다. 슬러리 필터 통과 후 입도 분포의 미세 변동이 혼합 동역학에 미치는 영향을 먼저 정량화해야 한다."
+    },
+    "title": "Process Optimization of Aqueous Post-CMP Cleaning Architectures for Sub-14nm Logic Nodes: Mechanisms, Process Control and Future Scaling",
+    "journal": "World Journal of Advanced Research and Reviews",
+    "year": "2026",
+    "doi": "10.5281/zenodo.18467206",
+    "authors_list": [
+     "Kaushik Krishnan"
+    ],
+    "corresponding_display": "Kaushik Krishnan",
+    "corresponding_label": "Corresponding",
+    "affiliation": "University of California San Diego",
+    "cited_by": 0,
+    "openalex": "https://openalex.org/W7127422162",
+    "verified": true
+   }
+  ],
+  "study": {
+   "why_it_matters": [
+    {
+     "label": "왜",
+     "text": "금속 박막 과연마는 배선 저항을 급증시키고 저연마는 회로 간 단락을 유발하기 때문"
+    },
+    {
+     "label": "연결",
+     "text": "고하중 연마 시 EPD 변곡점 식별 정확도가 글로벌 평탄도와 잔류 결함 제어를 결정"
+    }
+   ],
+   "concept": {
+    "title": "금속 박막 CMP에서의 엔드포인트 검출(EPD) 민감도 메커니즘",
+    "equation": "V_{ind} = -N \\frac{d\\Phi_B}{dt} \\propto \\sigma \\cdot t_{film} \\cdot \\omega \\cdot B_0",
+    "equation_note": "와전류 센서의 유도 기전력(V_ind)은 박막 전도도(σ), 잔여 박막 두께(t_film), 여자 주파수(ω) 및 자속 밀도(B_0)의 곱에 비례함.",
+    "points": [
+     {
+      "label": "의미",
+      "text": "연마 진행에 따라 박막 두께가 감소하면 와전류 신호 및 모터 토크 마찰 신호의 급격한 변곡점 형성"
+     },
+     {
+      "label": "한계",
+      "text": "고하중 연마 조건에서 박막이 지나치게 두껍거나 얇으면 곡선의 기울기 변화가 둔화되어 변곡점 검출 오류 발생"
+     },
+     {
+      "label": "확장",
+      "text": "광학 반사율 모니터링 및 마찰 센서와의 융합을 통해 변곡점 노이즈 필터링 및 오버폴리싱 방지"
+     }
+    ],
+    "curve": {
+     "title": "금속 잔여 두께에 따른 EPD 신호 및 미분 강도 프로파일",
+     "shape": "sigmoid",
+     "x_label": "연마 시간 (Polishing Time)",
+     "y_label": "EPD 신호 강도 (Eddy Current / Optical)",
+     "regions": [
+      {
+       "from": 0.0,
+       "to": 0.4,
+       "label": "벌크 금속 고속 제거"
+      },
+      {
+       "from": 0.4,
+       "to": 0.7,
+       "label": "배리어 계면 전이 영역"
+      },
+      {
+       "from": 0.7,
+       "to": 1.0,
+       "label": "오버폴리싱 영역"
+      }
+     ],
+     "marks": [
+      {
+       "at": 0.55,
+       "label": "최적 연마 종점 (EPD)"
+      }
+     ],
+     "caption": "**금속층이 제거되고 배리어층이 드러나는 전이 영역에서 신호의 1차 미분값이 피크를 형성하며 종점을 지시함**"
+    },
+    "diagram": null
+   },
+   "readings": [
+    {
+     "focus": "비반도체 의학 가이드라인 문헌이므로 반도체 CMP 직접 연관성 없음, **생략 대상 확인**",
+     "title": "2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure",
+     "journal": "European Heart Journal",
+     "year": "2021",
+     "doi": "10.1093/eurheartj/ehab368",
+     "authors_list": [
+      "Theresa A. McDonagh",
+      "Marco Metra",
+      "Marianna Adamo",
+      "Roy S. Gardner",
+      "Andreas Baumbach",
+      "Michael Böhm",
+      "Haran Burri",
+      "Javed Butler",
+      "Jelena Čelutkienė",
+      "Ovidiu Chioncel",
+      "John G.F. Cleland",
+      "Andrew J.S. Coats",
+      "Maria Generosa Crespo-Leiro",
+      "Dimitrios T. Farmakis",
+      "Martine Gilard",
+      "Stephane R B Heymans",
+      "Arno Wilhelmus Hoes",
+      "Tiny Jaarsma",
+      "Ewa Anita Jankowska",
+      "Mitja Lainščak",
+      "Carolyn S.P. Lam",
+      "Alexander Richard Lyon",
+      "John J.V. McMurray",
+      "Alexandre Mebazaa",
+      "Richard Mindham",
+      "Claudio Muneretto",
+      "Massimo Francesco Piepoli",
+      "Susanna Price",
+      "Giuseppe M.C. Rosano",
+      "Frank Thomas Ruschitzka",
+      "Anne Kathrine Skibelund",
+      "ESC Scientific Document Group",
+      "Rudolf A. de Boer",
+      "Paul Christian Schulze",
+      "Magdy Abdelhamid",
+      "Victor Aboyans",
+      "Stamatis N. Adamopoulos",
+      "Stefan D. Anker",
+      "Elena Arbelo",
+      "Riccardo Asteggiano",
+      "Johann K Bauersachs",
+      "Antoni Bayés‐Genís",
+      "Michael Andrew Borger",
+      "Werner Budts",
+      "Maja Čikeš",
+      "Kevin Damman",
+      "Victoria Delgado",
+      "Paul Dendale",
+      "Polychronis Dilaveris",
+      "Heinz Drexel",
+      "Justin Adrian Ezekowitz",
+      "Volkmar Falk",
+      "Laurent Fauchier",
+      "Gerasimos S Filippatos",
+      "Alan G. Fraser",
+      "Norbert Frey",
+      "Chris P Gale",
+      "Finn Gustafsson",
+      "Julie Harris",
+      "Bernard Iung",
+      "Stefan P. Janssens",
+      "Mariell L Jessup",
+      "А. О. Конради",
+      "Dipak Kotecha",
+      "Ekaterini Lambrinou",
+      "Patrizio Lancellotti",
+      "Ulf Landmesser",
+      "Christophe Leclercq",
+      "Basil S. Lewis",
+      "Francisco Leyva",
+      "Aleš Linhart",
+      "Maja‐Lisa Løchen",
+      "Lars H. Lund",
+      "Donna M. Mancini",
+      "Josep Masip",
+      "Davor Miličić",
+      "Christian Eugen Mueller",
+      "Holger M. Nef",
+      "Jens Cosedis Nielsen",
+      "Lis Neubeck",
+      "Michel Noutsias",
+      "Steffen Erhard Petersen",
+      "Anna Sonia Petronio",
+      "Piotr P. Ponikowski",
+      "Eva Prescott",
+      "Amina Rakisheva",
+      "Dimitrios J. Richter",
+      "E. V. Schlyakhto",
+      "Petar M Seferovic",
+      "Michele Senni",
+      "Marta Sitges",
+      "Miguel Sousa‐Uva",
+      "Carlo Gabriele Tocchetti",
+      "Rhian M. Touyz",
+      "Carsten Tschöepe",
+      "Johannes L. Waltenberger",
+      "Marianna Adamo",
+      "Andreas Baumbach",
+      "Michael Böhm",
+      "Haran Burri"
+     ],
+     "corresponding_display": "Theresa A. McDonagh",
+     "corresponding_label": "Corresponding",
+     "affiliation": "King's College Hospital",
+     "cited_by": 17308,
+     "openalex": "https://openalex.org/W3193598686",
+     "verified": true,
+     "type": "Seminal",
+     "authors": "Theresa A. McDonagh et al."
+    },
+    {
+     "focus": "단백질-리간드 결합 메커니즘 문헌으로 생화학 반응론 다룸, **슬러리 첨가제의 표면 흡착 키네틱스 기초 열역학 유추**",
+     "title": "Insights into Protein–Ligand Interactions: Mechanisms, Models, and Methods",
+     "journal": "International Journal of Molecular Sciences",
+     "year": "2016",
+     "doi": "10.3390/ijms17020144",
+     "authors_list": [
+      "Xing Du",
+      "Yi Li",
+      "Yuan-Ling Xia",
+      "Shi-Meng Ai",
+      "Jing Liang",
+      "Peng Sang",
+      "Xinglai Ji",
+      "Shu-Qun Liu"
+     ],
+     "corresponding_display": "Shu-Qun Liu",
+     "corresponding_label": "Corresponding",
+     "affiliation": "Yunnan University",
+     "cited_by": 2004,
+     "openalex": "https://openalex.org/W2266013672",
+     "verified": true,
+     "type": "Review",
+     "authors": "Xing Du et al."
+    },
+    {
+     "focus": "고하중(HDF) 조건에서 금속 박막 두께가 **EPD 검출 곡선의 변곡점 식별 민감도**에 미치는 영향 분석",
+     "title": "Study of Metal Film Thickness on Endpoint Detection in Chemical Mechanical Polishing (CMP)",
+     "journal": "China Semiconductor Technology International Conference (CSTIC)",
+     "year": "2025",
+     "doi": "10.1109/cstic64481.2025.11017830",
+     "authors_list": [
+      "Cheng Liu",
+      "Linlin Bi",
+      "Lei Zhang",
+      "Mingfei Yu",
+      "Jingxun Fang",
+      "Yu Zhang"
+     ],
+     "corresponding_display": "Yu Zhang",
+     "corresponding_label": "Senior Author",
+     "affiliation": "Shanghai Huali Microelectronics (China)",
+     "cited_by": 0,
+     "openalex": "https://openalex.org/W4410987781",
+     "verified": true,
+     "type": "Recent",
+     "authors": "Cheng Liu et al."
+    }
+   ],
+   "patents": [
+    {
+     "key_claim": "연마 패드 암의 고정단과 가동단을 제어하여 기판 지지 디스크 상에서 균일 연마를 수행하는 CMP 기구적 배치",
+     "number": "CN102554757A",
+     "title": "Chemical mechanical grinding device",
+     "assignee": "中芯国际集成电路制造(上海)有限公司",
+     "year": "2010",
+     "verified": true
+    },
+    {
+     "key_claim": "광학 EPD 검출을 위해 불투명 연마 패드 개구부 내에 외측부와 내측부가 결합된 부분 매립형 투광 윈도우 구조",
+     "number": "US8475228B2",
+     "title": "Polishing pad with partially recessed window",
+     "assignee": "Applied Materials, Inc.",
+     "year": "2006",
+     "verified": true
+    }
+   ],
+   "plan": [
+    {
+     "time": "08:30",
+     "minutes": 20,
+     "task": "R3 논문 분석: 금속 박막 두께별 HDF 조건에서 EPD 곡선 변곡점 저하 원인 파악"
+    },
+    {
+     "time": "08:50",
+     "minutes": 25,
+     "task": "T2 특허 분석: 광학식 투광 윈도우 구조가 연마 슬러리 유동 및 검출 신호 투과율에 미치는 영향 정리"
+    },
+    {
+     "time": "09:15",
+     "minutes": 15,
+     "task": "와전류·마찰·광학 EPD 방식 간의 슬러리 조성(입자 굴절률, 전도도) 간섭 요인 정리 및 체크리스트 작성"
+    }
+   ],
+   "self_check": [
+    {
+     "q": "HDF(고다운포스) 조건에서 금속 박막 두께가 극단적으로 두껍거나 얇을 때 EPD 검출 감도가 떨어지는 이유는 무엇인가?",
+     "a": "박막이 지나치게 두꺼우면 신호 포화로 인해 두께 변화율 검출이 둔화되고, 너무 얇으면 와전류 유도 신호 세기 자체가 노이즈 레벨 근처로 떨어져 변곡점(기울기 변화) 식별이 어려워지기 때문이다."
+    },
+    {
+     "q": "Applied Materials의 특허(T2)에서 부분 매립형(partially recessed) 윈도우를 적용하는 트라이볼로지적 이유는 무엇인가?",
+     "a": "투광 윈도우가 패드 표면과 동일 높이일 경우 웨이퍼 표면에 가해지는 국소 압력 불균일로 스크래치를 유발할 수 있으며, 완전히 돌출되거나 과도하게 함몰되면 슬러리 고임 및 광학 산란 왜곡이 발생하므로 이를 방지하기 위함이다."
+    },
+    {
+     "q": "슬러리 R&D 연구원이 EPD 신호 안정성을 위해 슬러리 설계 시 고려해야 할 물리화학적 파라미터는 무엇인가?",
+     "a": "광학식 EPD를 방해하지 않는 슬러리 연마 입자의 분산 안정성(탁도 급변 방지)과 배리어층 노출 시 급격한 마찰 계수 변화를 유도할 수 있는 화학 흡착막의 전이 특성이다."
+    }
+   ],
+   "theme": "엔드포인트 검출: 광학·마찰·와전류"
+  },
+  "news": [
+   {
+    "title": "Chemical Mechanical Polishing (CMP) Pad Market to Reach US$ 5.2 Billion by 2033, Growing at 8.6% CAGR",
+    "source": "openPR.com",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEV5bVNhaTUwZktJcVRQTWhWU1hOOUdaaDZROW1uZFU0eUV6N3JWTWtCUXVpbFJzTzNaYjhuNHgtT3NicHBsd3g5NTRXYm9JcTlVaGFMNmJwenNuY2xjNzFfbU15X0wyU01TMGJFZTY4a3l2T1ctb1o0ODV4c0NtTjRfX0pJR3h3N1B5RUdlSUFHOWw2SVh2VW5QTUY?oc=5",
+    "date": "2026-12-08",
+    "lang": "en"
+   },
+   {
+    "title": "코스텍시스, 글로벌 반도체 기업 10여곳과 NDA…초정밀 구리 필러 샘플 공급",
+    "source": "이투데이",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5veEw5b2Y2aTJiN3haWFJUcDZneVRLSGFwNTNfNkxSQVlzZV9CRThfMVJNdDRWekNsT3NRd2l2aDBKcktwMXFOWk5IQS01QVl6SlkxVw?oc=5",
+    "date": "2026-12-08",
+    "lang": "ko"
+   },
+   {
+    "title": "Chemical Mechanical Polishing Slurries Market To 2035: Demand Accelerates on Advanced Node Complexity - News and Statistics",
+    "source": "IndexBox",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOV3FzUnlBTUYzQXlqYjhiaVVWZG1oUU9yWHZxRjRYNDhpREdNQjBtUm8tRXJQNVZPeVY0TzdoN0F6ZnFWcUVSblV1QTVMQjYzd0Y0czM0a0tMbVRpeUFhaDZfbVZHd3c0dnNWSldJaGluRmZQRV9QZkE5T1JsRUxYeFRyTWtMWVdWY0N0QXRjTFBLdGVFRkxHc2ZUZ3JiZE1uai0waTY5Z24zYkhWaDBJUXUydEpHdElrQmhHaFk0SUExNjE0U3d0ejJtTDUwOXFKdmVTYjM0ZGxPdkN1emJzdg?oc=5",
+    "date": "2026-12-07",
+    "lang": "en"
+   },
+   {
+    "title": "Goldman Sachs: Moore's Law Hits a Wall, Semiconductor Battleground Shifts to Packaging and Power Delivery After 2028",
+    "source": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VN3pKSmRDYXN2cHp1NEdQTkFUa05QOV9aNXpYcVZQSFc2X3VfbElNWVBxSTQwcGQzWDh0bXF3bC1TTFdVNEpnNU14a2lPTFc1Ulc1YTBZNmNXU0Rtc0FIYTkxanFPRXVZVk1vN2F5eEFwZmZvVVE?oc=5",
+    "date": "2026-12-06",
+    "lang": "en"
+   },
+   {
+    "title": "Crossing the \"Moore's Wall\"! Goldman Sachs: After 2028,…",
+    "source": "Longbridge",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nVVBCM3J6SEZLUllJUzNvbllXNFhYMkdObWZHc2Joa0sxcTZmVE1BR1oybkMtYjV5Nm9qVEF5S2JxT1NuTklNcHY2RU4yMEJNNmc?oc=5",
+    "date": "2026-12-06",
+    "lang": "en"
+   },
+   {
+    "title": "Rising demand for bio-specialty chemicals to drive global corn steep liquor market growth through 2035",
+    "source": "ET Chemicals",
+    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQUWtRaFpIMzNZTXdYQU1QZkVuZXViOTVHX1Vvb3J0SVQ5OFg3WlVNUXFMZWZnb0xFTzk1V2tuX19DTXktdS02T3dtRjZ3MFVHMlpZU3VjWnZZdjJFNzJHTW50aDdzYXc4ZFBwMFNKQ1V0ZG0tNVNWRDRnOUFFRUZTSG5VZjM5M29Xb0ozTTlKV0FDX0k0UnV1LVp5NlJVZFNWczV4MDBNMU9oVjVvU0JGUkI4eG5SZHpDVDVyWU5MM3E2b3pSWFhzcldfNlI1cGFjamZhd21kU2ktMjRNblhyNWJjVVZzaUVMa2tpZGx1STZLcTNwbVdvdWxEZld6SW00T1hQdHVDcVVVR0loMUNqbWt30gGXAkFVX3lxTFA4LWt5UmhUbTdsX1JBTFF5Y0MzOHc4Z2lteHlzdncwVnZBdkc3ZlAxVXZXS29xX21HcUg0d3JjYng5blBLUjRGY1g5STA3X3RwZjZqVHVKVVhWejVpeFUxR3BDMmFNSnFnMGxubjJhNFljUGRRNlBBekxYR0ZXRnczOUV5Rl96bEczZ0tPbWllVGxLSzYxRExfeXAwSzZyYWo3ZFZZQUo0SE5jMFZXZVZtMC00eUtSN1JtZ1JudDVTU0pNTDVuaGkyaE1kMm80eHlVNExDazRsLXJ2Q0Y3Njd5VXhzYk5kcDNadk1xOWN1ZDVaM19yaXp6UVhscUFfaG5FMkV2MGltMDlkNl9hNU9FRVJfQURIbw?oc=5",
+    "date": "2026-12-05",
+    "lang": "en"
+   },
+   {
+    "title": "인테그리스 뉴욕 증시서 6%대 급락 159달러선 마감",
+    "source": "شبكة تواصل الإخبارية",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCNHFvVzZOSWtwZDIwazMyNU1PYlZRRk1OTDY0Qm1JeVhwZmRFU1JEOGc4ME42RkV6RmlnWHZUOUF6WWpRTVZIeF9TOG5iTHZmZGg0?oc=5",
+    "date": "2026-12-05",
+    "lang": "ko"
+   },
+   {
+    "title": "Why Entegris (ENTG) Stock Is Up Today",
+    "source": "Quiver Quantitative",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DcHZQMHd2WUYxVUhHeUhMMmFxUnFwMzVQM2FWMEUxX2psUGN5QUxDV3U2RHFoYVdfSENmTXBRcVk0aVo1TFlmYmRlWlVUaFF4dHpmV1doc2lNR0wzb2Mtc0FrSlJYRmlOcklwQTl1RWxlZjNPQl80Vk5B?oc=5",
+    "date": "2026-12-04",
+    "lang": "en"
+   },
+   {
+    "title": "Using Next-generation Semiconductor-packaging Material \"FPIM Series,\" Taiyo Holdings Successfully Forms RDLs with 500-nm CD on 12-inch Wafer for First Time",
+    "source": "TradingView",
+    "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNbTUxTWtQVTFjdXRoc1dfRnBoMV9jaDdSa0pZZE9kZWFYWjRzRkptMXVHRWYydG1pallINXhzNlZJNS1jM2NvekRla3g2dURsREVySFc2OWFHOVl1VFpmSmxIN2JkZXMxcmhjT0N0b25oNEVYcy1mbWVwbDRhckc5UmRGTS1nQ0xJaWJDdjNkbUpnNVB0eHVPeVh5bElLUnB1SWtUeXEtRndKNm9KU2pCekt0Mjh0Wkd6UzY4TXQta0I5WWRFQUk3SHViMzBxNnB4blJUUzhxREI3MDZXcHAxMzdBR1VyMi1pZ1dBRXRXVHkxNDUyVUhJeHJ5ZThsSlFXT3ltODFqVXJPVUJ5ZmJWMDVuTVRwcW1acHZKT3ExN1R3T2EtR3FuSXN5cFhlclVNWHByTldabE4?oc=5",
+    "date": "2026-12-04",
+    "lang": "en"
+   },
+   {
+    "title": "Detecting Surface Contamination in Hybrid Bonding with PiFM",
+    "source": "AZoM",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wVEZpR1pnYlkzazF4OWxJR1lNbzRIbndHdm56YmV3R0V6bjh5c1Zqem11UERPelpHdEdTdVV1RHFmNVFiLWVUWS16N1hrOHp2MTdYZExWaTZPQ2lSLUE?oc=5",
+    "date": "2026-12-04",
+    "lang": "en"
+   },
+   {
+    "title": "인테그리스 뉴욕 증시서 11%대 급등하며 170달러선 안착",
+    "source": "شبكة تواصل الإخبارية",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqMm16a3h2N3NFdmh2cWR5X1BWaklpWjN4dUZaYk1QckkzVnQtMlJyb2tvUXRGT2NWUFZ1Z3NIOXFxQmtSSkU2dDF2eGhrNmd1UU9Z?oc=5",
+    "date": "2026-12-04",
+    "lang": "ko"
+   },
+   {
+    "title": "Fujifilm completes new semiconductor materials plant in Taiwan",
+    "source": "ChemEngOnline",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeWktMXlqSWw3bFl0LUNRRktEUFZqRnlHbXdhLXV5ZmQ0TDhXREZRX2VGSUhuXzVudlo3Zk0yU2xKTS1HS1RrMk9jSlg1YkJSY2xZczRvbmtvOW5BNmxDc0Rld2RwZ2MwUTNlb2pqWm9KM2s4WnUxTEdmX3dLYjBOMzRmMFZqUERnMi1VNV9mSUcwMWh6V3BzSg?oc=5",
+    "date": "2026-12-03",
+    "lang": "en"
+   },
+   {
+    "title": "The Comprehensive Metabolic Panel (CMP) Testing Market is Expected to Grow to $28.57 Billion by 2030",
+    "source": "openPR.com",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWhPMl9IZVpqUVZScTdicHlvMnFrYTVsbXplT2stajBrSmdhb2toVUlrcUZEYlBjNXN5czdWX09HZ1AtenlvNUxzT2FndnZJY09wYnVpUWs4cXBjdGliakZscXkzRloxYTFvcTgzbGxtVTcyaGxkSkdLanBZcVhJcVFkODBnXzVlQWotakYzREVydw?oc=5",
+    "date": "2026-12-03",
+    "lang": "en"
+   },
+   {
+    "title": "Fujifilm Doubles Taiwan Semiconductor Materials Capacity With New Hsinchu Plant",
+    "source": "ChemAnalyst",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcjZQdFlXWkdDdmN5RFN2YWhYbU5uYWNaRm9saHYweVhGUlBYakc5ekRmdW85TTA4OHFGQmdDY0J5VU5tSUdnNmRLalNuaTNqN0VDcVNkY2Uwc1U4R2h2eWNhSzV5VlFWMDByZnFyX0Y0WHRWWTU3RXNsSkJMQXBhcTQ2cW51ek94U25wS2RyWnBNSmh3d05uSTZEdDNmZ256dGM5MEY2QjJabnB6bXVhZHJHYTNudw?oc=5",
+    "date": "2026-12-03",
+    "lang": "en"
+   },
+   {
+    "title": "Qnity, UBS 기술 콘퍼런스서 AI 수요에 따른 성장·수익성 개선 강조",
+    "source": "Investing.com 한국어",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWVjYzT3BBZ2kzcFphYnZUVWthd0NGdWRHWkVaOFRKUlBtSEJSUmpOcU95SHZQSXRuNV9ib3VJalJzTmpNdGJvaFpway1pZ3hBYXpMZ05TTkVtMGxxVHhwU0hsLS1GeXhsaHItVFcwMA?oc=5",
+    "date": "2026-12-03",
+    "lang": "ko"
+   },
+   {
+    "title": "램리서치, 뉴욕 증시서 3.67% 하락 마감",
+    "source": "شبكة تواصل الإخبارية",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1adWpkZXdzT3JKQ2lvRUhDMERYZjRIVzctcm9scWxTaEJ4WmNaRlQyV0o3ZXRYdFNybmZMVndKdjVIRENBZS0zc2FGVVo2dTY0NHRn?oc=5",
+    "date": "2026-12-03",
+    "lang": "ko"
+   },
+   {
+    "title": "Entegris to more than double CMP pad manufacturing capacity in US & Taiwan",
+    "source": "Indian Chemical News",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVTYxX2dZVGZ6dGRwaV9UNG80S1JUX2FOTzd6VWJHc094dFpEajZaem00SXA5dXUycmZtcGlqOUJkWUJkQVJFNnYxaHZVa3BFQXBOcElTcHdfUUR0V1FFZUxoYzVDMVJWOFNkaUxZZHF0dXAtSnRIU1Frd1cwYmdTYVpaMGZ6MnFoN1V4U2ZpWHJTaUJWSVlvcnRPd1Nzekl1OUJoQkRhVEFjS3UxMWhLd2FpSGp0b092VnUyZWlBRdIBxgFBVV95cUxPaHJHTTM3UDhvQ3V2bHo5NkRrSTdBaTlMQVY0NXZqZE1GTXpjUFIyblBYdl93TXRHZ0pnVEI2clNnNUpHVEljQmVQWnh3NXp5MDRGa3Z2ZWhnel9ZUzlxWTdSZFAtRHp5QW54R2E2aEFHOERhSEFjOFQwLTMtWFBGWFA2UU01VzJKYUtZc0tkU1REd182cHI4SHpVRldEbnhwQmFOSE1mTWhsQWFoZGR0ZDNWTV9FSWNfM2NOU05FeUVZalFzS2c?oc=5",
+    "date": "2026-12-02",
+    "lang": "en"
+   },
+   {
+    "title": "엔테그리스, CMP 패드 생산능력 2배 이상 확대 목표",
+    "source": "토큰포스트",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iN1BRVVNxWklPclNaVlNSYjhjNlNkMzFsWC1seG9UU3liV0p2a19IbVZJRkVTS0dNU0JobDhaSzd6akZvQndXUEVfeUhYcEVHVmFr0gFYQVVfeXFMTUJ0SW5IcGl1LUhMZTJjU0tsZTZQQTJPekVsbkRrUzVjeXBGcmpNR1ZIMTJfOWFqLUVSVUIzUjMtWkg0TEIwbGkwaGlHNGJFMzh5TEpRUWEzUw?oc=5",
+    "date": "2026-12-02",
+    "lang": "ko"
+   },
+   {
+    "title": "케이씨텍 주가, 급등세... 무슨 회사길래?",
+    "source": "금강일보",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PbElDdThFRlZQemIteVlnOExoWEs2V2dGQXBHWjFlbkIzbmVjVnNWLWZRdTRJSHRTY2w0UkM1MDZ3clFuYUFPd1BnSFhKZU5QcHktVUZqQ1VkVFpFRVBjdlFfMVQzRTdpTWc?oc=5",
+    "date": "2026-12-02",
+    "lang": "ko"
+   },
+   {
+    "title": "[특징주] 케이씨텍, 엔비디아 AI 투자 지속 전망 속 소부장 매수세 유입",
+    "source": "와이드경제",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GVjBqTXdkb1pBdVNoRktIT05qZHZMTmQzZi1mbmJvcFY2SDhOQ3JDaTVsYjJkSnNUdVR0RUxlYVM0anczY1NYUzdSUmhxemtTNTAxbGpJSG9HTFhmejZvdnI3S2ItUjlOUXNrdQ?oc=5",
+    "date": "2026-12-02",
+    "lang": "ko"
+   },
+   {
+    "title": "반도체 칠러 시장 규모 보고서 2026: 10억 1,400만 달러 도달 예측, 연평균 성장률 10.4%로 확대｜QYResearch",
+    "source": "note",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5cVU3MUlsVjFzRkNvY3FWdVRHN0prV1JFeDVaSHZ6WVp3cGxtQmIyOGxENGlHRERldER6alZyZTUtX1FBWEphdElaQ09NdUN5LXpKc3hqV25FT2ZIbjdR?oc=5",
+    "date": "2026-12-02",
+    "lang": "ko"
+   },
+   {
+    "title": "Entegris Announces Major Expansion of CMP Pad Manufacturing Capacity in the U.S. and Taiwan",
+    "source": "Business Wire",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPb1JscllFd0VWcmZKYWZTQmI5b2ptVnpHYzBJbHh2SUFsR0tKZFNBNDVRV2YtLUx6aWpxQWtiR0lZcTBFZ29xNS1KTmVPejlrZFlTdW9LMl9LZEhpb0FLbUt4WlU5eHF4aXBaNktCM2dRT1F0aGJzaGNIQTFveHphR19lN2Q1ZXAyLXh2b2Q5ZjFDWi0wR2N0dDFnSnIwb0NyNV9MbmZoQXV1SnFGeHpYV2s0RHd4bXVDNGNwRm5SeDJWUGVSN3BFOFRuLTBlU2I0bWo3ZWpEb0dhTWE5VVRzVXRn?oc=5",
+    "date": "2026-12-01",
+    "lang": "en"
+   },
+   {
+    "title": "Entegris to double CMP pad manufacturing capacity in US, Taiwan",
+    "source": "Investing.com",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYkgxY0gyMmllbGZYTVFBd0xlZ0hISDkxQ0VzcjJqMzFsdnRjemtrbzZKbkQ3X3NNUC1YaF84X3Mxb04zdTlJa1A2cVN1OTJQdUM4Q25UZHBTR25XSFRXTU5nazNMT3hRZm5uWjhKS0VfZEhVQ0Z6NnlOQUs4blFmZGxBS192alZpcHFGcWg3NU9xcnBDdVdnc1hLcmh0QWJoMHRHZnpvLUx4TGVGYWRmdlVpaWVWekNpNHJB?oc=5",
+    "date": "2026-12-01",
+    "lang": "en"
+   },
+   {
+    "title": "ChEmpower targets next-gen chip making with abrasive-free CMP technology",
+    "source": "Electronic Products & Technology",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNDVvWnBSZ1dNYVZzLWVrLWI2ODRkaGlVc2dmT1NpNENyV19jZDV0N1hhQjZGa1BobEFUNE9VbEZTVG5ObW95aHFDVnlYZ2l0SjNCN0paVWtWVnVvQTJhbG5rSmQ5c1VKdHhKWkkwdE93VHRaTUlFeTB3U3RNN3dxQldTek91Q2k4UEdMc1JiLWN1V2xjcy1B?oc=5",
+    "date": "2026-11-27",
+    "lang": "en"
+   }
+  ]
+ }
+}
