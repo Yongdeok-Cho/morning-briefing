@@ -1,0 +1,738 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T10:35+09:00",
+ "summary": "패키징 전이와 결함 한계 극복을 위한 슬러리 정밀 제어",
+ "theme": "슬러리 여과·공급 시스템과 품질 관리",
+ "day": 22,
+ "total_days": 22,
+ "rows": [
+  {
+   "name": "TSMC",
+   "code": "TSM",
+   "price": NaN,
+   "chg": NaN,
+   "cap": 1729.170112512,
+   "cur": "$"
+  },
+  {
+   "name": "ASML",
+   "code": "ASML",
+   "price": NaN,
+   "chg": NaN,
+   "cap": 512.397443072,
+   "cur": "$"
+  },
+  {
+   "name": "Intel",
+   "code": "INTC",
+   "price": NaN,
+   "chg": NaN,
+   "cap": 285.14975744,
+   "cur": "$"
+  },
+  {
+   "name": "SK Hynix",
+   "code": "000660",
+   "price": 1216000.0,
+   "chg": 3.4013605442176873,
+   "cap": 857490.757517312,
+   "cur": "₩"
+  },
+  {
+   "name": "Samsung",
+   "code": "005930",
+   "price": 177000.0,
+   "chg": 1.7241379310344827,
+   "cap": 1152611.113762816,
+   "cur": "₩"
+  },
+  {
+   "name": "AMAT",
+   "code": "AMAT",
+   "price": NaN,
+   "chg": NaN,
+   "cap": 239.995191296,
+   "cur": "$"
+  }
+ ],
+ "tocs": [
+  null,
+  null
+ ],
+ "notices": [],
+ "data": {
+  "edition_summary": "패키징 전이와 결함 한계 극복을 위한 슬러리 정밀 제어",
+  "market_insight": {
+   "headline": "모어의 한계와 어드밴스드 패키징이 촉발한 CMP 스텝 밀도 재편",
+   "bullets": [
+    "**후공정 전이** — 무어의 법칙 한계로 전장이 패키징 및 전력 공급으로 이동하며 ==CMP 평탄화 스텝 밀도 급증== 추세 유발.",
+    "**파티클 병목** — HBM 하이브리드 본딩 상용화 과정에서 나노 단위 결함 제어가 최대 수율 난제로 부상.",
+    "**공정 제어 지능화** — 팹 투자 변동성 국면에서 AI 플랫폼 및 초정밀 질량분석을 활용한 분산·품질 관리가 핵심 변수로 대두."
+   ],
+   "longread": {
+    "title": "공정 미세화의 물리적 한계와 소모품 가치 사슬의 무게중심 이동",
+    "dek": "선단 노드의 스텝 수 증가와 하이브리드 본딩 진입은 슬러리 시장의 기술적 진입 장벽을 완전히 바꾸고 있다.",
+    "paragraphs": [
+     "시장 일각에서는 글로벌 팹 설비투자 변동성을 근거로 전공정 소모품 수요 둔화를 점치고 있으나, 이는 다층 적층 구조화에 따른 스텝 밀도 팽창을 간과한 단편적 해석이다. 선단 노드 전반에서 단위 면적당 처리 스텝 수가 늘어남에 따라 평탄화 소재의 절대적 투입 횟수는 구조적으로 확대되고 있다. 트랜지스터 축소 위주의 전통적 확장이 한계에 봉착하면서, 적층 수의 확대와 신규 본딩 인터페이스 형성이 소모품의 단위 소요량을 지탱하는 기저 동력으로 작용한다.",
+     "특히 차세대 고대역폭메모리 구조에서 요구되는 하이브리드 본딩은 계면의 무결함을 전제로 하므로, 기존 전공정 수준을 넘어서는 극단적인 파티클 억제력을 요구하고 있다. 구리와 절연막이 동시에 노출되는 계면에서 미세 파티클이나 금속 오염이 잔류할 경우 본딩 보이드로 직결되어 패키징 전체의 수율을 파괴한다. 이는 CMP 공정이 단순한 단차 평탄화를 넘어 원자 단위 청정도를 보장해야 하는 계면 엔지니어링 영역으로 진입했음을 의미하며, 슬러리 제조사의 입도 분산 안정화 기술이 판가를 결정하는 핵심 변수가 된다.",
+     "동시에 팹 운영사들은 변동성 높은 거시 환경에 대응하기 위해 AI 기반 공정 제어 플랫폼과 ICP-MS 등 초미량 분석 기술을 공급망 전반에 결합하고 있다. 슬러리 내 미량 금속 불순물과 비정상 거대 입자의 유입은 실시간 모니터링 시스템을 통해 즉각적인 수율 리스크로 식별된다. 슬러리 공급사가 화학적 조성뿐만 아니라 공급 배관망 내부의 거동과 정밀 여과 시스템까지 보증하지 못한다면 선단 라인 진입 자체가 원천 차단되는 구조가 고착화되고 있다.",
+     "그러나 본딩 패드 피치의 미세화 속도가 둔화되거나 유기물 기반의 대체 접합 기술이 예상보다 빠르게 안착할 경우, ==하이브리드 본딩용 초고순도 슬러리의 채택 모멘텀은 일시적으로 지연==될 가능성을 배제할 수 없다. 차세대 인터커넥트 구조의 표준화 향방과 고객사의 설비 가동률 추이에 따라 프리미엄 슬러리 포트폴리오의 실질 수요 가시화 시점은 조정될 수 있다."
+    ],
+    "pull_quote": "장비 투자의 숨고르기 속에서도 적층 고도화와 본딩 계면의 청정성 요구는 슬러리 기술의 허용 오차를 한계치까지 좁히고 있다.",
+    "watch": [
+     "HBM 양산 라인 내 하이브리드 본딩 적용 시점 및 수율 발표",
+     "주요 팹 공급망 내 초미량 불순물 관리(ICP-MS) 규격 강화 추이",
+     "선단 노드 CMP 스텝 밀도 확대에 따른 슬러리 교체 주기 단축 여부"
+    ]
+   }
+  },
+  "industry_needs": [
+   {
+    "need": "하이브리드 본딩 파티클 제어",
+    "pain": "적층 인터페이스의 나노 파티클 잔류가 본딩 보이드와 직결되어 전체 수율 파괴.",
+    "refs": [
+     9,
+     12
+    ]
+   },
+   {
+    "need": "선단 노드 CMP 스텝 대응 고안정 슬러리",
+    "pain": "미세화 한계로 단위 공정 스텝 밀도가 증가하며 배치 간 분산 안정성 유지 난항.",
+    "refs": [
+     1,
+     11
+    ]
+   },
+   {
+    "need": "초미량 금속 및 이물 관리 고도화",
+    "pain": "미세 결함 허용치가 급격히 낮아져 원료 내 불순물 및 거대입자 모니터링 한계 봉착.",
+    "refs": [
+     3,
+     7
+    ]
+   }
+  ],
+  "cmp_tech": [
+   {
+    "tag": "패키징 CMP 계면",
+    "title": "하이브리드 본딩 계면 결함 억제를 위한 **표면 오염 제어**",
+    "lede": "다이 간 무결점 접합을 위해 나노 파티클과 유기 잔류물을 극소화하는 평탄화 공정 확립이 필수로 대두됨.",
+    "points": [
+     {
+      "label": "배경",
+      "text": "2028년 이후 패키징으로의 전장 이동에 따른 하이브리드 본딩 도입 가속."
+     },
+     {
+      "label": "핵심 기술",
+      "text": "구리 및 유전체 동시 연마 시 표면 오염 분석 및 파티클 흡착 억제 제어."
+     },
+     {
+      "label": "효과",
+      "text": "접합 계면 보이드 억제를 통한 적층 소자의 전기적 도통 및 신뢰성 확보."
+     },
+     {
+      "label": "시사점",
+      "text": "슬러리 설계 시 기계적 연마력 이상으로 계면 세정성과 잔류 억제력이 중요."
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "Defect-free",
+      "label": "Interface requirement"
+     }
+    ],
+    "refs": [
+     9,
+     11,
+     12
+    ],
+    "players": [
+     {
+      "name": "SK Hynix",
+      "role": "소자",
+      "activity": "HBM 하이브리드 본딩 공정 상용화를 위한 파티클 제어 과제 집중.",
+      "refs": [
+       9
+      ]
+     },
+     {
+      "name": "Entegris",
+      "role": "소재",
+      "activity": "선단 공정 및 패키징용 고순도 소재 및 여과 솔루션 공급 전개.",
+      "refs": [
+       3
+      ]
+     }
+    ],
+    "longread": {
+     "title": "이종 접합 계면의 무결함 달성을 가르는 나노 트라이볼로지의 경계",
+     "dek": "하이브리드 본딩의 성패는 화학적 평탄화 이후 잔류하는 극한의 나노 결함을 얼마나 통제하는가에 달려 있다.",
+     "paragraphs": [
+      "무어의 법칙이 물리적 한계에 부딪히면서 반도체 아키텍처의 패권은 칩렛과 3차원 적층 패키징으로 이동하고 있다. 구리와 절연막이 동일 평면상에서 접합되어야 하는 하이브리드 본딩 인터페이스는 원자 수준의 평탄도뿐만 아니라 극도로 엄격한 청정 표면을 요구한다. 계면에 존재하는 수십 나노미터 크기의 단일 파티클조차 수 마이크로미터 영역의 보이드로 증폭되어 다층 소자의 신뢰성을 파괴하는 치명적 불량을 야기한다.",
+      "종래의 화학기계적 평탄화는 물질 제거 속도와 단차 제거에 주안점을 두었으나, 본딩 전용 스텝에서는 연마 입자와 연마 패드 마모 분말의 표면 잔류 메커니즘을 규명하는 것이 선결 과제로 부상했다. 구리와 절연막은 연마 환경의 pH에 따라 서로 다른 제타 전위를 나타내므로, 특정 극성의 입자가 특정 층 표면에 비가역적으로 흡착되는 현상이 발생한다. 따라서 슬러리 배합 단계에서 정전기적 반발력을 극대화하는 계면활성제 설계와 유기 잔류물을 실시간 분해하는 청정 화학 체계가 결합되어야 한다.",
+      "최근 광유도 힘 현미경(PiFM) 등 첨단 계면 분석 기술을 통해 하이브리드 본딩 표면의 나노스케일 유기 오염 및 파티클 분포를 측정하려는 시도가 활발해지고 있다. 연마 과정에서 발생하는 미세 흡착층은 단순 수세 공정으로 탈착되지 않으며, 화학적 결합 에너지를 낮추는 킬레이트제와 정밀 여과 장치의 시너지 없이는 완전히 제거하기 어렵다. 이는 슬러리 공급 기업이 화학 물질 제조에 머무르지 않고 전·후공정 통합 세정 프로토콜까지 기술 영역을 확장해야 함을 방증한다.",
+      "다만, 비전도성 필름(NCF) 등 ==기존 마이크로 범프 기반 접합 기술의 피치 축소 한계치가 연장==될 경우 하이브리드 본딩 전용 고가 CMP 공정의 도입 속도는 다소 조정을 겪을 수 있다. 양산 수율과 경제성 평가 결과에 따라 패키징 라인의 본격적인 공정 전환 시점은 유동적일 수 있다."
+     ],
+     "pull_quote": "표면에 잔류하는 미세 파티클 하나가 거시적 보이드로 전이되는 하이브리드 본딩 환경에서 청정 제어는 곧 평탄화의 본질이다.",
+     "watch": [
+      "본딩 인터페이스 표면 잔류물 정밀 분석 장비의 팹 인라인 도입 추이",
+      "구리-절연막 동시 연마 슬러리의 잔류 입자 세정성 평가 지표 수립 여부",
+      "고단 적층 HBM 양산 라인의 하이브리드 본딩 공정 전환 승인 현황"
+     ]
+    },
+    "diagram": {
+     "title": "하이브리드 본딩 Cu/유전체 계면 평탄화",
+     "abrasive": "Colloidal Silica",
+     "pad": "Polyurethane Pad",
+     "polish_stop_after": 0,
+     "layers": [
+      {
+       "name": "과도 Cu 층",
+       "material": "Cu",
+       "role": "제거 대상",
+       "thickness": 0.4,
+       "remove": true
+      },
+      {
+       "name": "Cu 패드 배선",
+       "material": "Cu",
+       "host": "SiO2",
+       "pattern": "inlaid",
+       "dishing": false,
+       "role": "접합 전극",
+       "thickness": 0.8
+      },
+      {
+       "name": "유전체 절연막",
+       "material": "SiO2",
+       "role": "층간 절연",
+       "thickness": 0.8
+      },
+      {
+       "name": "하부 Si 기판",
+       "material": "Si",
+       "role": "지지 기판",
+       "thickness": 5.0
+      }
+     ],
+     "caption": "하이브리드 본딩을 위해 Cu 전극과 SiO2 절연막을 **원자 단위 단차 없이 동시 평탄화**하는 계면 공정 단면."
+    }
+   },
+   {
+    "tag": "인라인 공정 제어",
+    "title": "공정 데이터 및 AI 기반 **CMP 실시간 최적화**",
+    "lede": "공정 변동성이 심화되는 선단 노드에서 지능형 제어 플랫폼을 통한 실시간 평탄화 수율 극대화 모색.",
+    "points": [
+     {
+      "label": "배경",
+      "text": "웨이퍼당 평탄화 스텝 밀도 급증에 따른 런투런 편차 제어 한계 봉착."
+     },
+     {
+      "label": "핵심 기술",
+      "text": "패드 마모, 압력 변동, 슬러리 유량을 동시 학습하는 AI 공정 제어 플랫폼."
+     },
+     {
+      "label": "효과",
+      "text": "연마 프로파일의 균일도 향상 및 이상 징후 조기 감지를 통한 결함 최소화."
+     },
+     {
+      "label": "시사점",
+      "text": "슬러리 물성 편차를 상쇄할 수 있는 지능형 공정 제어 인터페이스 구축 필수."
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "AI Platform",
+      "label": "Process control"
+     }
+    ],
+    "refs": [
+     1,
+     4,
+     5
+    ],
+    "players": [
+     {
+      "name": "Amersley",
+      "role": "장비",
+      "activity": "반도체 제조사를 겨냥한 AI 공정 제어 플랫폼 기술 상용화 추진.",
+      "refs": [
+       4,
+       5
+      ]
+     },
+     {
+      "name": "SK Hynix",
+      "role": "소자",
+      "activity": "공정 제어 엔지니어링 역량을 바탕으로 한 제조 지능화 환경 평가.",
+      "refs": [
+       5
+      ]
+     }
+    ],
+    "longread": {
+     "title": "경험적 레시피의 종말과 인공지능 기반 적응형 평탄화 제어",
+     "dek": "미세 스텝 밀도가 임계치에 도달함에 따라 CMP 공정 제어는 정적 레시피에서 동적 예측 모델로 진화하고 있다.",
+     "paragraphs": [
+      "반도체 노드가 미세화되고 스텝 밀도가 증가함에 따라, 기존의 경험 기반 파라미터 제어 방식은 한계 수명에 도달했다. 웨이퍼 한 장 내에서도 다이 위치별 패턴 밀도 차이로 인해 연마 속도 편차가 발생하며, 패드의 미세 기공 마모와 슬러리 유입 유량의 미세 변동은 예측 불가능한 단차 불량을 촉발한다. 이러한 물리적 비선형성을 극복하기 위해 제조 팹은 인공지능 기반의 지능형 제어 알고리즘 도입을 가속화하고 있다.",
+      "공정 제어 플랫폼은 모터 전류, 마찰 계수 변화, 헤드 압력 분포 데이터를 실시간으로 수집하여 가공 궤적을 능동적으로 보정한다. 특히 슬러리 공급 배관 내 압력 변동이나 슬러리 배치 간 미세 점도 편차가 발생하더라도, 머신러닝 모델이 연마 헤드의 존별 압력을 즉각 조정함으로써 균일한 잔류 두께 프로파일을 확보한다. 이는 공정 변동으로 인한 불량 웨이퍼 발생을 사전에 차단하는 핵심적인 완충 장치 역할을 수행한다.",
+      "소재 개발 관점에서 AI 제어의 도입은 슬러리 물성 설계에 새로운 기준을 제시한다. 이제 슬러리는 고정된 조건에서 최대 제거율을 내는 단순 조성물을 넘어, 장비의 지능형 제어 루프와 조화를 이루며 광범위한 압력 구간에서 일관된 마찰 거동을 유지해야 한다. 센서 신호의 왜곡을 방지하기 위해 화학적 안정성과 전단 속도 변화에 따른 점도 안정성이 사전에 철저히 검증되어야 양산 플랫폼에 안착할 수 있다.",
+      "하지만 인라인 계측 데이터의 노이즈가 과도하거나 ==AI 모델의 과적합으로 인한 오보정이 발생할 경우== 라인 전체의 배치 불량으로 확산될 위험이 상존한다. 복잡계 물리 모델에 대한 명확한 이론적 규명 없이 순수 통계적 추론에만 의존하는 제어 플랫폼은 양산 신뢰성 확보에 구조적 취약점을 드러낼 수 있다."
+     ],
+     "pull_quote": "정적 파라미터 제어가 한계에 달한 지점에서, 실시간 마찰 역학을 추적하는 지능형 피드백만이 웨이퍼 간 편차를 봉합할 수 있다.",
+     "watch": [
+      "CMP 장비 내 AI 기반 인라인 피드백 제어 모듈 탑재 비율",
+      "배치 간 슬러리 물성 변동에 대한 지능형 보정 한계치 도출",
+      "주요 소자 업체의 고급 공정 제어(APC) 플랫폼 양산 라인 확대 속도"
+     ]
+    },
+    "diagram": {
+     "title": "AI 기반 CMP 공정 압력 및 두께 제어 루프",
+     "abrasive": "Fumed Silica",
+     "pad": "Hard Polyurethane",
+     "polish_stop_after": 0,
+     "layers": [
+      {
+       "name": "타깃 절연막",
+       "material": "SiO2",
+       "role": "평탄화 대상",
+       "thickness": 0.5,
+       "remove": true
+      },
+      {
+       "name": "스톱퍼 질화막",
+       "material": "SiN",
+       "role": "연마 저지층",
+       "thickness": 0.1
+      },
+      {
+       "name": "게이트 폴리실리콘",
+       "material": "poly-Si",
+       "role": "트랜지스터 게이트",
+       "thickness": 0.15
+      },
+      {
+       "name": "실리콘 기판",
+       "material": "Si",
+       "role": "하부 기판",
+       "thickness": 5.0
+      }
+     ],
+     "caption": "연마 중 실시간 마찰 하중 변화를 감지하여 **스톱퍼 층에서 정밀 정지**하는 지능형 CMP 제어 적층."
+    }
+   }
+  ],
+  "papers": [
+   {
+    "toc": {
+     "problem": "ISDP 표면 거칠기 개선",
+     "approach": "상용 실리카 슬러리 및 조건 튜닝",
+     "outcome": "Rq 0.22 nm 달성",
+     "outcome_figure": "Rq = 0.22 nm"
+    },
+    "points": [
+     {
+      "label": "문제",
+      "text": "MEMS 응용을 위한 인시튜 도핑 폴리실리콘 박막의 표면 거칠기 저감 필요."
+     },
+     {
+      "label": "접근",
+      "text": "200mm 웨이퍼 스케일에서 상용 실리카 슬러리 및 패드 컨디셔닝 파라미터 최적화."
+     },
+     {
+      "label": "결과",
+      "text": "Rq 0.22nm 달성 및 단결정 Si와의 결함 없는 소수성 직접 접합 구현."
+     },
+     {
+      "label": "시사점",
+      "text": "슬러리 화학이 최저 거칠기에 기여하며 최소 제거량 이상에서 Rq가 안정화됨."
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "0.22 nm",
+      "label": "Surface roughness Rq"
+     },
+     {
+      "value": "200 mm",
+      "label": "Wafer size"
+     }
+    ],
+    "review": {
+     "verdict": "공정 파라미터와 패드 컨디셔닝의 최적화를 통해 거칠기 수렴 임계점을 명확히 제시한 실용적 연구.",
+     "strengths": [
+      "4종의 서로 다른 ISDP 박막 재료 및 열처리 조건에 걸친 일관된 경향성 입증.",
+      "단순 거칠기 평가를 넘어 실제 단결정 실리콘과의 직접 접합 성공으로 산업적 가치 증명."
+     ],
+     "limits": [
+      "상용 실리카 슬러리의 구체적인 입도 분포 및 화학 첨가제 성분에 대한 명확한 분석 부재.",
+      "패드 컨디셔너 마모에 따른 장기 연속 연마 시의 거칠기 재현성 데이터 미흡."
+     ],
+     "for_us": "우리 R&D팀의 폴리실리콘용 실리카 슬러리 개발에 적용하여, 표면 조도가 급격히 안정화되는 최소 두께 제거 임계점(Minimum Removal Threshold)을 우선 측정해야 한다. 패드 컨디셔닝 디스크의 마모 압력을 완화한 조건에서 입자 크기별 표면 Rq 수렴 거동을 대조군과 비교 검증할 필요가 있다. 특히 접합 공정용 박막 평탄화 시 기계적 마모력보다 화학적 에칭 밸런스가 조도에 미치는 민감도를 확인하는 실험 설계가 요구된다."
+    },
+    "title": "Chemical Mechanical Polishing of In-Situ-Doped Polysilicon for MEMS Applications",
+    "journal": "ECS Journal of Solid State Science and Technology",
+    "year": "2026",
+    "doi": "10.1149/2162-8777/ae72cd",
+    "authors_list": [
+     "Vincent Parès",
+     "Amrid Amnache",
+     "Simon Landry",
+     "Khaled Amir BELARBI",
+     "Serge Ecoffey"
+    ],
+    "corresponding_display": "Vincent Parès",
+    "corresponding_label": "Corresponding",
+    "affiliation": "Université de Sherbrooke",
+    "cited_by": 0,
+    "openalex": "https://openalex.org/W7162441003",
+    "verified": true
+   },
+   {
+    "toc": {
+     "problem": "LNOI 광집적회로 제작",
+     "approach": "CMP 기반 도파로 및 Y분기 구조화",
+     "outcome": "저손실 소자 가능성 제시",
+     "outcome_figure": "Low loss"
+    },
+    "points": [
+     {
+      "label": "문제",
+      "text": "고대역폭·고효율 데이터 처리를 위한 LNOI 기반 광집적회로 가공 복잡성 극복."
+     },
+     {
+      "label": "접근",
+      "text": "CMP 공정을 광도파로 및 Y-junction 구조 형성을 위한 핵심 제작 기술로 적용."
+     },
+     {
+      "label": "결과",
+      "text": "낮은 광전파 손실을 유지하면서 소자 제작 복잡성을 줄일 수 있음을 시뮬레이션으로 확인."
+     },
+     {
+      "label": "시사점",
+      "text": "전통 반도체를 넘어 광학 소재(LNOI) 패터닝 영역으로 CMP 응용처 확장 가능."
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "Low propagation loss",
+      "label": "Optical performance target"
+     }
+    ],
+    "refs": [],
+    "review": {
+     "verdict": "신소재 광학 기판의 미세 패터닝에 CMP 공정을 도입하여 제조 공정 단순화의 가능성을 제시함.",
+     "strengths": [
+      "LNOI 플랫폼에서 복잡한 식각 공정을 CMP 공정 파라미터 최적화로 대체할 수 있는 대안 제시.",
+      "광학 소자의 핵심 형상인 도파로와 분기 구조에 대한 수치 해석 및 설계 파라미터 확립."
+     ],
+     "limits": [
+      "수치 시뮬레이션 및 설계 분석 중심 연구로, 실제 CMP 연마 후의 계면 결함 실측 데이터 결여.",
+      "리튬 나이오베이트 특유의 화학적 내구성을 극복할 구체적 슬러리 반응 메커니즘 미언급."
+     ],
+     "for_us": "난가공성 광학 단결정 소재인 LNOI의 화학기계적 반응 거동을 확인하기 위해 산화제 및 킬레이트제 반응성 스크리닝을 소형 쿠폰 레벨에서 수행할 수 있다. 소재 표면의 결정 이방성에 따른 연마 속도 편차를 억제할 수 있는 화학 배합을 설계하고 시뮬레이션 손실치와 실제 표면 단차 간의 상관관계를 확인해야 한다. 당사 특수 슬러리 파이프라인의 응용 분야 확장을 위한 기초 데이터 확보 차원에서 기초 물성 탐색을 검토할 가치가 있다."
+    },
+    "title": "Development of LNOI-based photonic devices by chemical mechanical polishing",
+    "journal": "HAL",
+    "year": "2026",
+    "doi": "",
+    "authors_list": [
+     "Vineck Kumar Posaria",
+     "Danuka Narasinghege Don",
+     "Jean-David Fayssaud",
+     "Aiman Zinaoui",
+     "Miguel Angel Suarez Sanabria",
+     "Samuel Queste",
+     "Laurent Robert",
+     "Stefania Oliveri",
+     "Ludovic Gauthier‐Manuel",
+     "Mathieu Chauvet",
+     "Nadège Courjal"
+    ],
+    "corresponding_display": "Vineck Kumar Posaria",
+    "corresponding_label": "Corresponding",
+    "affiliation": "Franche-Comté Électronique Mécanique Thermique et Optique - Sciences et Technologies",
+    "cited_by": 0,
+    "openalex": "https://openalex.org/W7224145832",
+    "verified": true
+   }
+  ],
+  "study": {
+   "why_it_matters": [
+    {
+     "label": "왜",
+     "text": "슬러리 내 미량 거대 입자(LPC)는 연마 표면 스크래치와 직결되는 치명적 불량 인자임."
+    },
+    {
+     "label": "연결",
+     "text": "여과 및 공급 제어 기술은 슬러리 화학 설계가 실제 팹 라인 수율로 발현되는 필수 물리적 관문."
+    }
+   ],
+   "concept": {
+    "title": "공급 라인 내 입자 응집과 필터 차압(ΔP) 및 거대입자 제거 거동",
+    "equation": "ΔP = (μ · V · L) / k",
+    "equation_note": "다공성 매질을 통과하는 슬러리의 유량(V), 점도(μ), 여과층 두께(L) 및 투과도(k) 간의 관계를 나타내는 다르시 법칙(Darcy's Law).",
+    "points": [
+     {
+      "label": "의미",
+      "text": "필터 내 케이크 형성으로 인한 투과도 저하는 차압 급증과 슬러리 전단 파괴를 유발."
+     },
+     {
+      "label": "한계",
+      "text": "차압이 임계치를 초과할 경우 포획된 거대 입자가 여과망을 통과하는 브레이크스루 현상 발생."
+     },
+     {
+      "label": "확장",
+      "text": "정밀 여과와 연속 순환 루프 설계를 통해 입자 분산도를 일정하게 유지하는 품질 관리 필수."
+     }
+    ],
+    "curve": {
+     "title": "여과 시간 경과에 따른 필터 차압과 결함 입자 농도 추이",
+     "shape": "sigmoid",
+     "x_label": "여과 가동 시간 (h)",
+     "y_label": "필터 차압 (ΔP, kPa)",
+     "regions": [
+      {
+       "from": 0.0,
+       "to": 0.4,
+       "label": "안정 여과 구간"
+      },
+      {
+       "from": 0.4,
+       "to": 0.7,
+       "label": "케이크 축적"
+      },
+      {
+       "from": 0.7,
+       "to": 1.0,
+       "label": "압력 급증 위험"
+      }
+     ],
+     "marks": [
+      {
+       "at": 0.65,
+       "label": "필터 교체 임계점"
+      }
+     ],
+     "caption": "슬러리 여과 시간이 경과함에 따라 다공성 막에 케이크 층이 형성되며 **차압이 급격히 지수적으로 상승**하는 거동."
+    },
+    "diagram": null
+   },
+   "readings": [
+    {
+     "focus": "나노 입자의 인체 및 환경 노출 경로와 물리화학적 특성이 유발하는 독성 반응 기전 검토를 위해 **나노입자 안전성** 확인.",
+     "title": "The potential risks of nanomaterials: a review carried out for ECETOC.",
+     "journal": "Particle and Fibre Toxicology",
+     "year": "2006",
+     "doi": "10.1186/1743-8977-3-11",
+     "authors_list": [
+      "Paul J. A. Borm",
+      "David J. Robbins",
+      "Stephan Haubold",
+      "Thomas A. J. Kuhlbusch",
+      "Heinz J. Fissan",
+      "Ken Donaldson",
+      "Roel P. F. Schins",
+      "Vicki Stone",
+      "Wolfgang G. Kreyling",
+      "Jürgen M. Lademann",
+      "Jean Krutmann",
+      "David B. Warheit",
+      "Eva Oberdörster"
+     ],
+     "corresponding_display": "Paul J. A. Borm",
+     "corresponding_label": "Corresponding",
+     "affiliation": "Zuyd University of Applied Sciences",
+     "cited_by": 1622,
+     "openalex": "https://openalex.org/W2130538711",
+     "verified": true,
+     "type": "Seminal",
+     "authors": "Paul J. A. Borm et al."
+    },
+    {
+     "focus": "유제품 부산물 재활용 연구를 통해 고농도 유기 부산물의 환경 부하 및 **유기물 정제 공정** 메커니즘 참고.",
+     "title": "Dairy By-Products: A Review on the Valorization of Whey and Second Cheese Whey",
+     "journal": "Foods",
+     "year": "2021",
+     "doi": "10.3390/foods10051067",
+     "authors_list": [
+      "Arona Figueroa Pires",
+      "Natalí Garcia Marnotes",
+      "Olga Díaz Rubio",
+      "Ángel Cobos",
+      "Carlos Pereira"
+     ],
+     "corresponding_display": "Carlos Pereira",
+     "corresponding_label": "Corresponding",
+     "affiliation": "Universidade Politécnica de Coimbra",
+     "cited_by": 518,
+     "openalex": "https://openalex.org/W3163708728",
+     "verified": true,
+     "type": "Review",
+     "authors": "Arona Figueroa Pires et al."
+    },
+    {
+     "focus": "서브 14nm 로직 노드 후속 세정 아키텍처에서 **여과 및 혼합 동역학이 결함 제어에 미치는 영향** 분석.",
+     "title": "Process Optimization of Aqueous Post-CMP Cleaning Architectures for Sub-14nm Logic Nodes: Mechanisms, Process Control and Future Scaling",
+     "journal": "World Journal of Advanced Research and Reviews",
+     "year": "2026",
+     "doi": "10.30574/wjarr.2026.29.1.0217",
+     "authors_list": [
+      "Kaushik Krishnan"
+     ],
+     "corresponding_display": "Kaushik Krishnan",
+     "corresponding_label": "Corresponding",
+     "affiliation": "University of California San Diego",
+     "cited_by": 0,
+     "openalex": "https://openalex.org/W7125804241",
+     "verified": true,
+     "type": "Recent",
+     "authors": "Kaushik Krishnan"
+    }
+   ],
+   "patents": [
+    {
+     "key_claim": "여과 유닛, 투과 유닛, 이송 배관 및 제어부를 결합하여 슬러리를 연속 처리하는 장치 구조 확인.",
+     "number": "KR20260014159A",
+     "title": "Apparatus and method for processing polishing slurry",
+     "assignee": "미네랄 테크놀로지 인터내셔널 인코퍼레이티드.",
+     "year": "2024",
+     "verified": true
+    },
+    {
+     "key_claim": "연마 디스크 메커니즘과 자동 재료 공급 및 분쇄 기구를 집약한 지능형 연마 장비 설계 검토.",
+     "number": "CN215317808U",
+     "title": "Intelligence polishing grinding device",
+     "assignee": "深圳远荣智能制造股份有限公司",
+     "year": "2021",
+     "verified": true
+    }
+   ],
+   "plan": [
+    {
+     "time": "08:30",
+     "minutes": 30,
+     "task": "R3 문헌을 정독하며 Cu/W 배선 연마 후 세정 공정에서 여과 시스템의 파티클 제거 메커니즘 정리."
+    },
+    {
+     "time": "09:00",
+     "minutes": 30,
+     "task": "T1 특허 명세서를 분석하여 연속식 슬러리 정밀 여과-투과 제어 시스템의 유량 유지 원리 도출."
+    },
+    {
+     "time": "09:30",
+     "minutes": 20,
+     "task": "R1의 나노입자 노출 특성을 바탕으로 당사 슬러리 분체 취급 및 폐액 공급 시스템의 안전 관리 포인트 정리."
+    }
+   ],
+   "self_check": [
+    {
+     "q": "다르시 법칙(Darcy's Law)에서 여과층에 케이크가 축적될 때 차압 상승을 억제하기 위한 공급 제어 변수는 무엇인가?",
+     "a": "여과 유속(V)을 동적으로 조절하거나 표면 전단력을 인가하여 유효 투과도(k)의 급격한 감소를 방지하고 막 두께 축적을 제어한다."
+    },
+    {
+     "q": "R3 논문에서 지적한 서브 14nm 노드 세정 공정의 핵심 결함 유발 인자 세 가지는 무엇인가?",
+     "a": "슬러리 나노입자(Slurry nanoparticles), 유기 잔류물(Organic residues), 금속 이온(Metallic ions)이다."
+    },
+    {
+     "q": "특허 T1에서 제시된 연마 슬러리 처리 장치의 주요 구성 유닛 세 가지는 무엇인가?",
+     "a": "여과 유닛(Filtration unit), 투과 유닛(Permeation unit), 제어 유닛(Control unit)이다."
+    }
+   ],
+   "theme": "슬러리 여과·공급 시스템과 품질 관리"
+  },
+  "news": [
+   {
+    "title": "Wafer Surface Preparation Slurries Market Forecast to 2035 as Advanced Node CMP Step Density Lifts Demand",
+    "source": "IndexBox",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObG5LN3pZd3F0eVMteXZ5dmRSOW00TUJtU19XNGxzb1F0WjF0c2pjUER1OGhEV2FIamxqWFFpa0Y1aUVWN1hlZEdQS05fM2hxeDgyZm1PaU0zakRUOVJaT3MxSHJ5Ni1kY1lwc2JlbHZqZzBkN0YteV9FUTJLbjdHRHhVMzlKS1JVc3Z6OE45Mkw0TWtoQmRKYk5fSDdabmVsNDE5N3V2WDk5NlhKNDdEbVNlMGREajBta2VmUkoxeUtnSVgtNzU2WFIwNEw0dXlr?oc=5",
+    "date": "2026-12-15",
+    "lang": "en"
+   },
+   {
+    "title": "나노신소재 : CNT 도전재 + 태양전지 TCO + 반도체 CMP",
+    "source": "네이버 프리미엄콘텐츠",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcGdVWnItd3pNZmZtQ3MzdGx6anFrZXNpdmRWRFZfaFV1UlhNb3NpZDhvYmVHcDVzcTVBTE03cUhIemp6MzRVMHkwakNyRC0zejk2dm9qZC0ydzVSYzJfX0VYZnliS1Y5TTlsaEp1NURMSGluSGpjLUNSbjBjOGUtSmVoRQ?oc=5",
+    "date": "2026-12-15",
+    "lang": "ko"
+   },
+   {
+    "title": "Why Entegris Stock Is Caught In Semiconductor Trade And Fab Spending Volatility",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSDJVcDRwUUh1bTBJSWlnTEZXRnp3Ung0dTY3UnBvT2tjRE1DVWdfNVJoV3ZObzd5N3NjeThrbWVsaTBCcVpHaVBsYkt4bzFwaDZVOVFiMnd4eDgxLXZuOEVWLW5PYTdrUHRWUlUtbDk2Q21ZM09VbE9SMnVQLTB6ZTI1U3VLN0lfSVhwZUpjZG9ZM1ZBX1BjNjh2aDZ0QlJla0lpcWhDWQ?oc=5",
+    "date": "2026-12-13",
+    "lang": "en"
+   },
+   {
+    "title": "Amersley targets chipmakers with AI process control platform",
+    "source": "Chosunbiz",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLVdmTU1jZmtkcjllZlE3YWF4OVFSMHVQNXVqbUt4cWgzZG9UNHBIOWwwUDBXT0NtVVBJS2NaeEptQnFMTUxEM3dxNnVBVjhCZVVWMFcyeW1TVFhGM2hELUxsRXNpS2VKSGxjM1BwMVNDV2xKbFZpVzF3Y21rMGdPSC1R0gGWAUFVX3lxTE1TdGszQ2pEZkJhcFV2NW1HZ19RN0s3cHIwa2p3RFBFRE9xS0dFaHZlUmVjY3E3TEIxa0UxVGswTmhJTldmbHQ3OHRWa3JtZWVLWElJalhQbDlVWkRONkhPeDdTY2w2WG85d1d5cE5vdFcwd0xjeGxXQ1dkLTJXLTYxVTJmajVuT3dxTmdJMnFoamI5SHpLZw?oc=5",
+    "date": "2026-12-12",
+    "lang": "en"
+   },
+   {
+    "title": "[스타트UP] SK하이닉스 경력에서 출발… 에이머슬리의 반도체 공정 제어 AI",
+    "source": "Chosunbiz",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdHp4QXhEazZuNXI5ZF9OaFB2N2pMMGR0bjA3SE5USC1HdHRHSkdZcmxmT3UwWTlhX2daaE5ScHRpaFlaeVBWNHEzbjJwSWF0Z0M0dTFWcnFSM2hTNnp2TTJHZ1NjWUV0RDRJZVhNVWc4Y21Fd0ZWanBZUV8yMmZyODZlZlZrVzczb2tqTFhza1HSAaQBQVVfeXFMTzY1NnRicm9pb1ZuYTZQcVNKS1JmYkpHN3NmR0d1U0FxZjlEYlRQS1c0RUMzbVJqenhpc1VaSHZMTjY1Qmh1R0RjcnpTaEFnb2VUbS14T0hjSVN1amtDd0loWnREY0t6ZzNHSEk5UVprLUt3aFdmOU15NDdYdDh0QzZXaFU5bV9OQV90WVhnQzJraWlueV9XaTdyQU5CanBka1VJYzc?oc=5",
+    "date": "2026-12-12",
+    "lang": "ko"
+   },
+   {
+    "title": "알페스 '10억분의 1m' 건식 분말로 반도체 열 잡고 배터리 수명 늘린다",
+    "source": "머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11V1VrZFJLQ0ZWVWJqdVVUa3dzNmF2amlHdElteFp1aElMalRZV1B6Z1JSM0ZzalRpdXdJTkpTX1p0TnlrWXBsSEJJd3VzbWVBYW5mUFJSUENYbzZodk54dFA3YXV3QkJPQ1HSAW9BVV95cUxQN2JYbVdLY0txSW53bFFKZzVqNkxSaFVjTDR3SXFSclhTbFY5SlRqcGRNMG1QOWY4NWNxTTNJcW1LbjBvNlhxZ2ZQd2h2YlMyczFyYzJaN2xMeHRKaTB2ZjFCZUFTVlJYVnAxNEpIcHc?oc=5",
+    "date": "2026-12-10",
+    "lang": "ko"
+   },
+   {
+    "title": "Semiconductor ICP-MS Systems Market (2027–2036)",
+    "source": "SNS Insider",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMGpFTWlPbG1WOUZONXF5RzBfZl9NdHlfWGkxV2pWMmdraFlmLUJUMmppS0lMMVJNWmFmd0wyOUdNWlV4UTBLVWZQVzRtRFpJUEdqSWY5OTVZVjN2Y2J3d0JSa1poTVlBZnpxZ3AtcHdCOC1aNUtsRGFXWTJWaFlPUFd3?oc=5",
+    "date": "2026-12-09",
+    "lang": "en"
+   },
+   {
+    "title": "SiC 웨이퍼 가공 시장 조사: 규모 추이, 성장률 14.4%, 최신 업계 동향 2026-2032｜QYResearch",
+    "source": "note",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40NU9ZX0tjVThLLVF6RmlqQWRIQUVaSXdQeUdQVzVNNmVqc0VuWVdVT3FKaEtpMi1yTEVmRDVHTHRaZFU1THcxNC1sdGhMcHBDamR4RjRHUi1mdDdKTzdv?oc=5",
+    "date": "2026-12-09",
+    "lang": "ko"
+   },
+   {
+    "title": "\"HBM 하이브리드 본딩, 파티클 제어가 최대 난제\"",
+    "source": "디일렉",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aNTZzdEt4MTlvRXY3RE1TTkRpc0taaXdGaXc2M1RxWkN6clM0bHVhMVpoQVRoRzdPR3lNT1pnUGdQZEFVQ04wZGRIWGpTc0w5WWlnenJhUWYxSi1lcFdsWk4zSnk2UQ?oc=5",
+    "date": "2026-12-09",
+    "lang": "ko"
+   },
+   {
+    "title": "Rising demand for bio-specialty chemicals to drive global corn steep liquor market growth through 2035",
+    "source": "ET Chemicals",
+    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQUWtRaFpIMzNZTXdYQU1QZkVuZXViOTVHX1Vvb3J0SVQ5OFg3WlVNUXFMZWZnb0xFTzk1V2tuX19DTXktdS02T3dtRjZ3MFVHMlpZU3VjWnZZdjJFNzJHTW50aDdzYXc4ZFBwMFNKQ1V0ZG0tNVNWRDRnOUFFRUZTSG5VZjM5M29Xb0ozTTlKV0FDX0k0UnV1LVp5NlJVZFNWczV4MDBNMU9oVjVvU0JGUkI4eG5SZHpDVDVyWU5MM3E2b3pSWFhzcldfNlI1cGFjamZhd21kU2ktMjRNblhyNWJjVVZzaUVMa2tpZGx1STZLcTNwbVdvdWxEZld6SW00T1hQdHVDcVVVR0loMUNqbWt30gGXAkFVX3lxTFA4LWt5UmhUbTdsX1JBTFF5Y0MzOHc4Z2lteHlzdncwVnZBdkc3ZlAxVXZXS29xX21HcUg0d3JjYng5blBLUjRGY1g5STA3X3RwZjZqVHVKVVhWejVpeFUxR3BDMmFNSnFnMGxubjJhNFljUGRRNlBBekxYR0ZXRnczOUV5Rl96bEczZ0tPbWllVGxLSzYxRExfeXAwSzZyYWo3ZFZZQUo0SE5jMFZXZVZtMC00eUtSN1JtZ1JudDVTU0pNTDVuaGkyaE1kMm80eHlVNExDazRsLXJ2Q0Y3Njd5VXhzYk5kcDNadk1xOWN1ZDVaM19yaXp6UVhscUFfaG5FMkV2MGltMDlkNl9hNU9FRVJfQURIbw?oc=5",
+    "date": "2026-12-05",
+    "lang": "en"
+   },
+   {
+    "title": "Goldman Sachs: Moore's Law Hits a Wall, Semiconductor Battleground Shifts to Packaging and Power Delivery After 2028",
+    "source": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VN3pKSmRDYXN2cHp1NEdQTkFUa05QOV9aNXpYcVZQSFc2X3VfbElNWVBxSTQwcGQzWDh0bXF3bC1TTFdVNEpnNU14a2lPTFc1Ulc1YTBZNmNXU0Rtc0FIYTkxanFPRXVZVk1vN2F5eEFwZmZvVVE?oc=5",
+    "date": "2026-12-05",
+    "lang": "en"
+   },
+   {
+    "title": "Detecting Surface Contamination in Hybrid Bonding with PiFM",
+    "source": "AZoM",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wVEZpR1pnYlkzazF4OWxJR1lNbzRIbndHdm56YmV3R0V6bjh5c1Zqem11UERPelpHdEdTdVV1RHFmNVFiLWVUWS16N1hrOHp2MTdYZExWaTZPQ2lSLUE?oc=5",
+    "date": "2026-12-04",
+    "lang": "en"
+   },
+   {
+    "title": "램리서치, 뉴욕 증시서 3.67% 하락 마감",
+    "source": "شبكة تواصل الإخبارية",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1adWpkZXdzT3JKQ2lvRUhDMERYZjRIVzctcm9scWxTaEJ4WmNaRlQyV0o3ZXRYdFNybmZMVndKdjVIRENBZS0zc2FGVVo2dTY0NHRn?oc=5",
+    "date": "2026-12-03",
+    "lang": "ko"
+   }
+  ]
+ }
+}
