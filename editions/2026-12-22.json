@@ -1,0 +1,735 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T11:21+09:00",
+ "summary": "하이브리드 본딩과 결함 제어의 역학",
+ "theme": "Cu CMP: 산화제·착화제·부식억제제",
+ "day": 5,
+ "total_days": 22,
+ "rows": [
+  {
+   "name": "TSMC",
+   "code": "TSM",
+   "price": NaN,
+   "chg": NaN,
+   "cap": 1856.964788224,
+   "cur": "$"
+  },
+  {
+   "name": "ASML",
+   "code": "ASML",
+   "price": NaN,
+   "chg": NaN,
+   "cap": 542.88400384,
+   "cur": "$"
+  },
+  {
+   "name": "Intel",
+   "code": "INTC",
+   "price": NaN,
+   "chg": NaN,
+   "cap": 314.64800256,
+   "cur": "$"
+  },
+  {
+   "name": "SK Hynix",
+   "code": "000660",
+   "price": 1198000.0,
+   "chg": -3.929430633520449,
+   "cap": 844797.652762624,
+   "cur": "₩"
+  },
+  {
+   "name": "Samsung",
+   "code": "005930",
+   "price": 180900.0,
+   "chg": -2.5323275862068964,
+   "cap": 1177682.04582912,
+   "cur": "₩"
+  },
+  {
+   "name": "AMAT",
+   "code": "AMAT",
+   "price": NaN,
+   "chg": NaN,
+   "cap": 250.109771776,
+   "cur": "$"
+  }
+ ],
+ "tocs": [
+  null
+ ],
+ "notices": [],
+ "data": {
+  "edition_summary": "하이브리드 본딩과 결함 제어의 역학",
+  "market_insight": {
+   "headline": "설비투자 변동성과 소모품 집약도의 괴리",
+   "bullets": [
+    "**메모리 주가 조정** — 팹 증설 지연 우려 속 첨단 노드의 ==CMP 집약도==는 구조적 상승.",
+    "**패드 증설의 역설** — 인테그리스의 패드 증설은 웨이퍼 출하량과 무관한 스텝 증가를 방증.",
+    "**직접 접합 진입** — 하이브리드 본딩 도입으로 결함 제어 실패 시 수율 붕괴 위험 직면."
+   ],
+   "longread": {
+    "title": "자본지출 사이클의 착시와 평탄화 소모품의 독자 생존권",
+    "dek": "메모리 설비투자 축소 국면에서도 단위 웨이퍼당 연마 스텝 수와 소모품 소진 속도는 역행하여 확장한다.",
+    "paragraphs": [
+     "삼성전자(-2.53%)와 SK하이닉스(-3.93%)의 주가 약세는 메모리 설비투자 축소와 가동률 조정에 대한 거시적 경계감을 반영한다. 시장은 장비 발주 감소를 소재 수요의 선행적 급락으로 치환하지만, 첨단 패키징과 AI 반도체가 요구하는 공정 강도는 다른 궤적을 그린다. 인테그리스가 팹 지출 변동성 속에서도 CMP 패드 생산능력을 선제적으로 확장하는 결정은 **단위 면적당 공정 집약도**가 출하량 둔화를 상쇄하고 있음을 보여준다.",
+     "HBM의 세대 진화는 수직 적층 수를 늘리고 절연막과 배선층을 극도로 얇게 제어해야 하는 계면 평탄화 스텝의 증식을 강제한다. 과거 평면 구조에서 단차 제거에 그치던 유전체 CMP는 이제 이종 집적 계면의 원자 수준 결함을 억제하는 극한 공정으로 전환된다. 연마 시간의 절대량이 늘어나고 패드와 슬러리의 교체 주기가 단축되는 현상은 설비투자 집행률과 단위 소재 소비량 사이의 탈동조화를 촉진한다.",
+     "하이브리드 본딩의 상용화 압력이 더해지면서 잔류 파티클과 디싱 제어 기준은 기존 마이크로 범프 기술의 한계를 넘어선다. 단 하나의 서브마이크론 파티클이 전체 패키지의 본딩 보이드로 이어지는 환경에서는 저가 범용재보다 결함을 억제하는 ==슬러리 조성의 정밀도==가 강력한 진입장벽을 형성한다. 화학적 부식 억제와 기계적 제거율 사이의 미세한 마진을 통제하는 소재 기업만이 다운사이클에서도 판가를 방어할 협상력을 쥔다.",
+     "반면 AI 데이터센터 투자 회수 주기가 지연되어 주요 고객사의 인프라 확장이 급격히 냉각될 가능성도 배제할 수 없다. 첨단 공정의 스텝 증가 효과 역시 전체 웨이퍼 투입량의 급격한 축소를 영구히 방어하지는 못한다. 만약 거시적 침체가 장기화되어 가동률 하락 폭이 소모품 집약도 상승분을 압도한다면, 증설된 소재 생산설비는 고정비 부담으로 전환되어 마진을 압박할 수 있다."
+    ],
+    "pull_quote": "설비투자 사이클이 꺾여도 구조적 적층 수가 늘어나는 한 실리콘 표면이 소모품과 마주하는 절대 시간은 줄어들지 않는다.",
+    "watch": [
+     "글로벌 메모리 팹 가동률 대비 CMP 패드·슬러리 소모량 추이",
+     "주요 메모리 업체의 HBM 하이브리드 본딩 양산 라인 도입 속도",
+     "첨단 유전체 및 Cu CMP 슬러리의 분기별 평균판매단가(ASP) 방어 여부"
+    ]
+   }
+  },
+  "industry_needs": [
+   {
+    "need": "하이브리드 본딩 파티클 제어",
+    "pain": "다이 접합 계면의 나노 파티클이 영구 결함과 보이드 유발",
+    "refs": [
+     14,
+     17
+    ]
+   },
+   {
+    "need": "CMP 패드 공급 안정성 확보",
+    "pain": "팹 지출 변동성 속 첨단 패드 수급 불균형 위험 상존",
+    "refs": [
+     7,
+     8
+    ]
+   },
+   {
+    "need": "유전체 고강도 연마 대응",
+    "pain": "첨단 노드 스텝 수 증가로 인한 유전체 연마 슬러리 소모 급증",
+    "refs": [
+     1,
+     4
+    ]
+   }
+  ],
+  "cmp_tech": [
+   {
+    "tag": "첨단 패키징",
+    "title": "HBM 계면 접합을 위한 **하이브리드 본딩** 평탄화 제어",
+    "lede": "Cu와 유전막 계면의 단차를 나노미터 이하로 억제하여 무간극 접합을 가능케 하는 초정밀 평탄화 기술.",
+    "points": [
+     {
+      "label": "배경",
+      "text": "HBM 적층 고도화에 따라 마이크로 범프의 한계를 극복할 접합 필요."
+     },
+     {
+      "label": "핵심 기술",
+      "text": "Cu 리세스를 수 나노미터 수준으로 제어하며 파티클 잔류를 차단."
+     },
+     {
+      "label": "효과",
+      "text": "전기적 접촉 저항 감소 및 칩 적층 두께의 비약적 축소 실현."
+     },
+     {
+      "label": "시사점",
+      "text": "화학적 식각과 기계적 연마 간의 동역학적 균형이 수율 결정의 관건."
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "300mm",
+      "label": "CEA-Leti 시연 웨이퍼 규격"
+     }
+    ],
+    "refs": [
+     2,
+     5,
+     14,
+     17
+    ],
+    "players": [
+     {
+      "name": "SK하이닉스",
+      "role": "소자",
+      "activity": "HBM 하이브리드 본딩 공정 상용화를 위한 파티클 제어 연구 집중",
+      "refs": [
+       14,
+       17
+      ]
+     },
+     {
+      "name": "CEA-Leti",
+      "role": "소재",
+      "activity": "300mm BiCMOS 웨이퍼 상 활성 GaN RF 트랜지스터 하이브리드 본딩 시연",
+      "refs": [
+       5
+      ]
+     }
+    ],
+    "longread": {
+     "title": "원자 수준 평탄화와 계면 결함: 하이브리드 본딩 CMP의 물리화학적 조건",
+     "dek": "구리와 유전체의 이종 침식 속도를 정밀 제어하여 접합 보이드 원인을 차단하는 연마 공정 메커니즘.",
+     "paragraphs": [
+      "기존 플립칩 범핑은 솔더의 재용융 특성에 힘입어 계면의 미세 단차를 수용할 기계적 유연성을 지녔다. 반면 구리와 절연막을 원자 간 결합으로 직접 부착하는 하이브리드 본딩은 표면 형상 결함에 대해 극도로 협소한 공차만을 허용한다. 이 공정에서 실리콘 표면에 잔류하는 미세 파티클은 단순한 단락을 넘어 두 다이 전체의 결합을 가로막는 보이드 형성의 직접적 원인으로 작용한다.",
+      "CMP 공정의 주된 도전은 절연막과 구리 패드의 단차인 디싱과 에로전을 통제하는 데 집중된다. 과도한 디싱이 발생하면 열압착 이후에도 구리 간 접촉이 불가능해지며, 절연막 연마가 불충분하면 가장자리에 전단 응력이 집중되어 박리가 발생한다. 슬러리 내 부식억제제 피막의 강도와 킬레이트제의 반응 속도가 연마 패드의 기계적 압력 분포와 완벽하게 일치해야 하는 이유다.",
+      "연마 입자의 비가역적 흡착 역시 하이브리드 본딩 수율을 파괴하는 주범이다. 입자와 웨이퍼 계면의 제타 전위가 0에 수렴하는 등전점 부근에서는 정전기적 척력이 상실되어 세정 장비로도 제거 불가능한 파티클 오염이 고착된다. 슬러리와 세정액의 pH 구배를 ==정전기적 척력 상태==로 강제 유지하면서 기계적 손상을 가하지 않는 저압 고선속 연마 조건이 구현되어야 한다.",
+      "다만 장비 정렬 정밀도의 급격한 개선과 플라즈마 표면 활성화 공정의 최적화가 평탄화 스펙을 일부 완화할 가능성은 존재한다. 구리의 열팽창 거동을 정밀히 이용해 후속 열처리 단계에서 공극을 메우는 공정 마진이 확보된다면, CMP 단계에 부과된 극단적인 단차 억제 요구치는 완화될 수 있으며 이는 슬러리 업계의 프리미엄 축소로 이어질 수 있다."
+     ],
+     "pull_quote": "하이브리드 본딩에서 연마 결함은 단순한 패턴 손상이 아니라 두 실리콘 계면의 물리적 융합 자체를 거부하는 결함이다.",
+     "watch": [
+      "하이브리드 본딩 도입 라인의 웨이퍼당 파티클 허용 한계선",
+      "Cu-SiO2 단차 동시 제어용 슬러리 억제제 분자 설계 변화",
+      "접합 계면 비파괴 분석 장비의 서브나노 보이드 검출률"
+     ]
+    },
+    "diagram": {
+     "title": "하이브리드 본딩 직접 접합용 연마 계면 구조",
+     "abrasive": "Colloidal Silica",
+     "pad": "Polyurethane Pad",
+     "polish_stop_after": 0,
+     "layers": [
+      {
+       "name": "과잉 절연층",
+       "material": "SiO2",
+       "role": "평탄화 제거층",
+       "thickness": 0.2,
+       "remove": true
+      },
+      {
+       "name": "Cu 콘택 패드",
+       "material": "Cu",
+       "host": "SiO2",
+       "pattern": "inlaid",
+       "dishing": true,
+       "role": "직접 접합 전극",
+       "thickness": 0.6
+      },
+      {
+       "name": "확산 방지막",
+       "material": "TaN",
+       "role": "구리 확산 차단",
+       "thickness": 0.03,
+       "remove": false
+      },
+      {
+       "name": "층간 절연막",
+       "material": "low-k",
+       "role": "하부 기판 절연",
+       "thickness": 1.0,
+       "remove": false
+      }
+     ],
+     "caption": "구리 전극의 미세 리세스를 균일하게 제어하여 무결함 접합을 달성하는 **하이브리드 본딩 계면** 단면."
+    }
+   },
+   {
+    "tag": "소재 소모품",
+    "title": "첨단 공정 유전체 연마 집약도와 **CMP 패드** 공급망",
+    "lede": "다층 배선 구조 고도화에 따른 유전체 평탄화 스텝 증가와 핵심 소모품 생산능력 확장.",
+    "points": [
+     {
+      "label": "배경",
+      "text": "첨단 노드에서 웨이퍼당 유전체 평탄화 연마 스텝의 지속적 증가."
+     },
+     {
+      "label": "핵심 기술",
+      "text": "고탄성 미세 기공 구조를 통한 슬러리 포집력 유지 및 마모 저항 확보."
+     },
+     {
+      "label": "효과",
+      "text": "고속 연마 환경에서도 웨이퍼 전면 균일도를 유지하고 마이크로 결함 억제."
+     },
+     {
+      "label": "시사점",
+      "text": "소재 수급 변동성을 극복하기 위한 글로벌 패드 생산 기반 확충의 가속화."
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "2035",
+      "label": "유전체 연마 슬러리 시장 지속 성장 전망 연도"
+     }
+    ],
+    "refs": [
+     1,
+     7,
+     8
+    ],
+    "players": [
+     {
+      "name": "Entegris",
+      "role": "패드",
+      "activity": "CMP 패드 생산능력 확장을 통한 첨단 공정 소모품 수요 대응",
+      "refs": [
+       7,
+       8
+      ]
+     },
+     {
+      "name": "Ebara",
+      "role": "장비",
+      "activity": "인도 타타 일렉트로닉스와 반도체 공급망 구축 협력 체결",
+      "refs": [
+       11
+      ]
+     }
+    ],
+    "longread": {
+     "title": "평탄화 공정 밀도 확장과 폴리머 패드의 미세접촉역학",
+     "dek": "웨이퍼당 유전체 연마 스텝 증가가 패드 수명과 아스페리티 거동에 미치는 영향.",
+     "paragraphs": [
+      "반도체 집적 구조가 3차원으로 확장되면서 유전체 절연막을 형성하고 평탄화하는 스텝의 수가 누적된다. 2035년까지 유전체 연마 슬러리 시장의 성장이 전망되는 근거 역시 단위 칩 제조에 요구되는 **공정 스텝 밀도**의 구조적 확장에 기인한다. 이는 장비 반입 대수의 단기적 부침과 별개로 가동 팹 내 소모품 교체 주기를 물리적으로 단축시키는 동인으로 작동한다.",
+      "패드의 표면 물성은 슬러리가 실리콘 표면과 만나는 접촉 면적과 유체역학적 압력 구배를 지배하는 1차 변수다. 폴리우레탄 매트릭스 내부의 미세 기공 크기와 분포는 슬러리 입자를 웨이퍼 계면으로 이송하고 전단열을 방출하는 경로를 결정한다. 첨단 공정의 고속 연마 환경은 패드 돌기의 소성 변형을 가속하여 연마율 저하와 불균일도를 유발하는 한계를 노출한다.",
+      "인테그리스의 패드 증설 결정은 이 같은 소모품 마모 거동의 비가역성에 기반한다. 연마 균일성을 복원하기 위한 다이아몬드 디스크 컨디셔닝 빈도가 증가할수록 패드 두께 삭감률은 빨라지며, 단위 공정당 패드 소모량은 ==물리적 하한선== 이하로 줄어들지 않는다. 고탄성 회복률을 지닌 고분자 패드의 안정적 조달 능력이 팹의 가동 지속성을 결정하는 핵심 변수로 자리잡는다.",
+      "반면 공정 제어 플랫폼의 발전이나 패드 표면 개질 기술의 진보가 소모품 수명을 예상보다 크게 늘릴 가능성도 상존한다. AI 기반 실시간 연마 프로파일 제어를 통해 불필요한 과연마와 컨디셔닝을 줄여 패드 수명이 획기적으로 연장된다면, 소모품 증설분은 일시적 공급 과잉으로 반전되어 가격 하락 압력으로 작용할 수 있다."
+     ],
+     "pull_quote": "배선이 3차원으로 누적될수록 기계적 마찰을 받아내는 패드의 미세 기공 구조는 팹 수율의 숨은 병목이 된다.",
+     "watch": [
+      "첨단 로직 라인 내 패드당 평균 웨이퍼 처리 매수 변동",
+      "AI 공정 제어 소프트웨어 도입에 따른 컨디셔닝 최적화율",
+      "유전체 슬러리 소모량 대비 패드 출하량의 상관계수 변화"
+     ]
+    },
+    "diagram": {
+     "title": "다층 유전체 절연막 평탄화 계면 구조",
+     "abrasive": "Ceria / Silica",
+     "pad": "Hard Polyurethane Pad",
+     "polish_stop_after": 0,
+     "layers": [
+      {
+       "name": "과잉 산화막",
+       "material": "SiO2",
+       "role": "평탄화 대상층",
+       "thickness": 0.4,
+       "remove": true
+      },
+      {
+       "name": "연마 정지막",
+       "material": "SiN",
+       "role": "연마 정지층",
+       "thickness": 0.08,
+       "remove": false
+      },
+      {
+       "name": "하부 산화막",
+       "material": "SiO2",
+       "role": "소자 분리층",
+       "thickness": 0.3,
+       "remove": false
+      },
+      {
+       "name": "실리콘 기판",
+       "material": "Si",
+       "role": "지지 기판",
+       "thickness": 2.0,
+       "remove": false
+      }
+     ],
+     "caption": "질화막 정지막 상에서 과잉 유전 산화막을 평탄하게 제거하는 **다층 유전체 연마 계면** 단면."
+    }
+   }
+  ],
+  "papers": [
+   {
+    "toc": {
+     "problem": "LNOI 광소자의 높은 제작 복잡성",
+     "approach": "CMP 기반 광 도파로 공정 파라미터화",
+     "outcome": "저손실 LNOI 광 집적회로 형성 입증",
+     "outcome_figure": "수치 미기재"
+    },
+    "points": [
+     {
+      "label": "문제",
+      "text": "광 집적회로용 LNOI 플랫폼의 높은 제작 복잡도와 전파 손실 한계."
+     },
+     {
+      "label": "접근",
+      "text": "광 도파로 및 Y-분기 구조 제작에 CMP 공정 파라미터화 적용."
+     },
+     {
+      "label": "결과",
+      "text": "수치 시뮬레이션으로 낮은 손실을 유지하며 공정 복잡도 완화 입증."
+     },
+     {
+      "label": "시사점",
+      "text": "난가공성 광학 단결정 산화물 박막 패터닝에 CMP 기술 적용 가능성 확인."
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "미기재",
+      "label": "초록 내 정량 수치 미포함"
+     }
+    ],
+    "review": {
+     "verdict": "단결정 LiNbO3 박막의 도파로 가공 기술로서 CMP의 단순화 가능성을 타진한 기초 연구.",
+     "strengths": [
+      "식각 공정 손상이 극심한 LNOI 플랫폼에 CMP를 패터닝 수단으로 대안 제시",
+      "광학 도파로 및 Y-분기 구조 설계와 CMP 공정 조건의 연계성 수치 해석"
+     ],
+     "limits": [
+      "초록 내 광학 손실(dB/cm)이나 표면 거칠기(Ra) 등 정량적 실측 데이터 미제시",
+      "단결정 LiNbO3와 반응하는 슬러리 화학 조성 및 연마 기전 언급 부재"
+     ],
+     "for_us": "LNOI와 같은 난가공 단결정 산화물 연마 시 격자 결함을 억제하기 위한 화학적 반응 피막 형성이 필수적이다. 우리 팀의 고경도 나노 세리아 및 실리카 분산 시스템을 적용하여 약산성 영역에서 LiNbO3 표면 에칭 속도를 사전 평가해야 한다. 특히 화학적 킬레이트제 첨가 유무에 따른 기계적 스크래치 형성 밀도를 원자간력현미경으로 확인하는 작업이 선행되어야 한다."
+    },
+    "title": "Development of LNOI-based photonic devices by chemical mechanical polishing",
+    "journal": "HAL",
+    "year": "2026",
+    "doi": "",
+    "authors_list": [
+     "Vineck Kumar Posaria",
+     "Danuka Narasinghege Don",
+     "Jean-David Fayssaud",
+     "Aiman Zinaoui",
+     "Miguel Angel Suarez Sanabria",
+     "Samuel Queste",
+     "Laurent Robert",
+     "Stefania Oliveri",
+     "Ludovic Gauthier‐Manuel",
+     "Mathieu Chauvet",
+     "Nadège Courjal"
+    ],
+    "corresponding_display": "Vineck Kumar Posaria",
+    "corresponding_label": "Corresponding",
+    "affiliation": "Franche-Comté Électronique Mécanique Thermique et Optique - Sciences et Technologies",
+    "cited_by": 0,
+    "openalex": "https://openalex.org/W7224145832",
+    "verified": true
+   }
+  ],
+  "study": {
+   "why_it_matters": [
+    {
+     "label": "왜",
+     "text": "구리 연마는 산화와 착화, 억제제 피막 형성의 동적 평형 위에서만 성립."
+    },
+    {
+     "label": "연결",
+     "text": "하이브리드 본딩의 나노 리세스 제어는 세 화학종의 계면 흡착 속도론에 직결."
+    }
+   ],
+   "concept": {
+    "title": "Cu CMP 삼원 계면 반응 속도론 (Oxidant-Chelator-Inhibitor Dynamics)",
+    "equation": "Cu + H2O2 -> Cu2+ + 2OH- / Cu2+ + L -> [CuL]^(2-n) / Cu + BTA -> [Cu(BTA)]_film",
+    "equation_note": "과산화수소에 의한 표면 산화, 킬레이트제(L)에 의한 가용성 착물 형성, 부식억제제(BTA)에 의한 부동태 피막 형성이 상호 경쟁.",
+    "points": [
+     {
+      "label": "의미",
+      "text": "오목한 패턴 부위는 억제제 피막으로 보호하고 볼록한 부위만 입자가 제거하여 평탄화 구현."
+     },
+     {
+      "label": "한계",
+      "text": "산화제 과다 시 자발적 부식 유발, 억제제 과다 시 제거율 급락 및 잔류 유기물 결함 형성."
+     },
+     {
+      "label": "확장",
+      "text": "미세 배선 공정에서는 전단 응력 하에서만 피막이 탈착되는 억제제 분자 설계가 요구됨."
+     }
+    ],
+    "curve": {
+     "title": "부식억제제 농도에 따른 구리 제거율(RR)과 정적 식각 속도(SER) 거동",
+     "shape": "decreasing",
+     "x_label": "Inhibitor Concentration (wt%)",
+     "y_label": "Rate (nm/min)",
+     "regions": [
+      {
+       "from": 0.0,
+       "to": 0.2,
+       "label": "과도 부식/디싱 영역"
+      },
+      {
+       "from": 0.2,
+       "to": 0.6,
+       "label": "최적 평탄화 윈도우"
+      },
+      {
+       "from": 0.6,
+       "to": 1.0,
+       "label": "연마 정지/결함 급증"
+      }
+     ],
+     "marks": [
+      {
+       "at": 0.35,
+       "label": "이상적 패시베이션 임계점"
+      }
+     ],
+     "caption": "억제제 농도가 증가함에 따라 식각 속도가 급감하며 화학적 마모 평형을 형성하는 **부식억제제 농도 곡선**."
+    },
+    "diagram": null
+   },
+   "readings": [
+    {
+     "focus": "기후 기술의 대규모 전이 장벽 분석을 통해 첨단 반도체 소재의 **공정 전이 비용** 구조 고찰",
+     "title": "Carbon capture and storage (CCS): the way forward",
+     "journal": "Energy & Environmental Science",
+     "year": "2018",
+     "doi": "10.1039/c7ee02342a",
+     "authors_list": [
+      "Mai Bui",
+      "Claire S. Adjiman",
+      "André Bardow",
+      "Edward John Anthony",
+      "Andy Boston",
+      "Solomon F. Brown",
+      "Paul S. Fennell",
+      "Sabine Fuss",
+      "Amparo Galindo",
+      "LA Hackett",
+      "Jason P. Hallett",
+      "Howard J. Herzog",
+      "George Jackson",
+      "Jasmin Kemper",
+      "Samuel C. M. Krevor",
+      "Geoffrey C. Maitland",
+      "Michael Matuszewski",
+      "Ian S. Metcalfe",
+      "Camille Petit",
+      "Graeme Douglas Puxty",
+      "Jeffrey A. Reimer",
+      "David M. Reiner",
+      "Edward S. Rubin",
+      "Stuart Ashley Scott",
+      "Nilay Shah",
+      "Berend Smit",
+      "J. P. Martin Trusler",
+      "Paul A. Webley",
+      "Jennifer L. Wilcox",
+      "Niall Mac Dowell"
+     ],
+     "corresponding_display": "Niall Mac Dowell",
+     "corresponding_label": "Corresponding",
+     "affiliation": "Imperial College London",
+     "cited_by": 5140,
+     "openalex": "https://openalex.org/W2784350055",
+     "verified": true,
+     "type": "Seminal",
+     "authors": "Mai Bui et al."
+    },
+    {
+     "focus": "세리아(CeO2)의 결함 화학 구조와 산소 저장 능력이 규정하는 **표면 촉매 활성** 메커니즘",
+     "title": "Fundamentals and Catalytic Applications of CeO 2 -Based Materials",
+     "journal": "Chemical Reviews",
+     "year": "2016",
+     "doi": "10.1021/acs.chemrev.5b00603",
+     "authors_list": [
+      "Tiziano Montini",
+      "Michele Melchionna",
+      "Matteo Monai",
+      "Paolo Fornasiero"
+     ],
+     "corresponding_display": "Paolo Fornasiero",
+     "corresponding_label": "Corresponding",
+     "affiliation": "University of Trieste",
+     "cited_by": 3042,
+     "openalex": "https://openalex.org/W2342691188",
+     "verified": true,
+     "type": "Review",
+     "authors": "Tiziano Montini et al."
+    },
+    {
+     "focus": "CeO2의 2.27 eV 밴드갭과 H2O2 공존 시 구연산 착화제를 1.78 mmol/g/h로 분해하는 **광촉매 분해 속도론**",
+     "title": "Nano-CeO2 for the Photocatalytic Degradation of the Complexing Agent Citric Acid in Cu Chemical Mechanical Polishing",
+     "journal": "Applied Sciences",
+     "year": "2024",
+     "doi": "10.3390/app14188285",
+     "authors_list": [
+      "Yihang Liu",
+      "Zongmao Lu",
+      "Jiajie Wang",
+      "Jinghui Lai",
+      "Ziyang Li",
+      "Chu Zhang",
+      "Yuhang Qi"
+     ],
+     "corresponding_display": "Yuhang Qi",
+     "corresponding_label": "Corresponding",
+     "affiliation": "Hebei University of Technology",
+     "cited_by": 4,
+     "openalex": "https://openalex.org/W4402577428",
+     "verified": true,
+     "type": "Recent",
+     "authors": "Yihang Liu et al."
+    }
+   ],
+   "patents": [
+    {
+     "key_claim": "연마입자, 부식억제제, 착화제, 계면활성제, 산화제, pH 조절제의 다원계 배합을 통한 **슬러리 안정성 및 결함 억제** 청구항",
+     "number": "CN118256157A",
+     "title": "A chemical mechanical polishing liquid and its use",
+     "assignee": "安集微电子科技（上海）股份有限公司",
+     "year": "2022",
+     "verified": true
+    },
+    {
+     "key_claim": "최소 2종 이상의 킬레이트제와 유기 4급 암모늄염을 배합하여 마이크로 결함을 방지하는 **구리 벌크 연마 슬러리** 조성",
+     "number": "JP2020141137A5",
+     "title": "Patent JP2020141137A5",
+     "assignee": "",
+     "year": "2022",
+     "verified": true
+    }
+   ],
+   "plan": [
+    {
+     "time": "08:30",
+     "minutes": 20,
+     "task": "산화제-착화제 몰 비율에 따른 구리 계면 반응성 및 Pourbaix 상태도 분석"
+    },
+    {
+     "time": "08:50",
+     "minutes": 25,
+     "task": "R3 문헌의 CeO2 광촉매 구연산 분해 속도(1.78 mmol/g/h)를 바탕으로 세정액 화학 설계 연계점 도출"
+    },
+    {
+     "time": "09:15",
+     "minutes": 15,
+     "task": "T2 특허의 이중 킬레이트제 및 4급 암모늄염 배합비가 분산 안정성에 미치는 영향 요약"
+    }
+   ],
+   "self_check": [
+    {
+     "q": "Cu CMP 슬러리에서 부식억제제의 농도가 임계값 미만일 때 발생하는 전형적인 계면 결함은?",
+     "a": "단차의 오목한 부위까지 산화제와 착화제에 의해 자발적으로 용해되어 구리 배선 중심부가 파이는 과도한 디싱과 화학적 부식이 발생한다."
+    },
+    {
+     "q": "산화제인 H2O2와 세리아 연마입자가 혼합되었을 때 발생할 수 있는 화학적 부반응은?",
+     "a": "세리아 표면의 Ce3+/Ce4+ 산화환원 순환에 의해 H2O2의 자가 분해가 촉진되어 산소 미세기포가 발생하고 슬러리 산화력이 급격히 저하될 수 있다."
+    },
+    {
+     "q": "JP2020141137A5(T2)에서 단일 킬레이트제 대신 최소 2종의 킬레이트제를 병용하는 목적은?",
+     "a": "벌크 구리의 고속 착화를 유도하는 주 킬레이트제와 반응 부산물의 재석출을 차단하는 보조 킬레이트제를 조합하여 제거율과 표면 조도를 독립적으로 제어하기 위함이다."
+    }
+   ],
+   "theme": "Cu CMP: 산화제·착화제·부식억제제"
+  },
+  "news": [
+   {
+    "title": "첨단 공정의 CMP 강도 상승에 힘입어 2035년까지 성장할 유전체 연마 슬러리 시장 - 뉴스 및 통계",
+    "source": "IndexBox",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZnZTUEZVMzVqZkxQUXFuazlsM1h4OW4yb1BTZjNFbHZWQ29SUjk3aU5EazBCSjlNWG5XaXRYNVJHWjdFdi1DUkNrZ0d4cXBtWlBoWFladkhubjk0NFhLRXl3LXFxd3BoMEM3OEFXa0c2MUMtUGhHalI5VGRvc0tMdGZBaDlaWlY0NjJJTHNfd2tOWjhvRWl6dWVuZENGRjdHeU5abGlwMnZLS2FPaTlvek43Z1hFaENWUXpWS3hqcGdxX1lfM0dicUVR?oc=5",
+    "date": "2026-12-20",
+    "lang": "ko"
+   },
+   {
+    "title": "Everyone is Competing for Hybrid Bonding: Key Trends, Benefits & Industry Applications",
+    "source": "36Kr",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40UkFZOTA3Ry1FeDY2Slg1bm1fY2ZjRHNyZ0NRMWJUZDZ2bFpWM25OelBtbE1MUnhWc3RiVHZCaHQ4elhBQVdYZW5JZjVvVjJPSlpr?oc=5",
+    "date": "2026-12-19",
+    "lang": "en"
+   },
+   {
+    "title": "GEMÜ Opens Semiconductor Cleanroom Production Line in Shanghai",
+    "source": "Machine Maker",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdUtNSUdyMWFfdTQybTVtMEdjM0xVb3lrWVJrSERMbmJ2bTE0WVdHQ1JfeTRXSHdwY1lXall5MGhoeVNWUFd1NmZjZFBBYlNrY3V0am82OHVDSWMzTGNHbFZVVVlSYkgwdEFlNGVUM2ZNRnFBU1YwLUg2WU1TbDhkaXkwM0RBdlZYRllXWDNnTjJ4S2tGMzVzZWFfTkM?oc=5",
+    "date": "2026-12-18",
+    "lang": "en"
+   },
+   {
+    "title": "Leading-Edge Processes For The AI Era",
+    "source": "Semiconductor Engineering",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50XzVHRkFGck1NOUY0dVZKN0RvVVpNSFo2Wkt5ektIWFVmS3JzWHBVaVdqalVlRTJVSk9JQ2xGazdJSUFtb2Q4UHFTTDVGMWtCMGJNWENBWHV2WThrdXdxMEh5VFVaY0lHbmpBLW5YOWdJN3Bl?oc=5",
+    "date": "2026-12-17",
+    "lang": "en"
+   },
+   {
+    "title": "CEA-Leti presents first CMOS-compatible hybrid bonding of active GaN RF transistors onto 300mm BiCMOS silicon wafer",
+    "source": "Semiconductor Today",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE55bDBMODVnX3hCT3Q4MENEMU9xQ3N1NEY1WXdjTjh2QWVZbjBRcFBDMlhBS25BQ0RTajJzUkRIa1FXT2FxUTlPeWI5ZTNxcjA0V1JWVkZzMWZiYUg1LUpZSjZKNUlPMkEwUHZPb0ZIc201NWJWS3I2RWxybXlYUQ?oc=5",
+    "date": "2026-12-17",
+    "lang": "en"
+   },
+   {
+    "title": "나노신소재 : CNT 도전재 + 태양전지 TCO + 반도체 CMP",
+    "source": "네이버 프리미엄콘텐츠",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcGdVWnItd3pNZmZtQ3MzdGx6anFrZXNpdmRWRFZfaFV1UlhNb3NpZDhvYmVHcDVzcTVBTE03cUhIemp6MzRVMHkwakNyRC0zejk2dm9qZC0ydzVSYzJfX0VYZnliS1Y5TTlsaEp1NURMSGluSGpjLUNSbjBjOGUtSmVoRQ?oc=5",
+    "date": "2026-12-15",
+    "lang": "ko"
+   },
+   {
+    "title": "Entegris (ENTG) Expands CMP Pad Capacity, Is The Stock Already Fully Valued?",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY1FhTkJzRnIzRUZuN3NaUlgyV1otZGp6bFhkM19pTHhtNmdBS1dwUWRPWVFKOHNMVUFESVhnMzRIaHVoallrSGdOQWxoRDV3LVR5aGg1NE1QM2d0NjZJbUgwYXlHNE43bXhNT0tJWWZkbnVLcXlMSUg4VVFTRS1vRWpyellvOGQ4VGZrNjJYMUtvNDBtV1UyZ3pB?oc=5",
+    "date": "2026-12-13",
+    "lang": "en"
+   },
+   {
+    "title": "Why Entegris Stock Is Caught In Semiconductor Trade And Fab Spending Volatility",
+    "source": "Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSDJVcDRwUUh1bTBJSWlnTEZXRnp3Ung0dTY3UnBvT2tjRE1DVWdfNVJoV3ZObzd5N3NjeThrbWVsaTBCcVpHaVBsYkt4bzFwaDZVOVFiMnd4eDgxLXZuOEVWLW5PYTdrUHRWUlUtbDk2Q21ZM09VbE9SMnVQLTB6ZTI1U3VLN0lfSVhwZUpjZG9ZM1ZBX1BjNjh2aDZ0QlJla0lpcWhDWQ?oc=5",
+    "date": "2026-12-12",
+    "lang": "en"
+   },
+   {
+    "title": "Amersley targets chipmakers with AI process control platform",
+    "source": "Chosunbiz",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLVdmTU1jZmtkcjllZlE3YWF4OVFSMHVQNXVqbUt4cWgzZG9UNHBIOWwwUDBXT0NtVVBJS2NaeEptQnFMTUxEM3dxNnVBVjhCZVVWMFcyeW1TVFhGM2hELUxsRXNpS2VKSGxjM1BwMVNDV2xKbFZpVzF3Y21rMGdPSC1R0gGWAUFVX3lxTE1TdGszQ2pEZkJhcFV2NW1HZ19RN0s3cHIwa2p3RFBFRE9xS0dFaHZlUmVjY3E3TEIxa0UxVGswTmhJTldmbHQ3OHRWa3JtZWVLWElJalhQbDlVWkRONkhPeDdTY2w2WG85d1d5cE5vdFcwd0xjeGxXQ1dkLTJXLTYxVTJmajVuT3dxTmdJMnFoamI5SHpLZw?oc=5",
+    "date": "2026-12-12",
+    "lang": "en"
+   },
+   {
+    "title": "[스타트UP] SK하이닉스 경력에서 출발… 에이머슬리의 반도체 공정 제어 AI",
+    "source": "Chosunbiz",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdHp4QXhEazZuNXI5ZF9OaFB2N2pMMGR0bjA3SE5USC1HdHRHSkdZcmxmT3UwWTlhX2daaE5ScHRpaFlaeVBWNHEzbjJwSWF0Z0M0dTFWcnFSM2hTNnp2TTJHZ1NjWUV0RDRJZVhNVWc4Y21Fd0ZWanBZUV8yMmZyODZlZlZrVzczb2tqTFhza1HSAaQBQVVfeXFMTzY1NnRicm9pb1ZuYTZQcVNKS1JmYkpHN3NmR0d1U0FxZjlEYlRQS1c0RUMzbVJqenhpc1VaSHZMTjY1Qmh1R0RjcnpTaEFnb2VUbS14T0hjSVN1amtDd0loWnREY0t6ZzNHSEk5UVprLUt3aFdmOU15NDdYdDh0QzZXaFU5bV9OQV90WVhnQzJraWlueV9XaTdyQU5CanBka1VJYzc?oc=5",
+    "date": "2026-12-12",
+    "lang": "ko"
+   },
+   {
+    "title": "Ebara signs Tata Electronics pact to develop India’s semiconductor supply chain",
+    "source": "International Business Times",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORUdGUEpvVERXQXhTWnRxQWM1bXVqTHU5MEsxYkZONFZiRTVjZ0llaE4zM2Y3WURBSDh0VXZPOWVjUjJLR1pmX21wUk5MUUs3Ulg4UDJIU2txUENGTU5na0JBUFZhVTc0UUNCcndZZVpKQjRWdkIxWGVmbXB3b1lfUHlFTzV5VExrNzZxa0Zpa255RDc4ZnhQNWl4MjJCLUdPWkp5X2RCSTE?oc=5",
+    "date": "2026-12-11",
+    "lang": "en"
+   },
+   {
+    "title": "New Buy Rating for Entegris (ENTG), the Technology Giant",
+    "source": "The Globe and Mail",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYzhPWm5uSVZZUjJrWERtcUlUU2JFSzRkOVoxcHg1R1NXUDh4c19iYXY3ajVtbGNRZFZVTlhWcEZZWklFa1NmZjhiSXZBb2xGbW80bFFwTUtScVFBZmlpZlBKRFhUVWkzTTdVcXJESUh2ajRIUlB3ZDZPc0gyZjZESDlOc1ZiU1hlUmpKY09mRmZfMG9qcnVibVpJVWlEWkkxc1RjN3JEcUljSXN5ZDhYaWJIMUQwckgwS1ktZ1BQZlBfWWdGbnJ5VFpIX2ljajE4Z3gxSw?oc=5",
+    "date": "2026-12-10",
+    "lang": "en"
+   },
+   {
+    "title": "알페스 '10억분의 1m' 건식 분말로 반도체 열 잡고 배터리 수명 늘린다",
+    "source": "머니투데이",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11V1VrZFJLQ0ZWVWJqdVVUa3dzNmF2amlHdElteFp1aElMalRZV1B6Z1JSM0ZzalRpdXdJTkpTX1p0TnlrWXBsSEJJd3VzbWVBYW5mUFJSUENYbzZodk54dFA3YXV3QkJPQ1HSAW9BVV95cUxQN2JYbVdLY0txSW53bFFKZzVqNkxSaFVjTDR3SXFSclhTbFY5SlRqcGRNMG1QOWY4NWNxTTNJcW1LbjBvNlhxZ2ZQd2h2YlMyczFyYzJaN2xMeHRKaTB2ZjFCZUFTVlJYVnAxNEpIcHc?oc=5",
+    "date": "2026-12-10",
+    "lang": "ko"
+   },
+   {
+    "title": "Particle Control Is Biggest Hurdle for HBM Hybrid Bonding",
+    "source": "THE ELEC, Korea Electronics Industry Media",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iTmI5ZDd2VThoQ0dhamJ1Umk3VmhNc1ZxVHJ1ek9YdDBxSFc5YWMxdlA3SEJTMDduc196UnJENDdoVVVja2lwQ3hZcEdGb3Z4Sm9nQ2FzM2JKZEIxUkVBYWg3bURNb0E?oc=5",
+    "date": "2026-12-09",
+    "lang": "en"
+   },
+   {
+    "title": "Semiconductor ICP-MS Systems Market Report, 2027-2036",
+    "source": "SNS Insider",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMGpFTWlPbG1WOUZONXF5RzBfZl9NdHlfWGkxV2pWMmdraFlmLUJUMmppS0lMMVJNWmFmd0wyOUdNWlV4UTBLVWZQVzRtRFpJUEdqSWY5OTVZVjN2Y2J3d0JSa1poTVlBZnpxZ3AtcHdCOC1aNUtsRGFXWTJWaFlPUFd3?oc=5",
+    "date": "2026-12-09",
+    "lang": "en"
+   },
+   {
+    "title": "SiC 웨이퍼 가공 시장 조사: 규모 추이, 성장률 14.4%, 최신 업계 동향 2026-2032｜QYResearch",
+    "source": "note",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40NU9ZX0tjVThLLVF6RmlqQWRIQUVaSXdQeUdQVzVNNmVqc0VuWVdVT3FKaEtpMi1yTEVmRDVHTHRaZFU1THcxNC1sdGhMcHBDamR4RjRHUi1mdDdKTzdv?oc=5",
+    "date": "2026-12-09",
+    "lang": "ko"
+   },
+   {
+    "title": "\"HBM 하이브리드 본딩, 파티클 제어가 최대 난제\"",
+    "source": "디일렉",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aNTZzdEt4MTlvRXY3RE1TTkRpc0taaXdGaXc2M1RxWkN6clM0bHVhMVpoQVRoRzdPR3lNT1pnUGdQZEFVQ04wZGRIWGpTc0w5WWlnenJhUWYxSi1lcFdsWk4zSnk2UQ?oc=5",
+    "date": "2026-12-09",
+    "lang": "ko"
+   },
+   {
+    "title": "코스텍시스, 글로벌 반도체 기업 10여곳과 NDA…초정밀 구리 필러 샘플 공급",
+    "source": "이투데이",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5veEw5b2Y2aTJiN3haWFJUcDZneVRLSGFwNTNfNkxSQVlzZV9CRThfMVJNdDRWekNsT3NRd2l2aDBKcktwMXFOWk5IQS01QVl6SlkxVw?oc=5",
+    "date": "2026-12-08",
+    "lang": "ko"
+   }
+  ]
+ }
+}
