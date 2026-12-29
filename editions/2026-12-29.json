@@ -1,0 +1,651 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T12:11+09:00",
+ "summary": "첨단 노드 Cu CMP와 결함 제어의 경계",
+ "theme": "Post-CMP 세정과 잔류 입자 제거",
+ "day": 12,
+ "total_days": 22,
+ "rows": [
+  {
+   "name": "TSMC",
+   "code": "TSM",
+   "price": 348.0299987792969,
+   "chg": -0.022977385203370462,
+   "cap": 1805.0482176,
+   "cur": "$"
+  },
+  {
+   "name": "ASML",
+   "code": "ASML",
+   "price": 1402.1099853515625,
+   "chg": 4.2817576729960365,
+   "cap": 540.39805952,
+   "cur": "$"
+  },
+  {
+   "name": "Intel",
+   "code": "INTC",
+   "price": 58.439998626708984,
+   "chg": 2.4005588561603117,
+   "cap": 310.608592896,
+   "cur": "$"
+  },
+  {
+   "name": "SK Hynix",
+   "code": "000660",
+   "price": 1173000.0,
+   "chg": 3.439153439153439,
+   "cap": 827168.288407552,
+   "cur": "₩"
+  },
+  {
+   "name": "Samsung",
+   "code": "005930",
+   "price": 180500.0,
+   "chg": 1.0072747621712368,
+   "cap": 1175402.894589952,
+   "cur": "₩"
+  },
+  {
+   "name": "AMAT",
+   "code": "AMAT",
+   "price": 303.989990234375,
+   "chg": 2.174644212024964,
+   "cap": 239.2788992,
+   "cur": "$"
+  }
+ ],
+ "tocs": [
+  null
+ ],
+ "notices": [],
+ "data": {
+  "edition_summary": "첨단 노드 Cu CMP와 결함 제어의 경계",
+  "market_insight": {
+   "headline": "선단 공정 Cu CMP 스텝 증가와 소재 사이클",
+   "bullets": [
+    "**공정 스텝 증가** — 선단 노드 전이로 웨이퍼당 Cu CMP 스텝이 확대되며 ==슬러리 소모량 구조적 증가==.",
+    "**장비와 소재의 디커플링** — 설비 투자 사이클 변동에도 가동률에 연동되는 연마재 수요는 견고함 유지.",
+    "**미세 결함 허용치 축소** — 입자 분산 안정제와 세정 제어가 선단 수율의 핵심 변수로 부상."
+   ],
+   "longread": {
+    "title": "설비 증설 둔화의 이면: Cu CMP 스텝 증가가 만드는 소재의 시간",
+    "dek": "웨이퍼 투입량의 정체 속에서도 단위 면적당 배선 층수와 CMP 반복 횟수는 비가역적으로 늘어납니다.",
+    "paragraphs": [
+     "시장은 파운드리와 메모리 설비 투자 사이클의 속도 조절에 주목하며 장비 수주 잔고를 주시하지만, 연마 소재의 공급 역학은 다른 궤적을 그립니다. 선단 노드로의 진입과 AI 가속기용 다층 배선화는 웨이퍼 1매당 요구되는 Cu CMP 스텝 수를 가파르게 증가시키고 있습니다. 장비 반입이 둔화되더라도 라인이 가동되는 한 슬러리와 디스크 같은 연마재의 단위 웨이퍼 소모량은 늘어나는 구조적 분리가 발생합니다.",
+     "배선 피치가 극도로 미세화됨에 따라 단순 평탄화를 넘어 다층 인터커넥트의 결함 제어가 수율의 결정 인자로 이동했습니다. 미세 입자 현탁 분산제 시장의 성장은 연마 입자의 자발적 응집을 방지하고 제타 전위를 정밀 제어하려는 제조사들의 절박한 요구를 대변합니다. **콜로이드** 계면에서의 안정성이 무너져 발생하는 단 하나의 마이크로스크래치가 칩 전체의 치명적 쇼트를 유발하기 때문입니다.",
+     "패드 컨디셔너 디스크와 경질 패드의 기계적 물성 역시 소모품의 지위를 넘어 공정 윈도우를 정의하는 핵심 변수로 격상되고 있습니다. 패드 아스페리티의 미세 접촉 압력 분포와 다이아몬드 디스크의 마모 균일성은 슬러리 입자가 연마 계면에 진입하는 동역학적 유효 거동을 좌우합니다. 결국 고수익 슬러리 포뮬레이션의 가치는 독립된 화학적 조성이 아니라 패드 및 디스크와의 계면 트라이볼로지 최적화에서 완성됩니다.",
+     "그러나 이 모든 구조적 성장의 명제는 첨단 패키징 및 대체 배선 기술의 급격한 공정 간소화가 일어나지 않는다는 전제에 의존합니다. 만약 ==차세대 인터커넥트 아키텍처==의 재편으로 배선 층수가 통합되거나, 하이브리드 본딩 공정의 결함 허용치가 화학적 잔류물 규제로 인해 극단적으로 제한되어 건식 에칭 공정으로 우회될 경우, 단위 웨이퍼당 슬러리 소비량 증가율은 급격히 둔화될 수밖에 없습니다."
+    ],
+    "pull_quote": "장비 주문의 속도가 둔화되는 구간에서도 웨이퍼당 배선 적층과 평탄화 스텝의 절대적 시간은 축소되지 않는다.",
+    "watch": [
+     "선단 파운드리 공정별 Cu 배선 층수 및 CMP 통과 횟수 변화",
+     "미세 입자 분산제 및 계면활성제 규제 동향",
+     "하이브리드 본딩 도입 속도에 따른 평탄화 요구 스펙 변화"
+    ]
+   }
+  },
+  "industry_needs": [
+   {
+    "need": "다층 배선 Cu CMP 결함 제어",
+    "pain": "노드 미세화로 스크래치 허용치가 줄어 고제거율과 저결함 양립 난망",
+    "refs": [
+     3,
+     10
+    ]
+   },
+   {
+    "need": "하이브리드 본딩 초평탄화",
+    "pain": "금속과 유전체 간 단차 극소화와 표면 잔류물 제어 압박",
+    "refs": [
+     7,
+     9
+    ]
+   },
+   {
+    "need": "슬러리 분산 안정성 확보",
+    "pain": "장기 보관 및 순환 시 연마 입자 응집으로 인한 치명적 결함 발생",
+    "refs": [
+     2
+    ]
+   }
+  ],
+  "cmp_tech": [
+   {
+    "tag": "선단 배선 평탄화",
+    "title": "선단 노드 구리 배선 **Cu CMP** 기술과 계면 화학",
+    "lede": "인터커넥트 다층화에 따른 Cu CMP 스텝 증가와 미세 디싱 제어 메커니즘을 분석합니다.",
+    "points": [
+     {
+      "label": "배경",
+      "text": "선단 노드 배선 적층 가속화로 웨이퍼당 Cu CMP 스텝 지속 증가."
+     },
+     {
+      "label": "핵심 기술",
+      "text": "착화제와 산화제 밸런싱을 통한 표면 패시베이션 피막 제어."
+     },
+     {
+      "label": "효과",
+      "text": "연마 선택비 확보로 디싱 및 에로전 억제 및 결함 최소화."
+     },
+     {
+      "label": "시사점",
+      "text": "고선택비 및 저결함 슬러리 설계가 소모품 수명과 수율 결정."
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "2035년",
+      "label": "시장 성장 전망 시점"
+     }
+    ],
+    "refs": [
+     3,
+     5,
+     10
+    ],
+    "players": [
+     {
+      "name": "Kinik",
+      "role": "소재",
+      "activity": "다이아몬드 디스크 공급 및 시장 확대 추진",
+      "refs": [
+       5
+      ]
+     },
+     {
+      "name": "AMAT",
+      "role": "장비",
+      "activity": "첨단 노드용 CMP 장비 및 공정 솔루션 공급",
+      "refs": [
+       10
+      ]
+     }
+    ],
+    "longread": {
+     "title": "Cu CMP의 화학역학적 평형: 산화 피막 형성과 착화 용해의 역학",
+     "dek": "구리 표면의 화학적 개질과 기계적 탈락 속도가 일치하지 않을 때 결함은 필연적으로 발현됩니다.",
+     "paragraphs": [
+      "구리 배선 CMP의 본질은 산화제에 의해 형성된 취약한 표면 산화 피막을 슬러리 내 착화제가 킬레이트화하여 기계적으로 제거 가능한 층으로 바꾸는 화학-기계적 연속 반응입니다. 산화 속도가 기계적 연마 속도를 초과하면 배선 중심부의 화학적 침식이 심화되어 디싱이 발생하고, 반대로 기계적 마모가 산화막 형성 속도를 앞지르면 구리 결정립계가 손상되며 거칠기와 결함이 급증합니다. 따라서 착화제와 부식 억제제의 흡착 동역학을 활성화 에너지 장벽 수준에서 정밀 제어해야 합니다.",
+      "패드와 컨디셔너 디스크의 계면 트라이볼로지는 이러한 화학 반응 층에 가해지는 기계적 전단 응력을 국소적으로 균일하게 분배하는 역할을 수행합니다. 다이아몬드 디스크로 재생된 패드 아스페리티는 접촉 영역에서 유체역학적 슬러리 필름 두께를 결정하며, 이는 연마 입자가 배선 표면과 충돌하는 미세 접촉 압력의 변동성을 제어합니다. 디스크 마모 패턴의 불균일성은 패드 기공 폐색을 유발해 연마 균일도를 훼손하므로 정밀한 컨디셔닝이 요구됩니다.",
+      "선단 노드에서 Cu CMP 스텝의 증가는 단위 공정의 결함 전이 위험을 누적적으로 확대시킵니다. 금속 배선 간 절연막 두께가 얇아질수록 아주 미세한 연마 슬러리 응집체조차도 층간 단락이나 절연 파괴 불량을 일으키는 결정적 인자로 작용합니다. 결국 차세대 슬러리는 높은 구리 제거 속도를 유지하면서도 배리어 금속 대비 극단적인 선택비를 달성하고, 린스 단계에서 잔류 착화물이 남지 않는 **계면 정화 메커니즘**을 확립해야 합니다.",
+      "이러한 Cu CMP 고도화 논리는 그러나 루테늄이나 몰리브덴 같은 ==대체 배선 금속==이 Cu 인터커넥트를 최하단 금속층에서 완전히 배제하는 시나리오가 현실화될 경우 부분적으로 무력화될 수 있습니다. 배리어리스 신소재 금속의 적용은 Cu CMP 스텝 수를 구조적으로 축소시키며, 슬러리 조성 역시 부식 억제제 중심의 구리 화학에서 강산화성 금속 연마 메커니즘으로 급격한 기술 전이를 요구하게 될 것입니다."
+     ],
+     "pull_quote": "화학적 착화 속도와 패드 전단력의 불균형은 나노미터 스케일의 디싱과 금속 결정립 손상으로 직결된다.",
+     "watch": [
+      "선단 노드 최하단 배선의 Ru 및 Mo 대체 적용 속도",
+      "BTA 대체 친환경 Cu 부식 방지제 흡착 거동",
+      "패드 컨디셔닝 디스크 다이아몬드 마모율 및 수명 데이터"
+     ]
+    },
+    "diagram": {
+     "title": "선단 Cu 다층 배선 평탄화 계면",
+     "abrasive": "Colloidal Silica",
+     "pad": "Hard Polyurethane Pad",
+     "polish_stop_after": 1,
+     "layers": [
+      {
+       "name": "과잉 Cu 박막",
+       "material": "Cu",
+       "role": "벌크 제거층",
+       "thickness": 0.5,
+       "remove": true
+      },
+      {
+       "name": "확산 방지막",
+       "material": "TaN",
+       "role": "연마 정지막",
+       "thickness": 0.03,
+       "remove": true
+      },
+      {
+       "name": "Cu 배선",
+       "material": "Cu",
+       "host": "SiO2",
+       "pattern": "inlaid",
+       "dishing": true,
+       "role": "신호 배선층",
+       "thickness": 0.3
+      },
+      {
+       "name": "식각 정지막",
+       "material": "SiCN",
+       "role": "절연 및 보호",
+       "thickness": 0.03
+      },
+      {
+       "name": "실리콘 기판",
+       "material": "Si",
+       "role": "지지 기판",
+       "thickness": 750.0
+      }
+     ],
+     "caption": "구리 벌크 연마와 확산 방지막 제거 단계에서 나타나는 **연마 선택비** 차이와 배선 디싱 구조 단면."
+    }
+   },
+   {
+    "tag": "이종 집적 접합",
+    "title": "하이브리드 본딩을 위한 **Cu-유전체** 동시 평탄화",
+    "lede": "AI 시대 첨단 패키징을 위한 하이브리드 본딩 계면의 극저단차 구현과 무결함 CMP 요구 분석.",
+    "points": [
+     {
+      "label": "배경",
+      "text": "이종 집적을 위한 다이-투-웨이퍼 하이브리드 본딩 기술 채택 가속."
+     },
+     {
+      "label": "핵심 기술",
+      "text": "Cu 패드와 절연막 간 1nm 미만의 극소 리세스 및 평탄도 제어."
+     },
+     {
+      "label": "효과",
+      "text": "열처리 시 구리 열팽창을 통한 무공극 금속-금속 직접 접합 달성."
+     },
+     {
+      "label": "시사점",
+      "text": "잔류 입자 제거 및 정밀 연마 단차 제어가 본딩 수율의 절대 조건."
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "2026-2032",
+      "label": "시장 전망 분석 기간"
+     }
+    ],
+    "refs": [
+     7,
+     9,
+     10
+    ],
+    "players": [
+     {
+      "name": "TSMC",
+      "role": "소자",
+      "activity": "하이브리드 본딩 기반 선단 패키징 공정 적용 확대",
+      "refs": [
+       7,
+       10
+      ]
+     },
+     {
+      "name": "Samsung",
+      "role": "소자",
+      "activity": "AI 반도체 및 메모리용 하이브리드 본딩 공정 개발",
+      "refs": [
+       7,
+       10
+      ]
+     },
+     {
+      "name": "SK Hynix",
+      "role": "소자",
+      "activity": "차세대 메모리 적층용 하이브리드 본딩 기술 연구",
+      "refs": [
+       7
+      ]
+     }
+    ],
+    "longread": {
+     "title": "원자 단위의 접촉면: 하이브리드 본딩 CMP가 요구하는 극한의 계면 평탄도",
+     "dek": "구리와 절연체의 기계화학적 마모 속도를 일치시키는 것은 본딩 공정의 물리적 전결 조건입니다.",
+     "paragraphs": [
+      "하이브리드 본딩은 배선 범프를 배제하고 유전체와 금속을 단일 평면에서 원자 단위로 밀착시키는 차세대 접합 공정입니다. 이 공정의 성패는 CMP 직후 구리 패드의 단차 형상에 달려 있습니다. 상온에서 유전체 표면이 먼저 수소 결합으로 접합된 후 후속 열처리 과정에서 구리의 열팽창을 이용해 무공극 금속 결합을 형성해야 하므로, CMP 후 Cu 패드는 수 나노미터 이하의 정밀한 오목 형상으로 통제되어야 합니다.",
+      "리세스가 지나치게 깊으면 열팽창 후에도 접촉되지 않아 단선 결함이 발생하고, 구리가 유전체보다 돌출되면 유전체 간 계면 접합을 방해하여 거대한 보이드가 형성됩니다. 이를 달성하기 위해 슬러리는 연질 금속인 Cu와 고경도 무기 유전체 사이의 제거 속도를 동일화하거나, 구리 표면에서 자가제한적 패시베이션 피막을 형성하여 기계적 연마가 특정 수준에 도달했을 때 연마를 중단시키는 선택적 첨가제를 포함해야 합니다.",
+      "또한 하이브리드 본딩은 단 1개의 수십 나노미터 잔류 입자만으로도 수십 마이크로미터 반경의 접합 결손을 유발합니다. 이는 기존 프론트엔드 CMP의 결함 기준보다 훨씬 엄격한 세정성과 입자 탈착 제어를 요구합니다. 슬러리 입자가 연마 후 기판 표면의 반데르발스 힘과 정전기적 인력을 극복하고 완전 탈착되도록 유도하는 **계면 동역학 제어**가 슬러리 기술의 핵심 축으로 부상했습니다.",
+      "그러나 이러한 CMP 초정밀 제어 기반의 하이브리드 본딩 접근법은 ==저온 가압 접합 신소재==나 기계적 컴플라이언스를 지닌 전도성 접착층이 도입되어 표면 단차를 물리적으로 흡수할 수 있게 된다면, 엄격한 CMP 단차 제어와 결함 관리 비용 부담으로 인해 대체 기술에 밀려날 위험성을 내포하고 있습니다."
+     ],
+     "pull_quote": "하이브리드 본딩에서 슬러리의 임무는 단순 연마가 아니라 원자 스케일 열팽창 공간을 재단하는 일이다.",
+     "watch": [
+      "다이-투-웨이퍼 하이브리드 본딩 계면 결함률 추이",
+      "Cu 리세스 깊이 인라인 정밀 계측 기술 도입",
+      "본딩 전 잔류 입자 제거를 위한 후세정 화학 약액 성능"
+     ]
+    },
+    "diagram": {
+     "title": "하이브리드 본딩 접합 계면 단면",
+     "abrasive": "Ultra-fine Silica",
+     "pad": "Rigid Polyurethane Pad",
+     "polish_stop_after": 0,
+     "layers": [
+      {
+       "name": "Cu 잔류층",
+       "material": "Cu",
+       "role": "표면 평탄화 제거",
+       "thickness": 0.3,
+       "remove": true
+      },
+      {
+       "name": "접합 Cu 패드",
+       "material": "Cu",
+       "host": "SiO2",
+       "pattern": "inlaid",
+       "dishing": true,
+       "role": "직접 접합 패드",
+       "thickness": 0.8
+      },
+      {
+       "name": "확산 방지 절연층",
+       "material": "SiCN",
+       "role": "절연 및 본딩 지지",
+       "thickness": 0.05
+      },
+      {
+       "name": "실리콘 기판",
+       "material": "Si",
+       "role": "소자 지지층",
+       "thickness": 50.0
+      }
+     ],
+     "caption": "하이브리드 본딩 직전 Cu 패드의 나노급 리세스와 유전체 표면의 **초평탄화 계면** 단면 구조."
+    }
+   }
+  ],
+  "papers": [
+   {
+    "toc": {
+     "problem": "티타늄 난삭재 친환경 평탄화",
+     "approach": "실리카 및 구연산 기반 친환경 슬러리",
+     "outcome": "초저조도와 고제거율 동시 달성",
+     "outcome_figure": "MRR 20.25 μm/h, Ra 3.167 nm"
+    },
+    "points": [
+     {
+      "label": "문제",
+      "text": "Ti-6Al-4V 합금 연마의 난삭성과 기존 유해 화학물질 의존성."
+     },
+     {
+      "label": "접근",
+      "text": "콜로이달 실리카, 과산화수소, 구연산을 조합한 친환경 슬러리 적용."
+     },
+     {
+      "label": "결과",
+      "text": "MRR 20.25 μm/h, Sa 0.00528 μm, Ra 3.167 nm 달성."
+     },
+     {
+      "label": "시사점",
+      "text": "표면 산화와 착화 용해 결합으로 변질층의 기계적 박리 촉진."
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "20.25 μm/h",
+      "label": "재료 제거율 (MRR)"
+     },
+     {
+      "value": "0.00528 μm",
+      "label": "최소 면 조도 (Sa)"
+     },
+     {
+      "value": "3.167 nm",
+      "label": "프로파일 조도 (Ra)"
+     }
+    ],
+    "review": {
+     "verdict": "친환경 착화제와 산화제 조합으로 난가공 금속의 기계화학적 박리 메커니즘을 명확히 규명한 연구.",
+     "strengths": [
+      "과산화수소 산화와 구연산 프로톤 용해 및 Al3+ 착화 배위 메커니즘을 분광 및 전기화학 분석으로 입증.",
+      "단일 친환경 슬러리 조성으로 고제거율(20.25 μm/h)과 저조도(Ra 3.167 nm)의 동시 구현 증명."
+     ],
+     "limits": [
+      "반도체 선단 공정 대비 절대 조도 수준이 다소 높아 나노 스케일 배선 CMP에 직접 대입하기에는 한계 존재.",
+      "초록 상에 연마 후 잔류 연마 입자의 세정성 및 결함(Defect) 평가 데이터가 명시되지 않음."
+     ],
+     "for_us": "본 논문에서 확인된 구연산 기반의 양이온 착화 배위 및 프로톤 용해 메커니즘을 배리어 메탈(Ti 계열) 슬러리 설계에 참조할 수 있습니다. 유해 첨가제를 배제하고 과산화수소와 유기산 농도 밸런스를 통해 표면 반응 변질층 두께를 서브나노 단위로 제어하는 실험을 우선 검증해야 합니다. 콜로이달 실리카 입자의 크기 및 제타 전위 제어를 병행하여 고제거율 환경에서 표면 스크래치를 억제하는 상관관계를 확립할 필요가 있습니다."
+    },
+    "title": "Mechanism-Informed Sustainable Chemical Mechanical Polishing for Concurrent Surface Quality Enhancement and Efficient Material Removal",
+    "journal": "International Journal of Lightweight Materials and Manufacture",
+    "year": "2026",
+    "doi": "10.1016/j.ijlmm.2026.12.009",
+    "authors_list": [
+     "Pham Van Trinh",
+     "Le Thi Phuong Thanh",
+     "Nguyen Minh Quang"
+    ],
+    "corresponding_display": "Nguyen Minh Quang",
+    "corresponding_label": "Corresponding",
+    "affiliation": "Hanoi University of Industry",
+    "cited_by": 0,
+    "openalex": "https://openalex.org/W7254803007",
+    "verified": true
+   }
+  ],
+  "study": {
+   "why_it_matters": [
+    {
+     "label": "세정성 극대화",
+     "text": "잔류 연마 입자와 금속 오염은 후속 공정 단락과 본딩 보이드를 유발하는 직접적 원인."
+    },
+    {
+     "label": "표면 전위 제어",
+     "text": "세정액 화학 조성을 통해 웨이퍼와 입자 간 정전기적 반발력을 형성해야 재흡착 차단."
+    }
+   ],
+   "concept": {
+    "title": "DLVO 이론 기반의 입자-기판 정전 상호작용과 세정 메커니즘",
+    "equation": "V_total = V_vdW + V_EDL = - (A * R) / (6 * H) + 2 * pi * epsilon * R * zeta_1 * zeta_2 * ln(1 + exp(-kappa * H))",
+    "equation_note": "반데르발스 인력과 전기이중층 척력의 합으로 세정액 pH 및 이온 강도에 따른 총 계면 포텐셜 에너지를 결정.",
+    "points": [
+     {
+      "label": "의미",
+      "text": "세정액 pH를 조절해 기판과 입자 제타 전위를 모두 음(-)으로 유도하여 반발력 극대화."
+     },
+     {
+      "label": "한계",
+      "text": "이종 재료가 공존하는 계면에서는 국소 전하 차이로 단일 pH 조건 하 완전 척력 유도 불가."
+     },
+     {
+      "label": "확장",
+      "text": "계면활성제를 도입하여 입체 장애 반발력을 부여함으로써 세정 마진을 확장."
+     }
+    ],
+    "curve": {
+     "title": "세정액 pH에 따른 입자-기판 계면 총 상호작용 에너지 장벽",
+     "shape": "sigmoid",
+     "x_label": "세정액 pH",
+     "y_label": "정전 반발 에너지 장벽 (kT)",
+     "regions": [
+      {
+       "from": 0.0,
+       "to": 0.3,
+       "label": "인력 지배 (재흡착)"
+      },
+      {
+       "from": 0.3,
+       "to": 0.7,
+       "label": "전위 역전 및 전이"
+      },
+      {
+       "from": 0.7,
+       "to": 1.0,
+       "label": "정전 척력 포화 (탈착)"
+      }
+     ],
+     "marks": [
+      {
+       "at": 0.35,
+       "label": "등전점 (IEP)"
+      },
+      {
+       "at": 0.75,
+       "label": "최적 세정 pH"
+      }
+     ],
+     "caption": "pH 상승에 따라 제타 전위 음전하가 극대화되며 입자 재부착 에너지 장벽이 형성되는 **계면 반발 전이 곡선**."
+    },
+    "diagram": null
+   },
+   "readings": [
+    {
+     "focus": "나노 입자의 흡입 경로 및 생체 내 산화 스트레스 유발 독성 기전을 파악하여 **슬러리 제조 안전성** 확보.",
+     "title": "The potential risks of nanomaterials: a review carried out for ECETOC.",
+     "journal": "Particle and Fibre Toxicology",
+     "year": "2006",
+     "doi": "10.1186/1743-8977-3-11",
+     "authors_list": [
+      "Paul J. A. Borm",
+      "David J. Robbins",
+      "Stephan Haubold",
+      "Thomas A. J. Kuhlbusch",
+      "Heinz J. Fissan",
+      "Ken Donaldson",
+      "Roel P. F. Schins",
+      "Vicki Stone",
+      "Wolfgang G. Kreyling",
+      "Jürgen M. Lademann",
+      "Jean Krutmann",
+      "David B. Warheit",
+      "Eva Oberdörster"
+     ],
+     "corresponding_display": "Paul J. A. Borm",
+     "corresponding_label": "Corresponding",
+     "affiliation": "Zuyd University of Applied Sciences",
+     "cited_by": 1636,
+     "openalex": "https://openalex.org/W2130538711",
+     "verified": true,
+     "type": "Seminal",
+     "authors": "Paul J. A. Borm et al."
+    },
+    {
+     "focus": "공역 미세다공성 고분자(CMP)의 다공성 골격과 화학적 흡착 특성을 살펴 **입자 트랩 메커니즘** 기초 이해.",
+     "title": "Advances in Conjugated Microporous Polymers",
+     "journal": "Chemical Reviews",
+     "year": "2020",
+     "doi": "10.1021/acs.chemrev.9b00399",
+     "authors_list": [
+      "Jet‐Sing M. Lee",
+      "Andrew Ian Cooper"
+     ],
+     "corresponding_display": "Andrew Ian Cooper",
+     "corresponding_label": "Corresponding",
+     "affiliation": "University of Liverpool",
+     "cited_by": 1466,
+     "openalex": "https://openalex.org/W3003716272",
+     "verified": true,
+     "type": "Review",
+     "authors": "Jet‐Sing M. Lee et al."
+    }
+   ],
+   "patents": [
+    {
+     "key_claim": "특정 고분자 구조 단위와 도데실황산암모늄 또는 폴리글리세롤 라우릴 에테르 계면활성제를 포함하는 **연마 후 표면 처리 조성물** 청구.",
+     "number": "JP7645682B2",
+     "title": "Surface treatment composition, method for producing surface treatment …",
+     "assignee": "株式会社フジミインコーポレーテッド",
+     "year": "2021",
+     "verified": true
+    },
+    {
+     "key_claim": "금속 함유층의 제거성과 방식성을 양립시키며 후속 처리액 용해성을 보장하는 **반도체 디바이스용 처리액** 구성 청구.",
+     "number": "TWI923610B",
+     "title": "Treating liquid and method for treating subject",
+     "assignee": "日商富士軟片股份有限公司",
+     "year": "2020",
+     "verified": true
+    }
+   ],
+   "plan": [
+    {
+     "time": "08:30",
+     "minutes": 20,
+     "task": "DLVO 이론 수식 검토 및 세정액 pH별 Cu/SiO2/실리카 제타 전위 문헌 매핑"
+    },
+    {
+     "time": "08:50",
+     "minutes": 25,
+     "task": "특허 T1, T2의 계면활성제 복합화 원리와 후세정 약액 조성 비교 분석"
+    },
+    {
+     "time": "09:15",
+     "minutes": 15,
+     "task": "문헌 R1의 나노 입자 거동 바탕으로 사내 슬러리 분산 및 세정 실험 안전 수칙 점검"
+    }
+   ],
+   "self_check": [
+    {
+     "q": "Post-CMP 세정에서 용액의 pH가 실리카 입자와 산화막 기판의 탈착에 미치는 정전기적 영향은?",
+     "a": "알칼리 조건에서 실리카 입자와 산화막 표면 모두 강한 음의 제타 전위를 형성하여 전기이중층 간 강력한 정전 척력이 발생해 입자 탈착을 유도합니다."
+    },
+    {
+     "q": "특허 T1에서 폴리글리세롤 라우릴 에테르나 음이온성 계면활성제가 표면 처리액에 도입되는 주된 기능은?",
+     "a": "연마 후 기판 표면 및 잔류 입자에 흡착하여 정전기적 반발력과 입체 장애를 부여함으로써 입자의 재흡착을 차단하는 역할을 합니다."
+    },
+    {
+     "q": "Cu 배선이 노출된 기판의 후세정 시 단순 고알칼리 세정액 적용이 제한되는 물리화학적 이유는?",
+     "a": "구리 표면의 갈바닉 부식 및 화학적 산화 침식이 발생하여 배선 단차 손상과 금속 이온 오염 결함을 유발하기 때문입니다."
+    }
+   ],
+   "theme": "Post-CMP 세정과 잔류 입자 제거"
+  },
+  "news": [
+   {
+    "title": "인천TP, ‘레전드 50+ 2.0’으로 반도체 후공정 기업 매출·수출 확대",
+    "source": "중앙뉴스타임스",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKNmZRbjluMzdMLUxWaThHcGNXWlVFeGJ3Rkt5QTlmX3JsZnVTcTVWTWZOLXVhNTR5eC1hTlpVQzFKMXo5MjdVRTZST1dRTk9QQzFEX3YwbnZzTU9HMXlnUHJrT00?oc=5",
+    "date": "2026-12-29",
+    "lang": "ko"
+   },
+   {
+    "title": "Fine Particle Suspension Dispersants Market Advances on Wafer Fabrication Expansion Through 2035",
+    "source": "IndexBox",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSURkZk9fdlBmUzZoRGZ2dUZXbF9xdzlKLWVfbVNvb1BldkM2RWxYaWxSTUc5UWdrVDNzR05admpTcnQ0VzFpd05kLTJFSDA3dGY5Ulowbmlyb1owMDRVSE9taFdnenpIS1ZhaUpEZTE2YUpZaE5feUdjbFFlUFZlbWhBeTdmQlloajlrMHJnclRyeDJyZnRuZGNjZ3AwOXl3UHUyV3ctNlNTbDV0X3pNLVRIWHZKckEtRkEyVGN5S2ZSSDZP?oc=5",
+    "date": "2026-12-28",
+    "lang": "en"
+   },
+   {
+    "title": "Copper Polishing Slurries Market Growth to 2035 as Advanced Nodes Add Copper CMP Steps Per Wafer",
+    "source": "IndexBox",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVEJzU2dGc2tRb2hZUE10Z1dmRmlPdW1kck5fbzh2Q0plX0RqY0NqZWhPUkttUUh6c3k2Rmk0c1NtckRrOEF3OU03VG1tQTItT3ZranlhSVh1QXhsWlNodHZEeE9aMDZmRTU2YzdBMzdpLVRFS1FpN1Q0SHZRckl0TElpZ2ktUlBVQ3FfZ0wzX2wwbEhzR2dFWFNCV2RvT1A0VW5pWFdXcHNiX2pzdUU4VjYzbllmZEtOekZQejFJbVZyM3ct?oc=5",
+    "date": "2026-12-27",
+    "lang": "en"
+   },
+   {
+    "title": "[마켓인]회수 집중한 한앤코, 투자 속도낸 IMM…엇갈린 대형 사모펀드 전략",
+    "source": "이데일리",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN3E2dmREdDE1WU5ORnl2akZ5YXVHVVYxNHBxMEZCVTJJbkMzSkUyV2cxYkhqS3dhNm9CNnlVaTMxTnF6SW02WG1FRFpZS3lla0M4MmxHQjkwdjhpb3cwcG5mcjlCN3VXRnVmbHdTa0RhUl9FQVRzdEo5Q2gzMmVraQ?oc=5",
+    "date": "2026-12-24",
+    "lang": "ko"
+   },
+   {
+    "title": "Taiwan firm Kinik sees wider market for diamond discs",
+    "source": "Taiwan News",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FRXZBM2E1OGExdWRMSHMwZ2l1bEk0UXd2YmN0RjNmbTJEQ2hHY2QwalVDYndMamRrXzBqYm5jRzNVLWk0RTFzT3JqYzBwY0k1VzRzSU5kcng?oc=5",
+    "date": "2026-12-22",
+    "lang": "en"
+   },
+   {
+    "title": "대한민국 경질 방열 장착 패드 시장: 규모, 동향 및 2035까지의 예측",
+    "source": "IndexBox",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNmxBN1REZzJwQ3IybnlkUDJtWEROdlBfUENJRnQ2d1ZWSFJGQ1Q4Wm84U2NFeU9KcHFWTUNLQmdSY01UcTlvdGhrVW9xWTZJUUNBSm92d3R1V1drdS1sektXZmRDVGtQd2ZEQ29YN1U2R2o5YlhCVU8ydkxUOXE5a3dsaW16MGJ4aUlweFZMZHMtYkYwR055MkRNOURlMUF5LTE5S1JXTHBtQ2p0RUoybVRNSVpzQW9FSkVrMFV6Uk0?oc=5",
+    "date": "2026-12-22",
+    "lang": "ko"
+   },
+   {
+    "title": "Everyone is Competing for Hybrid Bonding: Key Trends, Benefits & Industry Applications",
+    "source": "36Kr",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40UkFZOTA3Ry1FeDY2Slg1bm1fY2ZjRHNyZ0NRMWJUZDZ2bFpWM25OelBtbE1MUnhWc3RiVHZCaHQ4elhBQVdYZW5JZjVvVjJPSlpr?oc=5",
+    "date": "2026-12-19",
+    "lang": "en"
+   },
+   {
+    "title": "GEMÜ Opens Semiconductor Cleanroom Production Line in Shanghai",
+    "source": "Machine Maker",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdUtNSUdyMWFfdTQybTVtMEdjM0xVb3lrWVJrSERMbmJ2bTE0WVdHQ1JfeTRXSHdwY1lXall5MGhoeVNWUFd1NmZjZFBBYlNrY3V0am82OHVDSWMzTGNHbFZVVVlSYkgwdEFlNGVUM2ZNRnFBU1YwLUg2WU1TbDhkaXkwM0RBdlZYRllXWDNnTjJ4S2tGMzVzZWFfTkM?oc=5",
+    "date": "2026-12-18",
+    "lang": "en"
+   },
+   {
+    "title": "Hybrid Bonding Market Size, Share, Latest Trends & Growth Analysis, 2026 - 2032",
+    "source": "MarketsandMarkets",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY0hXNTdpRkNSS2tCYk1Wc3B4UWFfaG5RU3JsRVhrREZUNjh2WmY2blBYTVFIYkY5SXlKQnNvaFJxQzZOamk0UVlleVR1ajZyV2E4MmlraldnM0lGQzIyNHVRSmlkZG5hSzFKQ01BZWtnS1l6Y2gwZTI3U1VVQXRhaGxDYUo0dEZIcEU4?oc=5",
+    "date": "2026-12-18",
+    "lang": "en"
+   },
+   {
+    "title": "Leading-Edge Processes For The AI Era",
+    "source": "Semiconductor Engineering",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50XzVHRkFGck1NOUY0dVZKN0RvVVpNSFo2Wkt5ektIWFVmS3JzWHBVaVdqalVlRTJVSk9JQ2xGazdJSUFtb2Q4UHFTTDVGMWtCMGJNWENBWHV2WThrdXdxMEh5VFVaY0lHbmpBLW5YOWdJN3Bl?oc=5",
+    "date": "2026-12-17",
+    "lang": "en"
+   }
+  ]
+ }
+}
