@@ -1,0 +1,616 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T10:32+09:00",
+ "summary": "메모리 주가 조정과 CMP 공정의 계면 동역학",
+ "theme": "엔드포인트 검출: 광학·마찰·와전류",
+ "day": 13,
+ "total_days": 22,
+ "rows": [
+  {
+   "name": "TSMC",
+   "code": "TSM",
+   "price": NaN,
+   "chg": NaN,
+   "cap": 1776.833789952,
+   "cur": "$"
+  },
+  {
+   "name": "ASML",
+   "code": "ASML",
+   "price": NaN,
+   "chg": NaN,
+   "cap": 530.05729792,
+   "cur": "$"
+  },
+  {
+   "name": "Intel",
+   "code": "INTC",
+   "price": NaN,
+   "chg": NaN,
+   "cap": 305.612488704,
+   "cur": "$"
+  },
+  {
+   "name": "SK Hynix",
+   "code": "000660",
+   "price": 1117000.0,
+   "chg": -3.457216940363008,
+   "cap": 787678.614257664,
+   "cur": "₩"
+  },
+  {
+   "name": "Samsung",
+   "code": "005930",
+   "price": 176400.0,
+   "chg": -2.5952512424075094,
+   "cap": 1148704.035700736,
+   "cur": "₩"
+  },
+  {
+   "name": "AMAT",
+   "code": "AMAT",
+   "price": NaN,
+   "chg": NaN,
+   "cap": 234.595500032,
+   "cur": "$"
+  }
+ ],
+ "tocs": [
+  null
+ ],
+ "notices": [
+  "뉴스 검색 결과를 가져오지 못했습니다.",
+  "특허 검색에 실패했습니다. (Google Patents 503)"
+ ],
+ "data": {
+  "edition_summary": "메모리 주가 조정과 CMP 공정의 계면 동역학",
+  "market_insight": {
+   "headline": "메모리 지수 조정기 소모품의 실질 마진 구조",
+   "bullets": [
+    "**주가 동반 하락** — SK Hynix와 Samsung의 주가 조정은 단기 수요 우려를 반영하나 ==소모품 수요는 유지==됨.",
+    "**스텝 수 증가 효과** — 고단화 및 다층화 구조 확대로 웨이퍼당 CMP 스텝 수는 구조적으로 증가하는 추세임.",
+    "**슬러리 선택성 압박** — 디바이스 마진 축소 국면에서 슬러리의 제거율과 선택비 최적화 압력이 가중됨."
+   ],
+   "longread": {
+    "title": "주가 급락의 이면: 설비 증설 정체와 슬러리 소모량의 괴리",
+    "dek": "SK Hynix와 Samsung의 동반 약세 국면에서 장비와 소재에 가해지는 상반된 압력",
+    "paragraphs": [
+     "삼성전자(-2.60%)와 SK하이닉스(-3.46%)의 주가 하락은 거시 경제 환경 악화와 메모리 수요 피크아웃 우려를 선반영한 결과로 해석된다. 그러나 증설 사이클의 속도 조절이 곧바로 슬러리 소모량의 감소로 이어지는 것은 아니다. 설비 투자가 정체되더라도 고단화된 수직 적층 공정과 미세 배선 구조 도입은 웨이퍼 한 장당 요구되는 CMP 연마 횟수를 늘리는 요인이다.",
+     "웨이퍼당 통과 스텝 수가 늘어날수록 장비 제조사보다 슬러리 제조사의 방어력이 돋보이는 역전 현상이 나타난다. 설비 발주가 이연되는 구간에서 칩메이커는 수율 제고를 위해 고선택비와 결함 저감 특성을 지닌 프리미엄 슬러리로의 전환을 가속화한다. 이 과정에서 ==공정 마진을 방어하는 화학적 제어력==이 슬러리 공급 단가를 결정짓는 핵심 변수가 된다.",
+     "공정 관점에서는 미세화에 따른 디싱 및 침식 허용 오차가 원자 단위 수준으로 좁혀지고 있다. 슬러리 내 연마 입자의 분산 안정성과 화학적 에칭 속도가 정밀하게 통제되지 않으면 하층 절연막의 과연마로 인해 소자 특성이 열화된다. 결과적으로 다운포스를 낮추면서도 높은 제거율을 유지하는 복합 메커니즘 슬러리가 공정 원가 절감의 핵심 열쇠로 부상한다.",
+     "반대 시나리오 역시 상존한다. 매크로 충격으로 인해 팹 가동률 자체가 급격히 하향 조정될 경우, 스텝 수 증가 효과가 전체 웨이퍼 투입량 감소를 상쇄하지 못할 수 있다. 슬러리 채택 주기 지연과 기존 재고 소진 우선 정책이 현실화된다면 소재 업체의 물량과 단가가 동시에 압박받는 국면이 전개될 가능성이 존재한다."
+    ],
+    "pull_quote": "장비 증설이 멈춰도 적층 구조가 깊어지는 한 평탄화 소모품의 시계는 멈추지 않는다.",
+    "watch": [
+     "메모리 팹 가동률 조정 폭",
+     "웨이퍼당 평균 CMP 통과 횟수 변화",
+     "신규 노드 슬러리 교체 주기"
+    ]
+   }
+  },
+  "industry_needs": [
+   {
+    "need": "금속막 연마 종말점 검출 정밀도 확보",
+    "pain": "고하중 연마 시 박막 두께 편차로 변곡점 판별 실패 및 과연마 발생",
+    "refs": []
+   },
+   {
+    "need": "난가공성 기판 연마 시 친환경 산화 촉진",
+    "pain": "종래 펜톤 반응 적용 시 철 침전물 형성 및 2가/3가 철 산화환원 불균형",
+    "refs": []
+   },
+   {
+    "need": "저하중 조건하 제거율 및 결함 동시 개선",
+    "pain": "하향 압력 감소 시 제거율 저하, 압력 증가 시 표면 스크래치 급증",
+    "refs": []
+   }
+  ],
+  "cmp_tech": [
+   {
+    "tag": "와이드밴드갭 평탄화",
+    "title": "압전-펜톤 복합 기작을 활용한 **BiFeO3** 기반 SiC 연마",
+    "lede": "BiFeO3의 압전 분극 전자를 활용해 펜톤 산화환원 사이클을 유지하고 기계적 결함을 억제하는 기술",
+    "points": [
+     {
+      "label": "배경",
+      "text": "종래 펜톤 반응은 불용성 철 침전물 생성과 낮은 산화 효율로 SiC 적용에 한계 노출"
+     },
+     {
+      "label": "핵심 기술",
+      "text": "BiFeO3 입자의 능면체 페로브스카이트 압전 효과로 Fe3+ 환원을 유도해 라디칼 생성 유지"
+     },
+     {
+      "label": "효과",
+      "text": "0.287 nm 수준의 표면 거칠기 확보 및 시간당 223.6 nm 제거율 동시 달성"
+     },
+     {
+      "label": "시사점",
+      "text": "외인성 산화제 의존도를 낮추고 기계화학적 시너지를 높인 입자 설계 방향성 제시"
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "223.6 nm h−1",
+      "label": "Material Removal Rate"
+     },
+     {
+      "value": "0.287 nm",
+      "label": "Surface Roughness"
+     }
+    ],
+    "refs": [],
+    "players": [
+     {
+      "name": "삼성전자",
+      "role": "소자",
+      "activity": "차세대 전력반도체 및 복합 소재 적용 공정 라인 검토",
+      "refs": []
+     },
+     {
+      "name": "SK하이닉스",
+      "role": "소자",
+      "activity": "고경도 및 절연막 기판 연마 평탄화 요소 공정 연구",
+      "refs": []
+     }
+    ],
+    "longread": {
+     "title": "압전 촉매 계면 반응과 산화막 탈락의 동역학",
+     "dek": "기계적 응력이 화학 반응의 전자 전달을 트리거하는 자가 구동 연마 메커니즘",
+     "paragraphs": [
+      "단결정 SiC와 같은 고경도 불활성 기판은 화학적 부동태층의 형성과 제거가 공정 속도를 좌우한다. 기존 펜톤 산화 시스템은 수용액 내 전이금속 이온의 불균일 침전과 산화환원 전위 불균형으로 인해 라디칼 생성 효율이 급격히 저하되는 난점을 안고 있었다. BiFeO3 연마입자는 페로브스카이트 격자의 압전성을 통해 이 화학적 병목을 물리적으로 해소한다.",
+      "패드와 기판 사이에서 입자가 압축 응력을 받을 때 발생하는 분극 전하는 ==Fe3+를 Fe2+로 환원시키는 구동력==을 직접 제공한다. 이로 인해 슬러리 내 산소 결손 부위와 반응 활성점에서 하이드록실 라디칼 생성이 중단 없이 지속된다. 연속 생성된 고반응성 화학종은 SiC 표면의 강한 Si-C 결합을 연질의 실리카 수화물 층으로 신속히 전환한다.",
+      "산화물 생성 속도와 기계적 제거 속도가 완벽한 동역학적 평형을 이룰 때 표면 결함은 최소화된다. BiFeO3 입자는 화학 반응을 촉진하는 촉매제인 동시에 산화 생성물을 긁어내는 기계적 연마체로 작용하여 가공 변질층의 깊이를 원자 층 수준으로 제어한다. 결과적으로 연마 압력을 고압으로 올리지 않고도 높은 제거율과 거칠기 억제가 양립 가능하다.",
+      "그러나 이 메커니즘은 연마 패드의 기계적 탄성 특성과 전단 속도 변화에 극도로 민감할 수 있다. 슬러리 내 입자 응집이나 패드 유효 접촉 면적 감소로 인해 압전 유도 분극이 충분히 형성되지 않을 경우 촉매 활성이 급격히 실활되어 단순 저효율 마모로 회귀할 위험이 존재한다."
+     ],
+     "pull_quote": "기계적 압력이 전하를 생성하고 그 전하가 화학 결합을 끊어내는 자가 지속형 연마 계면.",
+     "watch": [
+      "연마 하중별 압전 촉매 활성화 임계치",
+      "슬러리 재순환 시 Fe 침전 발생 여부",
+      "SiC 결정면 방향에 따른 산화 속도 차이"
+     ]
+    },
+    "diagram": {
+     "title": "SiC 계면 산화막 평탄화 구조",
+     "abrasive": "BiFeO3",
+     "pad": "Polyurethane",
+     "polish_stop_after": 1,
+     "layers": [
+      {
+       "name": "산화 반응층",
+       "material": "SiO2",
+       "role": "표면 반응막",
+       "thickness": 0.05,
+       "remove": true
+      },
+      {
+       "name": "단결정 SiC",
+       "material": "Si",
+       "role": "소자 기판",
+       "thickness": 350.0
+      }
+     ],
+     "caption": "**압전-펜톤 계면 반응**을 통해 형성된 얇은 표면 산화막의 순차적 제거 단면."
+    }
+   },
+   {
+    "tag": "계면 검출 기술",
+    "title": "금속막 두께에 따른 **종말점 검출(EPD)** 변곡점 거동",
+    "lede": "고하중 연마 조건에서 금속 박막 두께가 EPD 신호의 민감도와 곡선 변곡점에 미치는 영향",
+    "points": [
+     {
+      "label": "배경",
+      "text": "미흡 연마는 회로 절연 파괴를 유발하고 과도 연마는 배선 단면적을 축소시킴"
+     },
+     {
+      "label": "핵심 기술",
+      "text": "High Down Force 연마 조건하 금속막 두께 편차와 EPD 신호 곡선의 변곡점 분석"
+     },
+     {
+      "label": "효과",
+      "text": "막 두께 이상 영역에서 발생하는 신호 왜곡을 방지하고 글로벌 평탄도 확보 기여"
+     },
+     {
+      "label": "시사점",
+      "text": "슬러리의 제거 속도뿐 아니라 EPD 센서의 신호 반전 구간과의 화학적 정합성 요구"
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "Optimal HDF",
+      "label": "Inflection Window"
+     }
+    ],
+    "refs": [],
+    "players": [
+     {
+      "name": "삼성전자",
+      "role": "소자",
+      "activity": "선단 공정 금속 배선 평탄화 및 EPD 수율 최적화 연구",
+      "refs": []
+     },
+     {
+      "name": "SK하이닉스",
+      "role": "소자",
+      "activity": "메모리 적층 배선 과연마 방지 공정 마진 관리",
+      "refs": []
+     }
+    ],
+    "longread": {
+     "title": "박막 두께의 경계 조건과 종말점 신호 붕괴의 역학",
+     "dek": "연마 압력과 잔여 금속막 체적이 교차하는 지점에서 발생하는 감도 손실",
+     "paragraphs": [
+      "화학기계적 연마에서 종말점 검출은 언더폴리싱에 의한 브릿지 불량과 오버폴리싱에 의한 배선 저항 급증을 동시에 차단하는 유일한 방어선이다. 광학 또는 마찰 기반 EPD 시스템은 상이한 재료 계면이 노출될 때 나타나는 신호의 급격한 변곡점에 의존한다. 그러나 고하중(HDF) 조건에서는 잔류 박막의 두께 변동이 센서 신호의 선형성을 심각하게 왜곡한다.",
+      "금속막 두께가 설계 임계치보다 두꺼울 경우 고하중에 의한 마찰열과 전단 응력으로 계면 거동이 비선형적으로 변화하여 ==곡선의 변곡점 식별이 모호==해진다. 반대로 잔류막이 지나치게 얇은 상태에서 고하중이 가해지면 하부 배리어막의 국부적 조기 노출로 인해 신호 노이즈가 급증하여 시스템이 최적 연마 종료 시점을 놓치게 된다.",
+      "이 문제는 슬러리의 계면 윤활막 제어 특성과 직결된다. 금속막이 제거됨에 따라 슬러리 내 착화제와 부식방지제가 형성하는 보호막의 전단 파괴 거동이 변하는데, 두께가 급변하는 구간에서는 마찰계수의 섭동이 발생한다. 따라서 고하중 연마에서도 막 두께 변화에 둔감한 안정적 신호 응답성을 제공하도록 슬러리 계면 화학이 뒷받침되어야 한다.",
+      "반면 공정 제어 알고리즘이 박막 두께 편차를 실시간 소프트웨어 보정으로 완전히 극복할 수 있다면 슬러리 화학에 요구되는 마찰 안정성 마진은 완화될 수 있다. 하드웨어 센서의 다채널 파장 분해능 향상이 박막 두께 효과를 무력화시키는 시나리오에서는 계면 신호 제어보다 순수 연마 속도 극대화가 우선될 것이다."
+     ],
+     "pull_quote": "잔류 금속막의 임계 두께를 벗어나는 순간 공정 모니터링은 맹목의 구간으로 진입한다.",
+     "watch": [
+      "HDF 연마 구간 잔여막 두께 균일도",
+      "EPD 신호 대 잡음비(SNR) 추이",
+      "배선 패턴 밀도별 저항 산포"
+     ]
+    },
+    "diagram": {
+     "title": "금속 배선 연마 계면 구조",
+     "abrasive": "Silica",
+     "pad": "Polyurethane",
+     "polish_stop_after": 1,
+     "layers": [
+      {
+       "name": "상부 금속막",
+       "material": "Cu",
+       "role": "배선 충진층",
+       "thickness": 0.8,
+       "remove": true
+      },
+      {
+       "name": "확산 방지막",
+       "material": "TaN",
+       "role": "베리어층",
+       "thickness": 0.02,
+       "remove": true
+      },
+      {
+       "name": "층간 절연막",
+       "material": "SiO2",
+       "role": "절연 구조",
+       "thickness": 0.5
+      }
+     ],
+     "caption": "**고하중 금속막 연마** 시 배리어층 노출 직전의 종말점 검출 단면 구조."
+    }
+   }
+  ],
+  "papers": [
+   {
+    "toc": {
+     "problem": "SiC 연마 산화 효율 한계",
+     "approach": "BiFeO3 압전-펜톤 복합 기작",
+     "outcome": "표면 거칠기 및 속도 개선",
+     "outcome_figure": "Ra 0.287 nm"
+    },
+    "points": [
+     {
+      "label": "문제",
+      "text": "종래 펜톤 반응의 철 침전물 발생 및 산화환원 사이클 불안정"
+     },
+     {
+      "label": "접근",
+      "text": "능면체 페로브스카이트 BiFeO3의 압전 분극 전자로 Fe3+ 환원 활성화"
+     },
+     {
+      "label": "결과",
+      "text": "Ra 0.287 nm 및 223.6 nm h-1의 가공 속도 달성"
+     },
+     {
+      "label": "시사점",
+      "text": "입자 자체가 압전 촉매이자 연마재로 기능하여 2차 오염 저감"
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "223.6 nm h−1",
+      "label": "Material Removal Rate"
+     },
+     {
+      "value": "0.287 nm",
+      "label": "Roughness Ra"
+     }
+    ],
+    "review": {
+     "verdict": "압전 효과를 산화 촉매 동역학에 결합하여 연마 효율 한계를 타개한 우수한 연구",
+     "strengths": [
+      "외부 전원 없이 연마 하중의 기계적 응력만을 활용해 전자를 유도함",
+      "불용성 철 화합물 석출을 줄여 슬러리 안정성과 친환경성을 확보함"
+     ],
+     "limits": [
+      "초록 내 압전 활성화에 필요한 최소 임계 압력 조건이 명시되지 않음",
+      "실제 대구경 웨이퍼 상용 연마기에서의 입자 수명 및 재사용성 미검증"
+     ],
+     "for_us": "BiFeO3 합성 입자의 분산 안정성을 당사 슬러리 분산제 시스템과 혼합하여 평가해야 한다. 산화막 연마 시 하향 압력 조건(1~3 psi)에서 압전 유도 라디칼 생성률을 전자스핀공명(ESR)으로 먼저 측정한다. 이후 기존 세리아 슬러리 대비 표면 결함과 연마 속도의 상관관계를 300mm 웨이퍼 환경에서 단계적으로 비교 검증한다."
+    },
+    "title": "BiFeO 3 Nanoparticles for Chemical Mechanical Polishing of SiC: A Piezoelectric-Fenton-Like Synergistic Strategy",
+    "journal": "ECS Journal of Solid State Science and Technology",
+    "year": "2026",
+    "doi": "10.1149/2162-8777/ae4b69",
+    "authors_list": [
+     "Kaikai Liu",
+     "Guomei Chen",
+     "Zifeng Ni",
+     "Wenjie Lv",
+     "Xueyu Lu"
+    ],
+    "corresponding_display": "Zifeng Ni",
+    "corresponding_label": "Corresponding",
+    "affiliation": "Jiangnan University",
+    "cited_by": 2,
+    "openalex": "https://openalex.org/W7131861478",
+    "verified": true
+   }
+  ],
+  "study": {
+   "why_it_matters": [
+    {
+     "label": "왜",
+     "text": "미흡 연마는 단락을 초래하고 과도 연마는 배선 단면적을 축소해 칩 신뢰성을 파괴함"
+    },
+    {
+     "label": "연결",
+     "text": "슬러리 제거율 산포가 커질수록 실시간 종말점 검출(EPD)의 변곡점 판별 정밀도 의존도 급증"
+    }
+   ],
+   "concept": {
+    "title": "엔드포인트 검출(EPD)의 계면 신호 전이 메커니즘",
+    "equation": "Signal(t) = f(R_{opt}, \\mu_{fric}, \\sigma_{eddy}) \\rightarrow \\frac{d^2(Signal)}{dt^2} = 0",
+    "equation_note": "광학 반사율, 마찰계수, 와전류 전도도의 복합 함수가 급변하는 2계 도함수 영점이 공정 종료 변곡점임.",
+    "points": [
+     {
+      "label": "의미",
+      "text": "이종 재료 노출 시 물리화학적 물성 차이로 인해 모니터링 센서의 출력 신호에 급격한 변곡선 형성"
+     },
+     {
+      "label": "한계",
+      "text": "초기 잔여 박막 두께가 불균일하거나 고하중 조건일 때 노이즈로 인해 변곡점 식별 시점이 왜곡됨"
+     },
+     {
+      "label": "확장",
+      "text": "슬러리 조성 설계 시 계면 마찰계수 변화를 극대화하거나 특정 파장의 광 흡수율을 제어하여 신호 감도 제고 가능"
+     }
+    ],
+    "curve": {
+     "title": "금속막 연마 시 종말점 센서 신호 곡선",
+     "shape": "sigmoid",
+     "x_label": "연마 시간 (Polishing Time)",
+     "y_label": "EPD 센서 강도 (Sensor Signal)",
+     "regions": [
+      {
+       "from": 0.0,
+       "to": 0.6,
+       "label": "벌크 금속막 제거"
+      },
+      {
+       "from": 0.6,
+       "to": 0.8,
+       "label": "배리어막 노출 전이"
+      },
+      {
+       "from": 0.8,
+       "to": 1.0,
+       "label": "하부 산화막 과연마"
+      }
+     ],
+     "marks": [
+      {
+       "at": 0.7,
+       "label": "변곡점 (종말점)"
+      }
+     ],
+     "caption": "금속막에서 배리어층 노출 시 마찰 및 반사율 급변으로 나타나는 **EPD 변곡점** 거동."
+    },
+    "diagram": null
+   },
+   "readings": [
+    {
+     "focus": "본 논문은 심부전 임상 가이드라인으로 CMP 공정과 무관하므로 본 스터디 검토 대상에서 **제외함**",
+     "title": "2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure",
+     "journal": "European Heart Journal",
+     "year": "2021",
+     "doi": "10.1093/eurheartj/ehab368",
+     "authors_list": [
+      "Theresa A. McDonagh",
+      "Marco Metra",
+      "Marianna Adamo",
+      "Roy S. Gardner",
+      "Andreas Baumbach",
+      "Michael Böhm",
+      "Haran Burri",
+      "Javed Butler",
+      "Jelena Čelutkienė",
+      "Ovidiu Chioncel",
+      "John G.F. Cleland",
+      "Andrew J.S. Coats",
+      "Maria Generosa Crespo-Leiro",
+      "Dimitrios T. Farmakis",
+      "Martine Gilard",
+      "Stephane R B Heymans",
+      "Arno Wilhelmus Hoes",
+      "Tiny Jaarsma",
+      "Ewa Anita Jankowska",
+      "Mitja Lainščak",
+      "Carolyn S.P. Lam",
+      "Alexander Richard Lyon",
+      "John J.V. McMurray",
+      "Alexandre Mebazaa",
+      "Richard Mindham",
+      "Claudio Muneretto",
+      "Massimo Francesco Piepoli",
+      "Susanna Price",
+      "Giuseppe M.C. Rosano",
+      "Frank Thomas Ruschitzka",
+      "Anne Kathrine Skibelund",
+      "ESC Scientific Document Group",
+      "Rudolf A. de Boer",
+      "Paul Christian Schulze",
+      "Magdy Abdelhamid",
+      "Victor Aboyans",
+      "Stamatis N. Adamopoulos",
+      "Stefan D. Anker",
+      "Elena Arbelo",
+      "Riccardo Asteggiano",
+      "Johann K Bauersachs",
+      "Antoni Bayés‐Genís",
+      "Michael Andrew Borger",
+      "Werner Budts",
+      "Maja Čikeš",
+      "Kevin Damman",
+      "Victoria Delgado",
+      "Paul Dendale",
+      "Polychronis E. Dilaveris",
+      "Heinz Drexel",
+      "Justin Adrian Ezekowitz",
+      "Volkmar Falk",
+      "Laurent Fauchier",
+      "Gerasimos S Filippatos",
+      "Alan G. Fraser",
+      "Norbert Frey",
+      "Chris P Gale",
+      "Finn Gustafsson",
+      "Julie Harris",
+      "Bernard Iung",
+      "Stefan P. Janssens",
+      "Mariell L Jessup",
+      "А. О. Конради",
+      "Dipak Kotecha",
+      "Ekaterini Lambrinou",
+      "Patrizio Lancellotti",
+      "Ulf Landmesser",
+      "Christophe Leclercq",
+      "Basil S. Lewis",
+      "Francisco Leyva",
+      "Aleš Linhart",
+      "Maja‐Lisa Løchen",
+      "Lars H. Lund",
+      "Donna M. Mancini",
+      "Josep Masip",
+      "Davor Miličić",
+      "Christian Eugen Mueller",
+      "Holger M. Nef",
+      "Jens Cosedis Nielsen",
+      "Lis Neubeck",
+      "Michel Noutsias",
+      "Steffen Erhard Petersen",
+      "Anna Sonia Petronio",
+      "Piotr P. Ponikowski",
+      "Eva Prescott",
+      "Amina Rakisheva",
+      "Dimitrios J. Richter",
+      "E. V. Schlyakhto",
+      "Petar M Seferovic",
+      "Michele Senni",
+      "Marta Sitges",
+      "Miguel Sousa‐Uva",
+      "Carlo Gabriele Tocchetti",
+      "Rhian M. Touyz",
+      "Carsten Tschöepe",
+      "Johannes L. Waltenberger",
+      "Marianna Adamo",
+      "Andreas Baumbach",
+      "Michael Böhm",
+      "Haran Burri"
+     ],
+     "corresponding_display": "Theresa A. McDonagh",
+     "corresponding_label": "Corresponding",
+     "affiliation": "King's College Hospital",
+     "cited_by": 17683,
+     "openalex": "https://openalex.org/W3193598686",
+     "verified": true,
+     "type": "Seminal",
+     "authors": "Theresa A. McDonagh et al."
+    },
+    {
+     "focus": "단백질-리간드 결합 열역학 및 분자 인식 기작을 슬러리 첨가제의 **계면 흡착 구동력 모델링** 관점에서 유추",
+     "title": "Insights into Protein–Ligand Interactions: Mechanisms, Models, and Methods",
+     "journal": "International Journal of Molecular Sciences",
+     "year": "2016",
+     "doi": "10.3390/ijms17020144",
+     "authors_list": [
+      "Xing Du",
+      "Yi Li",
+      "Yuan-Ling Xia",
+      "Shi-Meng Ai",
+      "Jing Liang",
+      "Peng Sang",
+      "Xinglai Ji",
+      "Shu-Qun Liu"
+     ],
+     "corresponding_display": "Shu-Qun Liu",
+     "corresponding_label": "Corresponding",
+     "affiliation": "Yunnan University",
+     "cited_by": 2037,
+     "openalex": "https://openalex.org/W2266013672",
+     "verified": true,
+     "type": "Review",
+     "authors": "Xing Du et al."
+    },
+    {
+     "focus": "고하중 연마 시 **금속막 두께**가 종말점 검출 곡선의 변곡점 식별 민감도에 미치는 물리적 영향 분석",
+     "title": "Study of Metal Film Thickness on Endpoint Detection in Chemical Mechanical Polishing (CMP)",
+     "journal": "China Semiconductor Technology International Conference (CSTIC)",
+     "year": "2025",
+     "doi": "10.1109/cstic64481.2025.11017830",
+     "authors_list": [
+      "Cheng Liu",
+      "Linlin Bi",
+      "Lei Zhang",
+      "Mingfei Yu",
+      "Jingxun Fang",
+      "Yu Zhang"
+     ],
+     "corresponding_display": "Yu Zhang",
+     "corresponding_label": "Senior Author",
+     "affiliation": "",
+     "cited_by": 0,
+     "openalex": "https://openalex.org/W4410987781",
+     "verified": true,
+     "type": "Recent",
+     "authors": "Cheng Liu et al."
+    }
+   ],
+   "patents": [],
+   "plan": [
+    {
+     "time": "08:30",
+     "minutes": 20,
+     "task": "R3 문헌을 통해 고하중 조건에서 박막 두께가 EPD 변곡점에 미치는 영향 기작 정리"
+    },
+    {
+     "time": "08:50",
+     "minutes": 20,
+     "task": "P1 논문의 BiFeO3 압전-펜톤 반응 메커니즘 도식화 및 전기화학 반응 경로 분석"
+    },
+    {
+     "time": "09:10",
+     "minutes": 20,
+     "task": "당사 개발 슬러리의 하중별 마찰 계수 데이터와 종말점 검출 신호 상관관계 매핑"
+    }
+   ],
+   "self_check": [
+    {
+     "q": "고하중 연마 조건에서 잔류 금속막 두께가 과도하게 두껍거나 얇을 때 EPD 변곡점 검출이 왜곡되는 이유는 무엇인가?",
+     "a": "두께가 너무 크면 전단 마찰열로 인해 물성 전이선이 흐려지고, 너무 얇으면 조기 계면 노출로 인한 신호 잡음이 증가해 2계 도함수의 영점 식별이 불명확해지기 때문이다."
+    },
+    {
+     "q": "BiFeO3 페로브스카이트 입자가 펜톤 유사 반응에서 Fe3+ 환원을 지속할 수 있는 근본적 물리 구동력은 무엇인가?",
+     "a": "기계적 연마 압력과 전단력에 의해 유도되는 BiFeO3 입자의 능면체 구조 압전 분극 전자가 Fe3+의 환원 반응에 직접 참여하기 때문이다."
+    },
+    {
+     "q": "광학식과 와전류식 EPD 기술이 슬러리 화학 조성 변화에 반응하는 민감도의 차이점은 무엇인가?",
+     "a": "광학식은 박막 표면 반사율과 슬러리의 광학 투과도·패드 윈도우 오염에 직접 영향을 받으나, 와전류식은 슬러리 투명도와 무관하게 잔여 금속막의 도전율 및 두께 변화에 직접 반응한다."
+    }
+   ],
+   "theme": "엔드포인트 검출: 광학·마찰·와전류"
+  },
+  "news": []
+ }
+}
