@@ -1,0 +1,615 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T10:36+09:00",
+ "summary": "패드 M&A와 콜로이드 입경 역학",
+ "theme": "실리카 연마입자: 합성·입도·분산",
+ "day": 2,
+ "total_days": 22,
+ "rows": [
+  {
+   "name": "TSMC",
+   "code": "TSM",
+   "price": NaN,
+   "chg": NaN,
+   "cap": 1758.681104384,
+   "cur": "$"
+  },
+  {
+   "name": "ASML",
+   "code": "ASML",
+   "price": NaN,
+   "chg": NaN,
+   "cap": 521.967403008,
+   "cur": "$"
+  },
+  {
+   "name": "Intel",
+   "code": "INTC",
+   "price": NaN,
+   "chg": NaN,
+   "cap": 295.08878336,
+   "cur": "$"
+  },
+  {
+   "name": "SK Hynix",
+   "code": "000660",
+   "price": 1124000.0,
+   "chg": -2.8522039757994815,
+   "cap": 792614.806749184,
+   "cur": "₩"
+  },
+  {
+   "name": "Samsung",
+   "code": "005930",
+   "price": 176100.0,
+   "chg": -2.7609055770292654,
+   "cap": 1146750.362451968,
+   "cur": "₩"
+  },
+  {
+   "name": "AMAT",
+   "code": "AMAT",
+   "price": NaN,
+   "chg": NaN,
+   "cap": 225.307377664,
+   "cur": "$"
+  }
+ ],
+ "tocs": [],
+ "notices": [
+  "오늘의 논문 검색 결과가 없습니다. (OpenAlex 429: {\"error\":\"Rate limit exceeded\",\"message\":\"Insufficient budget. This request has no API key, so it counts against the fre)",
+  "특허 검색에 실패했습니다. (Google Patents 503)"
+ ],
+ "data": {
+  "edition_summary": "패드 M&A와 콜로이드 입경 역학",
+  "market_insight": {
+   "headline": "메모리 주가 조정과 패드 M&A의 이면",
+   "bullets": [
+    "**메모리 단기 조정** — 삼성전자와 SK하이닉스 하락은 공정 스텝 증가의 본질을 가리지 않음, ==소모품 소진 속도 유지==",
+    "**CMP 패드 M&A** — 삼양홀딩스의 지투엔 인수는 연마 패드 국산화 및 계면 제어 내재화 신호, ==소재 밸류체인 재편==",
+    "**슬러리-패드 결합도** — 기계적 접촉 역학과 화학적 분산 안정성의 번들링 요구 증대, ==단독 제형 한계 도달=="
+   ],
+   "longread": {
+    "title": "주가 조정의 착시와 평탄화 계면의 자본화",
+    "dek": "메모리 주가 약세 뒤편에서 벌어지는 연마 소모품 내재화 경쟁은 공정 난도 상승에 따른 필연적 수순이다.",
+    "paragraphs": [
+     "삼성전자(-2.76%)와 SK하이닉스(-2.85%)의 동반 약세를 단순한 반도체 사이클 둔화 신호로 해석하는 관점은 소모품 시장의 동역학을 간과한 것이다. 설비 증설이 숨고르기에 들어가더라도 고다층 메모리와 어드밴스드 패키징 도입에 따른 웨이퍼당 평탄화 스텝 수는 줄어들지 않는다. 선폭 미세화 한계를 극복하기 위한 수직 적층 구조는 단위 웨이퍼가 통과해야 하는 CMP 횟수를 물리적으로 늘리며 소모품 교체 주기를 단축시킨다.",
+     "이러한 시점에 삼양홀딩스가 CMP 패드 제조사 지투엔을 434억원에 인수한 사건은 국내 소재 생태계의 판도 변화를 시사한다. 그동안 수입 의존도가 높았던 폴리우레탄 기반 패드 시장에서 중소 전문 기업이 자본력을 갖춘 지주사 산하로 편입된 것은 소모품의 신뢰성 검증 기간을 단축하려는 시도다. 연마율과 결함 제어는 슬러리 화학 조성만으로 완결되지 않으며, 패드의 기공도와 탄성 계수가 형성하는 접촉 면적에 직접 종속된다.",
+     "슬러리 연구진이 주목해야 할 지점은 계면 트라이볼로지의 주도권 변화다. 패드 경도 변화에 따른 실리카 입자의 압입 깊이 제어 실패는 마이크로스크래치로 직결되므로, 독립적인 슬러리 개발은 한계에 봉착할 수밖에 없다. 삼양홀딩스의 지투엔 인수와 지분 확보는 향후 패드와 연마액 간의 매칭 데이터베이스 구축으로 이어질 개연성이 높으며, 이는 슬러리 단독 공급업체에 실질적인 기술적 진입 장벽으로 작용할 것이다.",
+     "단, 이 M&A가 즉각적인 시장 지배력 확대로 이어질 것이라는 낙관론은 경계해야 한다. 소자업체의 퀄리피케이션 장벽은 여전히 높으며, 삼양홀딩스의 인수 후 통합(PMI) 과정에서 기존 지투엔의 양산 수율 안정성과 원가 경쟁력이 훼손된다면 국내 소자사 진입 일정은 지연될 수 있다."
+    ],
+    "pull_quote": "장비 투자가 멈춰도 적층 수가 늘어나는 한 평탄화 소모품의 시계는 멈추지 않는다.",
+    "watch": [
+     "지투엔 패드의 국내 메모리 양산 라인 평가 진척도",
+     "소자업체 CMP 공정 내 슬러리-패드 일체형 평가 확대 여부",
+     "패드 원료 폴리우레탄 프리폴리머 합성 기술의 국산화 범위"
+    ]
+   }
+  },
+  "industry_needs": [
+   {
+    "need": "CMP 패드 국산화 및 공급망 다변화",
+    "pain": "수입 패드 의존으로 인한 단가 부담과 품질 변동 대응 지연",
+    "refs": [
+     1,
+     6,
+     22
+    ]
+   },
+   {
+    "need": "패드 기공도 편차 극소화",
+    "pain": "불균일한 패드 표면 마모로 인한 슬러리 흐름 불균일 및 결함 유발",
+    "refs": [
+     9,
+     19
+    ]
+   },
+   {
+    "need": "슬러리-패드 계면 최적화 솔루션",
+    "pain": "슬러리 화학종과 패드 물성 불일치로 인한 디싱 및 연마율 저하",
+    "refs": [
+     11,
+     23
+    ]
+   }
+  ],
+  "cmp_tech": [
+   {
+    "tag": "연마 패드 소재",
+    "title": "폴리우레탄 CMP 패드 기술과 **계면 물성** 제어",
+    "lede": "삼양홀딩스의 지투엔 인수로 가속화되는 고경도·고평탄화 CMP 패드 국산화 및 계면 트라이볼로지 최적화 동향.",
+    "points": [
+     {
+      "label": "배경",
+      "text": "패드 국산화 요구와 삼양홀딩스의 434억원 규모 지투엔 인수 단행"
+     },
+     {
+      "label": "핵심 기술",
+      "text": "마이크로셀 기공 제어를 통한 연마 슬러리 체류 균일도 확보 기술"
+     },
+     {
+      "label": "효과",
+      "text": "패드 표면 마모 균일성 향상을 통한 연마율 안정화 및 결함 저감"
+     },
+     {
+      "label": "시사점",
+      "text": "패드 기공 크기 분포에 맞춘 슬러리 입자 분산 안정화 연구 필요"
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "434억원",
+      "label": "지투엔 인수 금액"
+     },
+     {
+      "value": "100%",
+      "label": "삼양홀딩스 지분 취득율"
+     }
+    ],
+    "refs": [
+     1,
+     6,
+     9,
+     22
+    ],
+    "players": [
+     {
+      "name": "삼양홀딩스",
+      "role": "소재",
+      "activity": "지투엔 지분 100%를 434억원에 인수하여 CMP 패드 시장 진입",
+      "refs": [
+       6,
+       9
+      ]
+     },
+     {
+      "name": "지투엔",
+      "role": "패드",
+      "activity": "반도체 CMP 패드 전문 생산 및 삼양홀딩스 피인수",
+      "refs": [
+       1,
+       22
+      ]
+     },
+     {
+      "name": "삼성전자",
+      "role": "소자",
+      "activity": "원가 절감 및 공급망 안정을 위한 국산 패드 퀄리피케이션 검토",
+      "refs": []
+     },
+     {
+      "name": "SK하이닉스",
+      "role": "소자",
+      "activity": "고다층 공정 대응을 위한 평탄화 소모품 신뢰성 평가 수행",
+      "refs": []
+     }
+    ],
+    "longread": {
+     "title": "기공의 탄성과 유체역학: CMP 패드가 슬러리에 던지는 과제",
+     "dek": "패드의 점탄성 변화는 실리카 입자의 물리적 거동을 근본적으로 바꾸며 결함 발생 프로파일을 재정의한다.",
+     "paragraphs": [
+      "삼양홀딩스의 지투엔 인수는 소재 산업 관점에서 단순한 지분 거래 이상의 의미를 가진다. CMP 공정에서 패드는 슬러리 입자를 웨이퍼 표면에 물리적으로 압입시키는 베어링 역할을 수행한다. 패드의 저장 탄성률(Storage Modulus)과 손실 탄성률(Loss Modulus)이 목표 범위를 벗어날 경우 입자에 가해지는 수직 하중이 불균일해지며 국소적인 과연마나 마이크로스크래치가 발생한다.",
+      "패드 내부의 마이크로셀 크기와 닫힌 기공(Closed Cell)의 개구율은 슬러리의 유효 공급 유량과 직접 연결된다. 지투엔이 보유한 패드 제조 기술은 기공 크기 편차를 줄여 슬러리 고갈 현상(Slurry Starvation)을 방지하는 데 초점을 맞추고 있다. 슬러리 잔류 시간이 일정하게 유지되어야 실리카 연마입자와 산화막 간의 표면 수산화 반응(Hydrolysis) 속도가 균일하게 제어될 수 있다.",
+      "따라서 슬러리 연구팀은 패드 소재의 표면 에너지와 화학적 상호작용을 고려하여 제형을 설계해야 한다. 우레탄 결합의 친수성 혹은 소수성 변화에 따라 슬러리 내 분산제의 흡착 평형이 깨질 수 있으며, 이는 곧 가동 중 슬러리 응집을 촉발하는 원인이 된다. 패드 물성에 비의존적인 범용 슬러리 개발은 허상에 가까우며, 패드 미세구조와의 결합 최적화가 필수적이다.",
+      "그러나 지투엔 패드의 물성이 글로벌 표준 패드의 마찰 특성과 상이할 경우, 슬러리 업계는 이원화된 제형 개발 부담을 떠안을 수 있다. 기존 공정에 최적화된 연마액이 신규 패드 표면에서 젖음성 불량을 일으킨다면 국산화 패드 도입에 따른 전체 공정 윈도우는 오히려 축소될 위험이 존재한다."
+     ],
+     "pull_quote": "패드의 기공 구조가 바뀌면 슬러리 입자가 웨이퍼 계면을 만나는 동역학도 완전히 달라진다.",
+     "watch": [
+      "지투엔 패드의 쇼어 경도(Shore Hardness) 규격화 수준",
+      "컨디셔너 다이아몬드 마모율과 패드 수명 데이터",
+      "패드 표면 제타 전위와 슬러리 첨가제 흡착 거동"
+     ]
+    },
+    "diagram": {
+     "title": "산화막 평탄화 계면 접촉 구조",
+     "abrasive": "콜로이달 실리카",
+     "pad": "폴리우레탄 패드",
+     "polish_stop_after": 1,
+     "layers": [
+      {
+       "name": "과잉 산화막",
+       "material": "SiO2",
+       "role": "연마 대상",
+       "thickness": 1.2,
+       "remove": true
+      },
+      {
+       "name": "질화막 저지층",
+       "material": "SiN",
+       "role": "연마 정지",
+       "thickness": 0.4
+      },
+      {
+       "name": "하부 패턴",
+       "material": "poly-Si",
+       "role": "게이트 전극",
+       "thickness": 0.8
+      },
+      {
+       "name": "실리콘 기판",
+       "material": "Si",
+       "role": "지지 기판",
+       "thickness": 2.0
+      }
+     ],
+     "caption": "폴리우레탄 패드의 기계적 압입 하에서 산화막 층이 연마 입자에 의해 선택적으로 제거되는 **평탄화 계면** 도식"
+    }
+   },
+   {
+    "tag": "공정 통합",
+    "title": "산화막 CMP에서 **실리카 입자**와 패드의 기계화학적 협동 작용",
+    "lede": "콜로이달 실리카의 수산화 표면 반응과 패드 마찰열이 유도하는 고선택비 연마 메커니즘 분석.",
+    "points": [
+     {
+      "label": "배경",
+      "text": "패드 국산화 확대에 따른 슬러리 연마 속도와 선택비 재검증 필요성"
+     },
+     {
+      "label": "핵심 기술",
+      "text": "실란올기 밀도 제어를 통한 Si-O-Si 결합 해리 촉진 기술"
+     },
+     {
+      "label": "효과",
+      "text": "연마 하중 감소 조건에서도 높은 재료 제거율과 무결함 표면 유지"
+     },
+     {
+      "label": "시사점",
+      "text": "패드 모듈러스에 매칭되는 최적 실리카 입경 분포의 수학적 도출 필요"
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "100%",
+      "label": "지투엔 지분 매각 비율"
+     },
+     {
+      "value": "434억원",
+      "label": "거래 대금 규모"
+     }
+    ],
+    "refs": [
+     1,
+     9,
+     23
+    ],
+    "players": [
+     {
+      "name": "삼양홀딩스",
+      "role": "소재",
+      "activity": "패드 라인업 확장을 통한 반도체 소재 포트폴리오 다각화",
+      "refs": [
+       12,
+       16
+      ]
+     },
+     {
+      "name": "지투엔",
+      "role": "패드",
+      "activity": "미세공정용 고밀도 패드 양산 역량 고도화",
+      "refs": [
+       19,
+       21
+      ]
+     }
+    ],
+    "longread": {
+     "title": "속도론적 병목: 실리카 입도와 전단 응력의 상관성",
+     "dek": "화학적 에칭 없는 순수 기계화학 평탄화에서 입자 충돌 빈도와 계면 체류 시간의 수학적 균형.",
+     "paragraphs": [
+      "산화막 CMP 공정은 유전체 표면의 수산화 반응과 실리카 연마입자의 결합 형성, 그리고 패드의 전단력에 의한 표면 원자 탈락 메커니즘으로 구성된다. 프레스턴 방정식이 제시하는 거시적 관계식 이면에는 패드 아스페리티(Asperity)와 웨이퍼 사이의 국소 미소 접촉 역학이 자리잡고 있다. 실리카 슬러리가 유입될 때 패드 경도가 높을수록 입자에 집중되는 수직 응력은 증가한다.",
+      "이때 입자의 크기가 불균일하면 가장 큰 입자에 비정상적인 전단 응력이 집중되어 질화막 정지층 손상이나 마이크로스크래치를 유발한다. 반대로 입경이 지나치게 작으면 단위 면적당 접촉점은 급증하지만 개별 입자의 압입 깊이가 화학적 반응층(Hydrated Layer) 두께보다 얕아져 연마 속도가 급락한다. 결국 고제거율과 저결함의 공존 조건은 매우 좁은 입경 윈도우 내에서만 성립한다.",
+      "패드 신규 진입자가 증가함에 따라 슬러리 설계는 패드의 동적 마찰 계수(COF) 변화에 적응해야 한다. 마찰열에 의한 계면 온도 상승은 실란올기(Si-OH)의 탈수 축합 반응 속도를 가속하여 제거율을 높이지만, 슬러리 겔화를 유발하는 양날의 검이다. 분산제의 입체 장애(Steric Hindrance) 층이 마찰 전단 응력을 견뎌내지 못할 경우 제형 붕괴가 발생할 수 있다.",
+      "만약 차세대 소자에서 산화막 두께가 극도로 얇아져 저하중 공정이 강제된다면, 종래의 패드-입자 마찰 모델은 붕괴할 수 있다. 입자의 기계적 구름(Rolling) 운동이 지배하는 영역에서는 고경도 패드의 이점이 상실되며 완전히 새로운 계면 윤활 설계가 요구될 가능성이 높다."
+     ],
+     "pull_quote": "입자의 크기가 좁게 닫히지 않는다면 패드의 고경도는 스크래치를 가속하는 흉기가 될 뿐이다.",
+     "watch": [
+      "CMP 공정 중 계면 온도와 동적 마찰 계수의 실시간 상관관계",
+      "산화막 대비 질화막 연마 선택비의 패드 경도 의존성",
+      "슬러리 입자의 계면 체류 시간 모델링 진척도"
+     ]
+    },
+    "diagram": {
+     "title": "기계화학적 표면 원자 탈락 메커니즘",
+     "abrasive": "구형 콜로이달 실리카",
+     "pad": "그루브 패드",
+     "polish_stop_after": 1,
+     "layers": [
+      {
+       "name": "수화 반응층",
+       "material": "SiO2",
+       "role": "원자 박리층",
+       "thickness": 0.2,
+       "remove": true
+      },
+      {
+       "name": "벌크 산화막",
+       "material": "SiO2",
+       "role": "절연체",
+       "thickness": 1.0
+      },
+      {
+       "name": "정지 절연막",
+       "material": "SiN",
+       "role": "단차 정지",
+       "thickness": 0.3
+      },
+      {
+       "name": "웨이퍼 기판",
+       "material": "Si",
+       "role": "기판",
+       "thickness": 1.5
+      }
+     ],
+     "caption": "실리카 입자와 표면 수산화 반응층의 화학적 가교 결합 형성 후 패드 전단력에 의해 탈락하는 **기계화학 연마** 구조"
+    }
+   }
+  ],
+  "papers": [],
+  "study": {
+   "why_it_matters": [
+    {
+     "label": "왜",
+     "text": "실리카 합성 및 분산 제어는 CMP 슬러리의 연마율과 결함 수준을 결정하는 근본 기술임"
+    },
+    {
+     "label": "연결",
+     "text": "패드 국산화 및 물성 다변화에 대응하기 위해 슬러리 콜로이드 안정성 확보가 필수적임"
+    }
+   ],
+   "concept": {
+    "title": "실리카 연마입자의 정전기적·입체 장애 분산 안정성과 연마 역학",
+    "equation": "V_{total} = V_{vdW} + V_{EDL} + V_{steric} = -\\frac{A R}{12 h} + 2\\pi \\varepsilon R \\psi_0^2 \\ln(1 + e^{-\\kappa h}) + V_{steric}",
+    "equation_note": "A: 하마커 상수, R: 입자 반경, h: 표면 간격, \\kappa: 디바이 차폐 역수, \\psi_0: 표면 전위",
+    "points": [
+     {
+      "label": "의미",
+      "text": "정전기적 척력 장벽이 반데르발스 인력보다 높아야 입자 비가역 응집이 방지됨"
+     },
+     {
+      "label": "한계",
+      "text": "공정 중 고이온 강도 첨가제 유입 시 디바이 길이가 축소되어 정전기적 장벽이 붕괴함"
+     },
+     {
+      "label": "확장",
+      "text": "비이온성 또는 양쪽성 계면활성제를 통한 입체 장애 척력 도입으로 겔화 방지"
+     }
+    ],
+    "curve": {
+     "title": "실리카 입경에 따른 연마율(RR)과 결함(Defect) 밀도 거동",
+     "shape": "valley",
+     "x_label": "실리카 평균 입경 (nm)",
+     "y_label": "공정 결함 지수 (a.u.)",
+     "regions": [
+      {
+       "from": 0.0,
+       "to": 0.3,
+       "label": "화학 지배 영역"
+      },
+      {
+       "from": 0.3,
+       "to": 0.7,
+       "label": "최적 밸런스"
+      },
+      {
+       "from": 0.7,
+       "to": 1.0,
+       "label": "스크래치 급증"
+      }
+     ],
+     "marks": [
+      {
+       "at": 0.5,
+       "label": "최적 입경"
+      }
+     ],
+     "caption": "입경 증가 시 접촉 면적 변화와 응력 집중에 의해 결함 지수가 극솟값을 형성하는 **최적 공정 윈도우** 곡선"
+    },
+    "diagram": null
+   },
+   "readings": [],
+   "patents": [],
+   "plan": [
+    {
+     "time": "08:30",
+     "minutes": 20,
+     "task": "Stöber법과 물유리법의 입자 다공성 및 표면 실란올 밀도 차이 정리"
+    },
+    {
+     "time": "08:50",
+     "minutes": 25,
+     "task": "DLVO 이론 기반 pH 및 이온 강도에 따른 실리카 제타 전위 계산 모델링 수립"
+    },
+    {
+     "time": "09:15",
+     "minutes": 15,
+     "task": "패드 경도 변화에 따른 실리카 입경별 마이크로스크래치 발생 확률 이론치 검토"
+    }
+   ],
+   "self_check": [
+    {
+     "q": "실리카 슬러리의 pH가 등전점(IEP, 약 pH 2~3)에 근접할 때 콜로이드 응집이 급격히 일어나는 정전기적 이유는?",
+     "a": "입자 표면의 제타 전위가 0에 수렴하여 전기이중층 척력(V_EDL)이 소멸하고 반데르발스 인력(V_vdW)이 지배하여 비가역적 응집이 발생하기 때문이다."
+    },
+    {
+     "q": "콜로이달 실리카 합성 시 전구체 적하시간과 반응 온도가 입도 분포 표준편차에 미치는 영향은?",
+     "a": "핵생성 속도와 결정 성장 속도의 분리가 불완전해지면 다분산 입자가 생성되므로, 균일한 입경을 얻기 위해서는 핵생성을 단시간에 종결하고 일정한 온도에서 성장을 유도해야 한다."
+    },
+    {
+     "q": "동일 하중 조건에서 연마 패드의 탄성 계수가 상승할 때 실리카 입경 분포의 왜곡이 결함에 미치는 파급 효과는?",
+     "a": "패드가 단단해질수록 완충 작용이 감소하여 입도 분포 상위 1% 이내의 거대 입자에 수직 하중이 과집중되어 심각한 마이크로스크래치를 유발한다."
+    }
+   ],
+   "theme": "실리카 연마입자: 합성·입도·분산"
+  },
+  "news": [
+   {
+    "title": "Samyang Holdings Buys Chip CMP Pad Maker G2N for 43.4 Billion Won",
+    "source": "Seoul Economic Daily",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX3VtZ1lpeFRrcC12UFJDeDJhQ2FNMXdTMHozbTVIbVNnVTZ1bnlQUzYzSko2R1FETHJPclhIT1d1N0tPY0c4ZUZLYXktZS1ZR3JMSnZFaFoxZWI5eDZmOFowTWg5aU44UGd6ODhRNXQ3UDJFcmtUVE45N3hkUWtSN2MzSmhXTmthNEU0U0xENnFDVzdIVFMzLTZZYw?oc=5",
+    "date": "2026-12-31",
+    "lang": "en"
+   },
+   {
+    "title": "Samyang acquires CMP pad maker G2N for W43.4b",
+    "source": "헤럴드경제",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZLWVibVkzSlJtamJuQ0x4QzR2aG1PaUFGbEFmeW9xeVgwWk9icFhBQ2E4Y0xLNXVDazh4MDdTMjFETzFNVG9TWHJqS0o3WUJDUXdwUXB4SQ?oc=5",
+    "date": "2026-12-31",
+    "lang": "en"
+   },
+   {
+    "title": "Samyang buys chip-pad maker G2N for $32.7M to broaden materials push",
+    "source": "Dealroom",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTlVXSkhRVWNwRVBtUkFOWWxhSXBBM1FmZmdzWENOZ3Y5X0hNQWtZQ3U4QUNaTF9weFFVLWhFNGQyX1FOZ2pDb2drbU9Bb3FXeFI5X2RwbVFkOU5aeHFrMGZtbi1fU09Wcm1QaTdjb1doZ0o1d0NBOXQ0dE9tb294SlZDNG5XTXdVRERtWGVNODhmZW1ZM0N1X29HT3R3Ym1LdVhj?oc=5",
+    "date": "2026-12-31",
+    "lang": "en"
+   },
+   {
+    "title": "South Korea's Samyang Holdings to Acquire G2E for ₩43.4 Billion, Expanding Semiconductor Materials Reach with CMP Pads",
+    "source": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVZ1A1X0J3ZENLbmIyaGhFSzhZdTRpQzhiLTBOalFOa3FLRVI0LWNoVDFJYXA5T0IzaEhjbVFkeHdFNnFZNUxDRW1zN01HdnF2UmlYX3hCNC1fbXRGQzJkV1RtcXRKcHpmZWNrc05ucHRSNGFFVXc?oc=5",
+    "date": "2026-12-31",
+    "lang": "en"
+   },
+   {
+    "title": "Samyang Holdings Acquires Jituen for 43.4 Billion Won, Expands Semiconductor Materials Business",
+    "source": "파이낸셜뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XbF80R0drOUVDOU9uY0E0c2Z0dldaWjNBTnNvb0FpeURNZFgwMGk0U2tiZkFUYzdIcGRpUVJsc0VLZDVzeEFmR0JUeUVPQ1ppYjBHZV9LUzA?oc=5",
+    "date": "2026-12-31",
+    "lang": "en"
+   },
+   {
+    "title": "삼양홀딩스, 반도체 CMP 패드 기업 '지투엔' 434억원에 인수",
+    "source": "전자신문",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9pSXJ5aDZHQ2VvTWlRVWt4aG1LTFRTYTRxSHMwNzk2ZTRERXRPQkd5SzBhYlhJbVg4X0VxRkNHLVcxeWw4MWtodm9fNnJ2Zw?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양홀딩스, 반도체 CMP 패드 기업 '지투엔' 인수…신성장 기반 확보",
+    "source": "파이낸셜신문",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5obWVGQkxDblNKVDdDWm9yVzduaXZxa0FtcjF2TlhfS1E3eGhKWTl2RmQwb1hWQzI0bmM1VWUxMFZqMEpub05ZVHFDRnF6d2pCUUtnSEFBTjF1MlAwMjlMZklJRng4Z1RobEJv?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양홀딩스, 반도체 CMP 패드 기업 '지투엔' 인수",
+    "source": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iRjczeWxBQU9mNjdqNm1Ua1V5NlpGSnJ0aktPRGs2RE1TWU01QXJQc0R0XzRjcTVjTzVtT3M5VUFWbElPMHJwa3FZaVVvQ1AwRXVMaGJKckI2ZldOTVZYSlBHMmtOa0hQRUJ5Q0dhbVQ?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양홀딩스, 지투엔 지분 100% 인수…CMP 패드 사업 확보",
+    "source": "라이센스뉴스",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jUTZBellHeFZYdFdmeTM4b01ZVWs0LTlhU0tDdm05WHgzeXFLTkNXck9zSXZDYkFfdjN1RExxeHJKeHptUE0tTmhyYXBjNzRrN3NyVlh5MzdGamM4ZHdhLVQ1SHFSLWxYdFVZ?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양홀딩스, 반도체 CMP 패드 기업 지투엔 인수... 434억원 규모",
+    "source": "브릿지경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SdFNad1lEWktucG5PcDRMRHlWSVlnSW8xeWg3LWVMUG1Xb1I4dU1qQlpvVXhWU0JlbVl2NmFQQWNvOWpXd1Axa3Ffc1lZU1BlbWVsZXRmQmJjdw?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양홀딩스, 반도체 소재기업 ‘지투엔’ 인수…CMP 패드 시장 진출",
+    "source": "이데일리",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeldrVmNZR0hvZENRaW5pc0ZON3VlaWtXeURob21BWWN2WWtCUmtkOFhVeTdZUGZKaFRLNXlka0RiN3BGdlBZOTdRdUR6WHVXODZPeGJQUTZsN0FVOGRDbGxnLXFOaEdDeXYzR1VEQWppUmwyaW05aUNHM3ZkUEo3Yg?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양홀딩스, 반도체 CMP 패드 기업 지투엔 434억원에 인수…소재 사업 확대",
+    "source": "스마트경제",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MbUs2VWZSb1dOQWVGWG9ES0FMcU91aXNkUy1xMTRzYnNTZEkzTVNqNE9fX3MtR1p5WHdjdmxkU3pVcWtOcEE4TlZfME5aSnJOa2hCUmNYUzh5Rk13VV9uUi1taUR5VlZXZFctOC1PUQ?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양홀딩스, 반도체 CMP 패드 업체 지투엔 434억원에 인수",
+    "source": "빅데이터뉴스",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wdzljcGE2R1QzekEydjl5WE1KSVBhc242OXMzZHZUUjBUSnRuZFRDanp3Qnlxd0pBNTVMd2t0bkdUc0JuTU55a2dPWl9OdHlBUG5vYTdCMFhReUw2VkFGbHVlUFZtckFzTWFDYlhzeDdIVTEtQWRIR0hYR3A?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양그룹, 반도체 소재 영토 넓힌다 … CMP 패드 기업 '지투엔' 지분 100% 인수",
+    "source": "뉴데일리 경제",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBOOUtuVEdiaUlHaG9jRnptTjl3bUE4czZPWTdQbDg1ekZLOWlpQVpqelRGc1BQWlhkQzU5d0VHcy1CMWIyRFRES1lUa2wtRXo4aWlVaURQTGp4Y2w2V1BQdkVoSnBYVkF5V2xSU3hObk14Mm5hTWV3dVMyTdIBgAFBVV95cUxPd0FVdFlPZWVUazI4NnE0QTRiYXJUaG5xeENDd0o2aEczbzYwQWJCcFA2RlRaeWZKQjBQOHNleWpVQU5IODdaakhCZzFzR2JXMjN2V1E0SUpVUEJMaDFYOXEtQ2k4UmYzSm5hTjlyay1WbC11cUlIU0lFTkdmUWxYdA?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양홀딩스, 반도체 CMP 패드 기업 ‘지투엔’ 434억에 인수",
+    "source": "뉴스웨이브",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDYjc2NVFvR3paN3UxdmFNVW9YRzhobXA1YUI0eU5OMDFZSzQ1enlidXJKQ0N2OE9XdXYxMHJ0X0NyeFVrTWZUaDhlZEsxMFVCOUVhVmhNWjVBeTl4d3ZJNkNvUDI3bFFLS1E?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양홀딩스, 'CMP 패드' 지투엔 434억원에 인수…반도체 소재 사업 확대",
+    "source": "글로벌경제신문",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tVzRxNEtfa2xHd09PV1hlaTJNWnJDaU9qLW1MY1ZYM3ZJMlF5aEZsdnk2WUNTQ19EZDBVbnNOVFpxTEtGM1E4anJSNzNpLXhRT0ZrZkxuamhJelUyeG9JamJNb05pdzZJTzhuUNIBcEFVX3lxTE1jRzRMa2YzSHBKNTZPWDlVa0tlR0dmTktPN05VUm1MaFh1M3FHZTROT3JZRW9MdjR6X1BJUXVyM1ZFN3FiYVlVUDlYdTZ4WGdHcEpVc3VPTTRxY0JqOGEyeXZoaW1WUm1kYkNNZ21xaFQ?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양홀딩스, 반도체 소재기업 지투엔 434억원에 인수…CMP 패드 사업 진출",
+    "source": "더트래커",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rdVhMb1RqOXdnWUlJNUd1dTY1OXVia1E1Q0pfeXdKVGdmME5aQl9NUnBzWU9QWHY4a2xpeTYwbEpvZFU3a1pvTFppMFBHOWpaQTBhbXY0N2I?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "[M&A] 삼양홀딩스, 반도체 CMP 패드 기업 '지투엔' 434억원에 인수",
+    "source": "파이낸셜포스트",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rdmJWRHlHaXVzQVBkTFZaY0xGdW1SS3QwTXZBUWY5ZkgxMm0xZG1BWHRYVzFVdDAwMWNqTjNaUGloLS1VaGxBU1FPVkxXQzk1QkVMM2RsUXRleklFRHc0Q2U1R1J1RlpYS25rbGhlNER0QTFR?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양홀딩스, 반도체 미세공정 핵심 소재 CMP 패드 품었다…정밀화학 기술 영역 확장",
+    "source": "이코노미사이언스",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11YlVDQ3V6NzQzRjd5VVJtZENJRUNPSU1pb19OUWVMU2tOMVNmSUk0UURKRVB3enhDOGRjQ1NrMl83b2h0bE1TWFNKR3NINHBuemt0WDRjemFDQUpsaUNpWG8yYzJxZmN3TnJrT05SVQ?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양홀딩스, CMP 패드 기업 ‘지투엔’ 434억원에 인수",
+    "source": "헤럴드경제",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ka3podUFON29VMVBjNm4xNEtTNGJHdTI5ZFJlMTR3SVFWOWNnMDlNeXdrT3BWYm1mNnVuNkFZeTZtbWdxU3RBcWkwR05lQWRLLURvdUNR?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양홀딩스, 지투엔 434억에 인수…반도체 소재 사업 확대",
+    "source": "FETV",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiUTRubWp4Q1NuR0Y1MkpIdXNodE82Z0lJNjR4cmpjZzhiWkZta3BiZU94dWF6VHFyWVpXaHRTaW9GN1BRVC1ick1UeDFrQXdkZ19odkhPdjZBXzFfajNDY0RiVTVrazB3?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "매출 88억社 434억에 품은 삼양…반도체 M&A 승부수",
+    "source": "뉴스톱",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCODVMQ1FmMXZYenc3WG1CLW4tVGFPQktTcEZjSmZGbU01R1JEd2NGOWVtQ1RYUHQxVkR5eWN5RXJYQWFCejMxb2RudERlaGV0WDZVTFMtYkRhWE1ZbVE?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양홀딩스, 434억원에 지투엔 인수…반도체 연마 소재 사업 진출",
+    "source": "메디컬투데이",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OdWl6ODFyRmcwb1dEUG91OW5aaFFQRGsySDNHMWl5OWFpQVUzYmFnb3VPNWtoTEFnZzcwUm5pNHc3NXBtYkotUlNxMFpZUzlTTFllMFZ0eW5PWVZEM2tYOWNMMUhWS3loOEM4OA?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양홀딩스, 434억원에 지투엔 인수…반도체 소재 사업 영토 확장",
+    "source": "아주경제",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0ydkpFN1p4UGRWbnc4cHZuYmlUTDA2c2ZuSEJwWWxfSVVXUFk5eDM3NFdNVDRidkRuZEcxNWpVWW93bEd6S3gzdUFSRWc0bURxbnJubnFWNkozQQ?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   }
+  ]
+ }
+}
