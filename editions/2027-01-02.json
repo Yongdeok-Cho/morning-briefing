@@ -1,0 +1,669 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T10:33+09:00",
+ "summary": "CMP 패드 과점 재편과 세리아 계면 동역학",
+ "theme": "세리아 연마입자의 chemical tooth 메커니즘",
+ "day": 3,
+ "total_days": 22,
+ "rows": [
+  {
+   "name": "TSMC",
+   "code": "TSM",
+   "price": 339.0899963378906,
+   "chg": -0.6708092191011537,
+   "cap": 1758.681104384,
+   "cur": "$"
+  },
+  {
+   "name": "ASML",
+   "code": "ASML",
+   "price": 1354.2900390625,
+   "chg": -0.9783064959304989,
+   "cap": 521.967403008,
+   "cur": "$"
+  },
+  {
+   "name": "Intel",
+   "code": "INTC",
+   "price": 55.52000045776367,
+   "chg": -1.8561061388102054,
+   "cap": 295.08878336,
+   "cur": "$"
+  },
+  {
+   "name": "SK Hynix",
+   "code": "000660",
+   "price": 1124000.0,
+   "chg": -2.8522039757994815,
+   "cap": 792614.806749184,
+   "cur": "₩"
+  },
+  {
+   "name": "Samsung",
+   "code": "005930",
+   "price": 176100.0,
+   "chg": -2.7609055770292654,
+   "cap": 1146750.362451968,
+   "cur": "₩"
+  },
+  {
+   "name": "AMAT",
+   "code": "AMAT",
+   "price": 286.239990234375,
+   "chg": -1.679667010071964,
+   "cap": 225.307377664,
+   "cur": "$"
+  }
+ ],
+ "tocs": [],
+ "notices": [
+  "오늘의 논문 검색 결과가 없습니다.",
+  "특허 검색에 실패했습니다. (Google Patents 503)"
+ ],
+ "data": {
+  "edition_summary": "CMP 패드 과점 재편과 세리아 계면 동역학",
+  "market_insight": {
+   "headline": "장비 둔화 속 소모품 M&A가 가리키는 패러다임",
+   "bullets": [
+    "**동반 약세** — 삼성전자(-2.76%)와 SK하이닉스(-2.85%)의 조정 속 ==소모품의 단위 스텝당 가치 증대==",
+    "**패드 수직계열화** — 삼양홀딩스의 지투엔 인수는 CMP 소모품 패키징 공급망의 본격적인 재편 신호",
+    "**공정 집약도** — 설비 증설이 지연되더라도 적층 수 확대에 따른 CMP 통과 스텝 수 증가는 불가피"
+   ],
+   "longread": {
+    "title": "설비 증설 절벽과 소모성 소재 가치 사슬의 분기점",
+    "dek": "반도체 주가 조정 국면에서 드러나는 공정 소모품의 구조적 지배력과 인수합병의 함의",
+    "paragraphs": [
+     "삼성전자와 SK하이닉스가 각각 2%대 후반의 하락세를 기록하고 AMAT와 ASML 등 글로벌 장비주가 일제히 조정을 받는 현상은 시장이 단기 설비투자 축소를 기정사실화하고 있음을 보여준다. 그러나 메모리 제조사의 주가 조정을 단순 수요 둔화의 전조로만 해석하는 것은 절반의 진실에 불과하다. 증설 속도가 늦춰지는 국면에서도 단위 칩당 공정 난이도와 적층 수는 지속적으로 상승하고 있으며, 이는 웨이퍼 1장이 겪어야 하는 평탄화 연마 스텝의 총량이 장비 출하량과 무관하게 유지되거나 오히려 증가함을 뜻한다.",
+     "이러한 시점에 단행된 삼양홀딩스의 지투엔 인수(434억원, 지분 100%)는 정밀화학 지주사가 반도체 전공정 핵심 소모품으로 영역을 본격 확장하는 전략적 변곡점을 시사한다. 지투엔은 연매출 88억원 규모의 비상장 CMP 패드 전문 기업으로, 5배에 달하는 멀티플을 지불하고 인수한 배경에는 CMP 패드가 지닌 높은 진입장벽과 과점적 공급 구조가 자리 잡고 있다. 글로벌 패드 시장은 특정 외산 기업이 장악해 왔으며, 국내 소자업체들은 공급망 다변화와 국산화를 위해 신뢰성 있는 패드 벤더를 절실히 요구해 왔다.",
+     "슬러리 연구원의 관점에서 패드 제조사의 주체 변화는 단순한 금융 거래로 끝나지 않는다. 연마 성능의 최종 결과물은 슬러리 단독이 아니라 ==패드의 탄성 계수와 미세 기공(pore) 구조가 슬러리 유체역학과 연마입자 포집에 미치는 상호작용==에 의해 결정되기 때문이다. 패드 국산화 및 공급망 재편은 향후 고객사 라인에서 슬러리와 패드를 통합 패키징하여 공급하려는 화학 기업들의 전략적 연합을 촉발할 가능성이 높으며, 이는 단품 슬러리 공급업체에 새로운 기술적 종속 혹은 기회를 동시에 부여한다.",
+     "결국 이번 사이클의 승부처는 장비 대수가 아닌 계면 소모품의 통합 최적화 역량에 있다. 과거에는 공정 마진이 넓어 범용 패드와 표준 슬러리의 단순 조합으로도 수율 확보가 가능했으나, 3차원 적층과 미세 패턴 노드가 심화되면서 패드 표면 조도와 슬러리 계면 전하의 일치 없이는 잔류 결함(Defect)을 제어하기 불가능해졌다. 소모품 생태계의 합종연횡은 고객사 평가 창구에서의 기술 표준 요구 수준을 한 차원 높이는 계기가 될 것이다.",
+     "반면 이 논지가 흔들리는 반대 시나리오는 소자업체들이 설비투자 축소를 넘어 가동률 자체를 급격히 낮추며 웨이퍼 투입량 자체가 장기 침체에 빠지는 경우다. 단위 웨이퍼당 스텝 수가 늘더라도 절대 투입량이 임계점 이하로 급감한다면 소모품 기업의 고정비 부담이 증폭되어 프리미엄 멀티플을 정당화하기 어려워질 수 있다."
+    ],
+    "pull_quote": "장비 주문은 줄어도 웨이퍼가 통과해야 하는 평탄화 소모품의 시간은 줄지 않는다.",
+    "watch": [
+     "지투엔 패드 라인의 국내 종합반도체기업(IDM) 양산 퀄리피케이션 진척도",
+     "소자업체들의 분기별 웨이퍼 투입량 대비 공정 스텝별 소모품 비용 추이",
+     "슬러리-패드 턴키 패키징 공급을 위한 정밀화학사 간 전략적 제휴 형성 여부"
+    ]
+   }
+  },
+  "industry_needs": [
+   {
+    "need": "외산 의존 패드 공급망 다변화",
+    "pain": "글로벌 과점 제조사 의존에 따른 가격 협상력 부재 및 수급 불안정",
+    "refs": [
+     1,
+     8,
+     24
+    ]
+   },
+   {
+    "need": "슬러리-패드 계면 일체화",
+    "pain": "독립 공급된 패드와 슬러리 조합 시 불예측 미세 스크래치 및 결함 발생",
+    "refs": [
+     2,
+     14,
+     21
+    ]
+   },
+   {
+    "need": "고단화 대응 CMP 생산성",
+    "pain": "적층 스텝 증가로 평탄화 공정 시간 및 소모품 교체 다운타임 가중",
+    "refs": [
+     1,
+     22
+    ]
+   }
+  ],
+  "cmp_tech": [
+   {
+    "tag": "CMP 패드 소재",
+    "title": "폴리우레탄 CMP 패드 **물성 제어**와 공급망 내재화",
+    "lede": "삼양홀딩스의 지투엔 인수로 가속화되는 패드 국산화 및 계면 트라이볼로지 최적화 기술",
+    "points": [
+     {
+      "label": "배경",
+      "text": "삼양홀딩스가 패드사 지투엔 지분 100%를 434억원에 인수하며 소재 사업 확장."
+     },
+     {
+      "label": "핵심 기술",
+      "text": "패드 기공 구조 균일도와 점탄성 제어를 통한 슬러리 분배 및 유체역학적 마찰 최적화."
+     },
+     {
+      "label": "효과",
+      "text": "글로벌 과점 품목 국산화 대체 및 슬러리-패드 복합 거동 해석 기반 결함 저감."
+     },
+     {
+      "label": "시사점",
+      "text": "슬러리 설계 시 특정 패드 물성에 종속되지 않는 계면 적응형 분산 설계 필요."
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "434억원",
+      "label": "지투엔 인수 총액"
+     },
+     {
+      "value": "88억원",
+      "label": "지투엔 직전 연매출"
+     }
+    ],
+    "refs": [
+     1,
+     2,
+     8,
+     24
+    ],
+    "players": [
+     {
+      "name": "삼양홀딩스",
+      "role": "패드",
+      "activity": "지투엔 인수를 통해 반도체 CMP 패드 시장 진출 및 지분 100% 확보",
+      "refs": [
+       1,
+       12
+      ]
+     },
+     {
+      "name": "지투엔",
+      "role": "패드",
+      "activity": "연매출 88억원 규모의 CMP 패드 기술 보유 및 피인수 기업",
+      "refs": [
+       2,
+       24
+      ]
+     },
+     {
+      "name": "삼성전자",
+      "role": "소자",
+      "activity": "CMP 공정 소모품 다변화를 추진하는 주요 반도체 제조사",
+      "refs": []
+     },
+     {
+      "name": "SK하이닉스",
+      "role": "소자",
+      "activity": "미세공정 및 고단화 메모리 라인에 CMP 패드와 슬러리를 적용하는 수요처",
+      "refs": []
+     }
+    ],
+    "longread": {
+     "title": "트라이볼로지 관점에서 본 패드 M&A의 파급력",
+     "dek": "기공의 점탄성과 슬러리 막 형성 메커니즘이 결정하는 연마 결함 제어의 본질",
+     "paragraphs": [
+      "삼양홀딩스의 지투엔 인수는 국내 CMP 소모품 생태계에서 패드의 기계적 물성과 화학적 슬러리의 상호작용을 재조명하게 만든다. 연마 과정에서 패드는 단순한 기계적 지지체가 아니라 슬러리 입자를 웨이퍼 계면으로 이송하고 국소 유체 압력을 형성하는 동역학적 반응기 역할을 수행한다. 폴리우레탄 매트릭스 내부의 기공 크기 분포와 표면 조도가 불균일하면 국소 전단 응력이 집중되어 마이크로스크래치가 발생한다.",
+      "슬러리 R&D 현장에서 흔히 범하는 오류는 패드를 불변의 경계조건으로 간주하고 입자 분산 안정성에만 매달리는 것이다. 그러나 접촉역학적 모델에 따르면 웨이퍼와 접촉하는 실제 면적은 패드 아스페리티(asperity)의 탄성 변형률에 종속된다. 따라서 ==패드의 완화탄성계수 변화는 연마입자가 웨이퍼 표면에 가하는 수직 하중 벡터를 직접 변경==하므로 슬러리 제거율 편차를 야기한다.",
+      "지투엔의 기술력을 흡수한 대형 화학 지주사의 등장은 향후 패드 기공 내부의 화학적 친화도 튜닝으로 이어질 개연성이 높다. 친수성 폴리올 배합이나 표면 개질을 통해 세리아 슬러리의 흡착 거동을 제어하는 고기능성 패드가 등장할 경우, 기존의 범용 슬러리는 연마 불균일도(WIWNU) 악화라는 벽에 부딪힐 수 있다. 슬러리 개발 초기 단계부터 패드 표면 에너지와의 매칭을 고려해야 하는 이유가 여기에 있다.",
+      "결국 슬러리 개발자는 공급망 내재화 트렌드를 단순한 제조사 변경으로 보아서는 안 되며, 패드 표면 텍스처와 슬러리 유변 물성의 상관관계를 규명하는 계면 공학적 시각을 확립해야 한다. 패드의 컨디셔닝 주기와 마모율에 따른 슬러리 입자의 체류 시간 변화를 정량화하지 못한다면, 고단화 공정이 요구하는 엄격한 평탄화 규격을 맞출 수 없다.",
+      "다만 국내 신규 패드 진영이 소자업체의 엄격한 배치 간 균일성(Batch-to-Batch) 기준을 통과하지 못하고 양산 라인 진입에 장기간 실패한다면, 패드 중심의 소재 통합 구상은 실험실 수준의 구호에 그칠 위험이 존재한다."
+     ],
+     "pull_quote": "패드의 아스페리티 변형률을 배제한 슬러리 분산 설계는 절반의 공학에 불과하다.",
+     "watch": [
+      "신규 패드 채용 시 슬러리 소모량(Flow rate) 저감 효율성",
+      "컨디셔닝 다이아몬드 디스크 마모에 따른 패드 수명 데이터",
+      "소자업체 신규 라인 내 국산 패드-슬러리 동시 평가 프로젝트"
+     ]
+    },
+    "diagram": {
+     "title": "CMP 패드-슬러리 계면 접촉 및 제거 메커니즘",
+     "abrasive": "CeO2 입자",
+     "pad": "폴리우레탄 발포 패드",
+     "polish_stop_after": 0,
+     "layers": [
+      {
+       "name": "연마 대상 산화막",
+       "material": "SiO2",
+       "role": "제거 대상 절연막",
+       "thickness": 0.8,
+       "remove": true
+      },
+      {
+       "name": "식각 정지막",
+       "material": "SiN",
+       "role": "연마 정지층",
+       "thickness": 0.1
+      },
+      {
+       "name": "실리콘 기판",
+       "material": "Si",
+       "role": "하부 기판",
+       "thickness": 2.0
+      }
+     ],
+     "caption": "**패드 표면 아스페리티**와 접촉한 연마입자가 계면 전단력을 전달하여 산화막을 평탄화하는 구조."
+    }
+   },
+   {
+    "tag": "세리아 계면 동역학",
+    "title": "격자 결함 제어를 통한 **Chemical Tooth** 연마 최적화",
+    "lede": "도핑 기반 세리아 입자의 Ce3+ 활성점 극대화와 화학 기계적 시너지 달성 방안",
+    "points": [
+     {
+      "label": "배경",
+      "text": "유리 및 유전체 연마에서 제거율 향상과 표면 조도 개선의 상충 관계 극복 필요."
+     },
+     {
+      "label": "핵심 기술",
+      "text": "희토류 도핑을 통한 입자 결정 구조 제어 및 표면 Ce3+ 농도 향상."
+     },
+     {
+      "label": "효과",
+      "text": "최적 도핑 조건(4%)에서 제거율 47.87 nm/min 달성 및 8%에서 최저 조도 구현."
+     },
+     {
+      "label": "시사점",
+      "text": "화학적 결합 형성 속도와 기계적 탈착 거동의 정밀 균형이 슬러리 설계의 핵심."
+     }
+    ],
+    "key_figures": [
+     {
+      "value": "47.87 nm/min",
+      "label": "Nd 도핑 세리아 제거율 정점"
+     },
+     {
+      "value": "4% vs 8%",
+      "label": "제거율 및 조도 최적 도핑비"
+     }
+    ],
+    "refs": [],
+    "players": [
+     {
+      "name": "케이씨텍",
+      "role": "슬러리",
+      "activity": "세리아 기반 반도체 절연막 CMP 슬러리 및 평탄화 소재 개발",
+      "refs": []
+     },
+     {
+      "name": "삼성전자",
+      "role": "소자",
+      "activity": "첨단 로직 및 메모리 전공정에서 고선택비 세리아 슬러리 채택",
+      "refs": []
+     },
+     {
+      "name": "SK하이닉스",
+      "role": "소자",
+      "activity": "3D 낸드 및 D램 유전체 평탄화 공정에서 무결함 슬러리 적용",
+      "refs": []
+     }
+    ],
+    "longread": {
+     "title": "격자 결함이 지배하는 계면 반응 속도론",
+     "dek": "표면 Ce3+ 이온과 실란올 그룹의 결합 에너지가 연마율과 결함에 미치는 물리화학적 경로",
+     "paragraphs": [
+      "세리아 슬러리가 실리카 산화막 CMP에서 독보적인 제거율을 나타내는 근원적 이유는 기계적 절삭력이 아니라 Chemical Tooth라 불리는 화학적 흡착 반응에 있다. 산화막 표면의 실란올(Si-OH) 그룹과 세리아 표면의 세라놀(Ce-OH) 그룹이 탈수 축합 반응을 거치며 일시적인 Ce-O-Si 화학 결합을 형성한다. 패드의 상대 운동에 의해 입자가 전방으로 이동할 때, Si-O-Si 백본 결합보다 Ce-O-Si 결합 강도가 국소적으로 우세해지면서 산화막 단량체 단위가 웨이퍼 표면으로부터 뜯겨져 나간다.",
+      "최근 Nd3+와 같은 3가 희토류 양이온을 세리아 격자에 도핑하여 표면 Ce3+ 분율을 인위적으로 증대시키는 접근법은 이 메커니즘을 화학양론적으로 증명한다. 문헌에 따르면 도핑량 4%에서 Ce3+ 농도가 극대화되며 제거율이 47.87 nm/min으로 정점에 도달한다. Ce3+ 이온의 증가는 전하 보상을 위한 산소 공공(Oxygen Vacancy) 형성을 촉진하며, 이는 표면 반응 활성도를 극대화하여 화학적 결합 형성을 가속하는 결정적 요인으로 작용한다.",
+      "그러나 여기서 주목해야 할 현상은 기계적 마찰과 화학 반응 간의 위상차다. 도핑 농도가 8%로 상승하면 형상학적 변화와 접촉각 감소로 인해 마찰 계수가 변하며, 제거율 정점과는 다른 지점에서 ==표면 조도 최저치를 달성하는 기계·화학적 시너지==가 관찰된다. 이는 제거율의 극대화 조건과 표면 결함(거칠기 및 스크래치)의 최소화 조건이 격자 결함 농도 축에서 서로 분리되어 존재함을 시사한다.",
+      "따라서 차세대 세리아 슬러리 연구의 방향은 단순히 입자 크기를 키우거나 기계적 경도를 높이는 방식에서 벗어나야 한다. 입자 표면의 점결함(Point Defect) 농도와 국소 산화수를 정밀 설계함으로써, 웨이퍼와의 계면 결합 형성 속도($k_1$)와 패드 전단력에 의한 파단 속도($k_2$)의 동역학적 균형점을 찾아내는 것이 핵심이다.",
+      "만약 산화막 증착 조건의 변화로 인해 막질 표면의 Si-OH 밀도가 극단적으로 낮아지거나 치밀한 배리어 층이 개입할 경우, 세리아의 화학적 흡착 메커니즘 자체가 저해되어 본 도핑 효과의 우위가 무력화될 수 있다."
+     ],
+     "pull_quote": "산소 공공이 유도한 Ce3+ 활성점이 산화막 단량체를 뜯어내는 화학적 집게다.",
+     "watch": [
+      "세리아 입자 합성 공정 중 molten salt 소성 시 산소 분압 제어성",
+      "XPS 분석을 통한 양산 로트별 Ce3+ 대 Ce4+ 표면 분율 재현성",
+      "산화막 외 질화막(SiN)에 대한 Chemical Tooth 반응 억제율"
+     ]
+    },
+    "diagram": {
+     "title": "STI 공정 산화막 평탄화 적층 구조",
+     "abrasive": "Nd 도핑 CeO2 입자",
+     "pad": "고경도 폴리우레탄 패드",
+     "polish_stop_after": 0,
+     "layers": [
+      {
+       "name": "오버버든 산화막",
+       "material": "SiO2",
+       "role": "평탄화 제거 대상",
+       "thickness": 0.5,
+       "remove": true
+      },
+      {
+       "name": "질화막 정지층",
+       "material": "SiN",
+       "role": "연마 스탑퍼",
+       "thickness": 0.15
+      },
+      {
+       "name": "트렌치 분리 실리콘",
+       "material": "Si",
+       "role": "트랜지스터 활성 영역",
+       "thickness": 1.2
+      }
+     ],
+     "caption": "**세리아 입자의 화학 결합**을 통해 상부 SiO2를 선택적으로 제거하고 SiN에서 정지하는 구조."
+    }
+   }
+  ],
+  "papers": [],
+  "study": {
+   "why_it_matters": [
+    {
+     "label": "메커니즘",
+     "text": "세리아 슬러리의 높은 제거율은 단순 연마가 아닌 계면 화학 반응(Chemical Tooth)에 기인함."
+    },
+    {
+     "label": "연결",
+     "text": "패드 국산화 및 입자 도핑 기술 모두 최종적으로는 이 원자 단위 반응 제어로 귀결됨."
+    }
+   ],
+   "concept": {
+    "title": "Chemical Tooth 메커니즘과 반응 속도론",
+    "equation": "\\equiv \\text{Ce}-\\text{OH} + \\equiv \\text{Si}-\\text{OH} \\xrightarrow{k_1} \\equiv \\text{Ce}-\\text{O}-\\text{Si} \\equiv + \\text{H}_2\\text{O} \\xrightarrow{k_2, \\tau} \\text{CeO}_2 + \\text{Si(OH)}_4",
+    "equation_note": "$k_1$은 축합 반응 속도 상수, $k_2$는 패드 전단 응력($\\tau$) 하에서 실리콘 원자가 기판 격자로부터 박리되는 제거 속도 상수.",
+    "points": [
+     {
+      "label": "반응 경로",
+      "text": "세리아 입자 표면의 Ce-OH 활성점이 실리카 막 표면의 Si-OH와 화학적으로 탈수 축합하여 견고한 가교 형성."
+     },
+     {
+      "label": "기계적 전단",
+      "text": "패드 회전에 따른 상대 속도로 전단 하중이 가해질 때 더 취약한 하부 Si-O-Si 결합이 파단되며 제거 유발."
+     },
+     {
+      "label": "Ce3+ 이온의 역할",
+      "text": "표면 Ce3+와 산소 공공의 농도가 높을수록 전자 공여 및 배위 결합 형성이 촉진되어 축합 반응 장벽 감소."
+     }
+    ],
+    "curve": {
+     "title": "Ce3+ 도핑 농도에 따른 산화막 제거율(MRR) 및 표면 조도 거동",
+     "shape": "valley",
+     "x_label": "Nd 도핑 농도 (wt%)",
+     "y_label": "상대적 제거율 및 표면 조도",
+     "regions": [
+      {
+       "from": 0.0,
+       "to": 0.4,
+       "label": "반응 활성화 구간"
+      },
+      {
+       "from": 0.4,
+       "to": 0.8,
+       "label": "기계적 시너지 구간"
+      },
+      {
+       "from": 0.8,
+       "to": 1.0,
+       "label": "응집 및 포화 구간"
+      }
+     ],
+     "marks": [
+      {
+       "at": 0.4,
+       "label": "제거율 피크 (47.87 nm/min)"
+      },
+      {
+       "at": 0.8,
+       "label": "표면 조도 최저점"
+      }
+     ],
+     "caption": "도핑 4%에서 **Ce3+ 활성점 극대화**로 제거율 정점에 도달하며, 8%에서 기계·화학 시너지로 조도 최저치를 형성."
+    },
+    "diagram": null
+   },
+   "readings": [
+    {
+     "focus": "지르코니아 세라믹 보철물 개발 및 Ce-TZP/A 나노복합체의 **기계적 내파괴 물성** 고찰",
+     "title": "Current status of zirconia restoration",
+     "journal": "Journal of Prosthodontic Research",
+     "year": "2013",
+     "doi": "10.1016/j.jpor.2013.09.001",
+     "authors_list": [
+      "Takashi Miyazaki",
+      "Takashi Nakamura",
+      "Hideo Matsumura",
+      "Seiji Ban",
+      "Taira Kobayashi"
+     ],
+     "corresponding_display": "Takashi Miyazaki",
+     "corresponding_label": "Corresponding",
+     "affiliation": "SHOWA Medical University",
+     "cited_by": 983,
+     "openalex": "https://openalex.org/W1989540378",
+     "verified": true,
+     "type": "Seminal",
+     "authors": "Takashi Miyazaki et al."
+    },
+    {
+     "focus": "7nm 이하 미세공정 CMP 계면에서의 **접촉역학·윤활 모델 및 전기화학 반응** 종합 개요",
+     "title": "A review on chemical and mechanical phenomena at the wafer interface during chemical mechanical planarization",
+     "journal": "Journal of materials research/Pratt's guide to venture capital sources",
+     "year": "2021",
+     "doi": "10.1557/s43578-020-00060-x",
+     "authors_list": [
+      "Jihoon Seo"
+     ],
+     "corresponding_display": "Jihoon Seo",
+     "corresponding_label": "Corresponding",
+     "affiliation": "Clarkson University",
+     "cited_by": 196,
+     "openalex": "https://openalex.org/W3084654062",
+     "verified": true,
+     "type": "Review",
+     "authors": "Jihoon Seo"
+    },
+    {
+     "focus": "CeO2 입자에 대한 Nd3+ 도핑이 유도한 **Ce3+ 활성도 향상과 47.87 nm/min 제거율** 메커니즘",
+     "title": "Dual impact of Nd3+ doping on CeO2 abrasives: enhancing chemical and mechanical effects in chemical–mechanical polishing",
+     "journal": "Surface Science and Technology",
+     "year": "2025",
+     "doi": "10.1007/s44251-025-00072-x",
+     "authors_list": [
+      "Yesheng Zhang",
+      "Hong Lei",
+      "Jianhua Zhang",
+      "Liqiang Luo"
+     ],
+     "corresponding_display": "Hong Lei",
+     "corresponding_label": "Corresponding",
+     "affiliation": "Shanghai University",
+     "cited_by": 11,
+     "openalex": "https://openalex.org/W4407705336",
+     "verified": true,
+     "type": "Recent",
+     "authors": "Yesheng Zhang et al."
+    }
+   ],
+   "patents": [],
+   "plan": [
+    {
+     "time": "08:30",
+     "minutes": 20,
+     "task": "R3 초록을 바탕으로 Ce3+ 농도 변화와 4% 및 8% 도핑 지점의 물성 분리 현상 정리"
+    },
+    {
+     "time": "08:50",
+     "minutes": 25,
+     "task": "R2 문헌의 계면 접촉역학과 화학 반응 속도론 모델을 Chemical Tooth 반응식과 매핑"
+    },
+    {
+     "time": "09:15",
+     "minutes": 15,
+     "task": "패드 물성(지투엔 M&A 이슈)과 세리아 계면 화학이 결합하는 통합 설계 가설 도출"
+    }
+   ],
+   "self_check": [
+    {
+     "q": "CeO2 연마 입자 표면에서 Ce3+ 농도가 증가할 때 산화막 제거율이 향상되는 물리화학적 메커니즘은 무엇인가?",
+     "a": "Ce3+ 증가는 산소 공공을 형성하여 입자 표면 반응성을 높이고, 실리카의 Si-OH 그룹과의 탈수 축합을 촉진해 강한 Ce-O-Si 화학 결합(Chemical Tooth)을 빠르게 형성하기 때문이다."
+    },
+    {
+     "q": "Nd3+ 도핑 세리아 연구에서 제거율 정점(4%)과 표면 조도 최적점(8%)이 서로 다르게 나타나는 이유는 무엇인가?",
+     "a": "4%에서는 Ce3+ 활성점에 의한 화학 반응 속도가 극대화되는 반면, 8%에서는 결정 구조(팔면체) 변형 및 접촉각·마찰 계수 변화에 따른 기계적 작용과 화학적 작용의 정밀 균형이 달성되기 때문이다."
+    },
+    {
+     "q": "삼양홀딩스의 지투엔 인수와 같은 CMP 패드 제조사의 재편이 슬러리 R&D 팀의 설계 방향에 미치는 2차적 영향은 무엇인가?",
+     "a": "패드의 점탄성과 기공 제어 기술이 단일 벤더 패키징으로 통합되면서, 슬러리 역시 특정 패드의 아스페리티 접촉 면적과 마찰 전단 응력에 정밀 동기화된 계면 맞춤형 분산 화학을 요구받게 된다."
+    }
+   ],
+   "theme": "세리아 연마입자의 chemical tooth 메커니즘"
+  },
+  "news": [
+   {
+    "title": "삼양홀딩스, 434억원에 지투엔 인수…반도체 소재 사업 확장",
+    "source": "한스경제",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJZWUyUlY2YW9hVFIyTVVDNlRiMS1jUTloNTVmRmxyV1BPckZvZ0RTZi14NThKRG5JWS02VmNKRE9vT2QwRXA1VUoybXVWeXkzVDRFWDlIRlJtMGZkM2paUGhOejNuaHY4NHZz0gFvQVVfeXFMTW03andETkN4amF6UXljWUJmdW5na3hjZTJWQ1BBM2JlZWdFZlBBOUdNbTV2dy1RMXkzUmNQYWlMTVM5MXF1ZGxZMUdIa0tiSkQ0czJUUDR0ZU4yWVQxQkVpc1FvM3J1eVhFLVUwOTFN?oc=5",
+    "date": "2027-01-02",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양홀딩스, 반도체 CMP 패드 업체 지투엔 434억원에 인수",
+    "source": "디일렉",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZTkVqdGI0akhSRWVzaU5SVldjWVdvUEduaEhkUUJ5Z05YWkJZaVA0WWVCSWt1OE13bnlFMFF0UzVHVWxLdENuT1NKOUxYUGZYUEpaTE82Nk93T3hzV2txRmFUcXZ6QQ?oc=5",
+    "date": "2027-01-01",
+    "lang": "ko"
+   },
+   {
+    "title": "Samyang Holdings Buys Chip CMP Pad Maker G2N for 43.4 Billion Won",
+    "source": "Seoul Economic Daily",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX3VtZ1lpeFRrcC12UFJDeDJhQ2FNMXdTMHozbTVIbVNnVTZ1bnlQUzYzSko2R1FETHJPclhIT1d1N0tPY0c4ZUZLYXktZS1ZR3JMSnZFaFoxZWI5eDZmOFowTWg5aU44UGd6ODhRNXQ3UDJFcmtUVE45N3hkUWtSN2MzSmhXTmthNEU0U0xENnFDVzdIVFMzLTZZYw?oc=5",
+    "date": "2026-12-31",
+    "lang": "en"
+   },
+   {
+    "title": "Samyang acquires CMP pad maker G2N for W43.4b",
+    "source": "헤럴드경제",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZLWVibVkzSlJtamJuQ0x4QzR2aG1PaUFGbEFmeW9xeVgwWk9icFhBQ2E4Y0xLNXVDazh4MDdTMjFETzFNVG9TWHJqS0o3WUJDUXdwUXB4SQ?oc=5",
+    "date": "2026-12-31",
+    "lang": "en"
+   },
+   {
+    "title": "Samyang buys chip-pad maker G2N for $32.7M to broaden materials push",
+    "source": "Dealroom",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTlVXSkhRVWNwRVBtUkFOWWxhSXBBM1FmZmdzWENOZ3Y5X0hNQWtZQ3U4QUNaTF9weFFVLWhFNGQyX1FOZ2pDb2drbU9Bb3FXeFI5X2RwbVFkOU5aeHFrMGZtbi1fU09Wcm1QaTdjb1doZ0o1d0NBOXQ0dE9tb294SlZDNG5XTXdVRERtWGVNODhmZW1ZM0N1X29HT3R3Ym1LdVhj?oc=5",
+    "date": "2026-12-31",
+    "lang": "en"
+   },
+   {
+    "title": "South Korea's Samyang Holdings to Acquire G2E for ₩43.4 Billion, Expanding Semiconductor Materials Reach with CMP Pads",
+    "source": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVZ1A1X0J3ZENLbmIyaGhFSzhZdTRpQzhiLTBOalFOa3FLRVI0LWNoVDFJYXA5T0IzaEhjbVFkeHdFNnFZNUxDRW1zN01HdnF2UmlYX3hCNC1fbXRGQzJkV1RtcXRKcHpmZWNrc05ucHRSNGFFVXc?oc=5",
+    "date": "2026-12-31",
+    "lang": "en"
+   },
+   {
+    "title": "Samyang Holdings Acquires Jituen for 43.4 Billion Won, Expands Semiconductor Materials Business",
+    "source": "파이낸셜뉴스",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XbF80R0drOUVDOU9uY0E0c2Z0dldaWjNBTnNvb0FpeURNZFgwMGk0U2tiZkFUYzdIcGRpUVJsc0VLZDVzeEFmR0JUeUVPQ1ppYjBHZV9LUzA?oc=5",
+    "date": "2026-12-31",
+    "lang": "en"
+   },
+   {
+    "title": "삼양홀딩스, 반도체 CMP 패드 기업 '지투엔' 434억원에 인수",
+    "source": "전자신문",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9pSXJ5aDZHQ2VvTWlRVWt4aG1LTFRTYTRxSHMwNzk2ZTRERXRPQkd5SzBhYlhJbVg4X0VxRkNHLVcxeWw4MWtodm9fNnJ2Zw?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양홀딩스, 반도체 CMP 패드 기업 '지투엔' 인수…신성장 기반 확보",
+    "source": "파이낸셜신문",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5obWVGQkxDblNKVDdDWm9yVzduaXZxa0FtcjF2TlhfS1E3eGhKWTl2RmQwb1hWQzI0bmM1VWUxMFZqMEpub05ZVHFDRnF6d2pCUUtnSEFBTjF1MlAwMjlMZklJRng4Z1RobEJv?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양홀딩스, 반도체 CMP 패드 기업 '지투엔' 인수",
+    "source": "연합인포맥스",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iRjczeWxBQU9mNjdqNm1Ua1V5NlpGSnJ0aktPRGs2RE1TWU01QXJQc0R0XzRjcTVjTzVtT3M5VUFWbElPMHJwa3FZaVVvQ1AwRXVMaGJKckI2ZldOTVZYSlBHMmtOa0hQRUJ5Q0dhbVQ?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양홀딩스, 반도체 CMP 패드 기업 지투엔 인수... 434억원 규모",
+    "source": "브릿지경제",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GMURJYVZFMHVtSnBOVXlYSk9SWENObDc2eTBxaFN0UHBVOFdYY1VISVowRkhUT0RTVkxjV0RzU1BKQUdfQUtnME16Ui1weTdaVlM5R25SZw?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양홀딩스, 지투엔 지분 100% 인수…CMP 패드 사업 확보",
+    "source": "라이센스뉴스",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jUTZBellHeFZYdFdmeTM4b01ZVWs0LTlhU0tDdm05WHgzeXFLTkNXck9zSXZDYkFfdjN1RExxeHJKeHptUE0tTmhyYXBjNzRrN3NyVlh5MzdGamM4ZHdhLVQ1SHFSLWxYdFVZ?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양홀딩스, 반도체 CMP 패드 기업 지투엔 434억원에 인수…소재 사업 확대",
+    "source": "스마트경제",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MbUs2VWZSb1dOQWVGWG9ES0FMcU91aXNkUy1xMTRzYnNTZEkzTVNqNE9fX3MtR1p5WHdjdmxkU3pVcWtOcEE4TlZfME5aSnJOa2hCUmNYUzh5Rk13VV9uUi1taUR5VlZXZFctOC1PUQ?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양홀딩스, 반도체 소재기업 ‘지투엔’ 인수…CMP 패드 시장 진출",
+    "source": "이데일리",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeldrVmNZR0hvZENRaW5pc0ZON3VlaWtXeURob21BWWN2WWtCUmtkOFhVeTdZUGZKaFRLNXlka0RiN3BGdlBZOTdRdUR6WHVXODZPeGJQUTZsN0FVOGRDbGxnLXFOaEdDeXYzR1VEQWppUmwyaW05aUNHM3ZkUEo3Yg?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양홀딩스, 반도체 소재 사업 확장… 434억 투입해 CMP 패드사 지투엔 인수",
+    "source": "데일리포스트",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xZldnaGNMTDJaelFvU00yUW83SWVaZFpBMFhDODk1SmRsb2ZXc0xBTC1peGNNZk45TE5PamFKQVZLQnNfd0lOT1owTDJ4Q1E4Q1lqZUVnTEtYZVZnMS1xMW0yd2ZPdzRoYkZuTzJfc9IBc0FVX3lxTFBuakY0dTE5RlUzQkRZVDQ4d1Q4MEFMOUdWejdhUXdWUUMyc25Od3YzRVgtclJVVWFZV2VUakZDTkE4T0FIZy1tRHEwX0xLTHREYkg2eHR3eGlBclpnaDVSdEk4d2VZVzZ0ejRMTkYtWHJ2TUE?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양홀딩스, 반도체 CMP 패드 기업 '지투엔' 434억에 인수",
+    "source": "뉴스1",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xLWFRNjhtZjBDNElZMnN3RHdCWE0yblgxZDEwbG84c2hDTFlqZ0N3MlBJR3hmWVZZTW5pYVN2YUJZYXc1OFVzUWJmY0JrV3ZzWmtPOElrN1Q1NTBlQkt4SHFsQ0Q?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양홀딩스, 'CMP 패드' 지투엔 434억원에 인수…반도체 소재 사업 확대",
+    "source": "글로벌경제신문",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tVzRxNEtfa2xHd09PV1hlaTJNWnJDaU9qLW1MY1ZYM3ZJMlF5aEZsdnk2WUNTQ19EZDBVbnNOVFpxTEtGM1E4anJSNzNpLXhRT0ZrZkxuamhJelUyeG9JamJNb05pdzZJTzhuUNIBcEFVX3lxTE1jRzRMa2YzSHBKNTZPWDlVa0tlR0dmTktPN05VUm1MaFh1M3FHZTROT3JZRW9MdjR6X1BJUXVyM1ZFN3FiYVlVUDlYdTZ4WGdHcEpVc3VPTTRxY0JqOGEyeXZoaW1WUm1kYkNNZ21xaFQ?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양홀딩스, 반도체 소재기업 지투엔 434억원에 인수…CMP 패드 사업 진출",
+    "source": "더트래커",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rdVhMb1RqOXdnWUlJNUd1dTY1OXVia1E1Q0pfeXdKVGdmME5aQl9NUnBzWU9QWHY4a2xpeTYwbEpvZFU3a1pvTFppMFBHOWpaQTBhbXY0N2I?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "[M&A] 삼양홀딩스, 반도체 CMP 패드 기업 '지투엔' 434억원에 인수",
+    "source": "파이낸셜포스트",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rdmJWRHlHaXVzQVBkTFZaY0xGdW1SS3QwTXZBUWY5ZkgxMm0xZG1BWHRYVzFVdDAwMWNqTjNaUGloLS1VaGxBU1FPVkxXQzk1QkVMM2RsUXRleklFRHc0Q2U1R1J1RlpYS25rbGhlNER0QTFR?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양홀딩스, CMP 패드 기업 ‘지투엔’ 434억원에 인수",
+    "source": "헤럴드경제",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ka3podUFON29VMVBjNm4xNEtTNGJHdTI5ZFJlMTR3SVFWOWNnMDlNeXdrT3BWYm1mNnVuNkFZeTZtbWdxU3RBcWkwR05lQWRLLURvdUNR?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양홀딩스, 반도체 미세공정 핵심 소재 CMP 패드 품었다…정밀화학 기술 영역 확장",
+    "source": "이코노미사이언스",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11YlVDQ3V6NzQzRjd5VVJtZENJRUNPSU1pb19OUWVMU2tOMVNmSUk0UURKRVB3enhDOGRjQ1NrMl83b2h0bE1TWFNKR3NINHBuemt0WDRjemFDQUpsaUNpWG8yYzJxZmN3TnJrT05SVQ?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양그룹, 반도체 소재 영토 넓힌다 … CMP 패드 기업 '지투엔' 지분 100% 인수 | 프린트 | BIZ 뉴데일리",
+    "source": "뉴데일리 경제",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0bWM3LWVmVmRGajNzYk9oOVJMVU9UZlJOTUhIa3lJbzhNUDB4NlBiRUxVX2lDb1B5bXA3WUJDNXZxdzlidWJscXM2TF9SejFwUUlIOEhFZjF4RkdBcXpCSTFoZXh1QnpqR1ZISnQzWWhsXzhj?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "삼양홀딩스, 지투엔 434억에 인수…반도체 소재 사업 확대",
+    "source": "FETV",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiUTRubWp4Q1NuR0Y1MkpIdXNodE82Z0lJNjR4cmpjZzhiWkZta3BiZU94dWF6VHFyWVpXaHRTaW9GN1BRVC1ick1UeDFrQXdkZ19odkhPdjZBXzFfajNDY0RiVTVrazB3?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   },
+   {
+    "title": "매출 88억社 434억에 품은 삼양…반도체 M&A 승부수",
+    "source": "뉴스톱",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCODVMQ1FmMXZYenc3WG1CLW4tVGFPQktTcEZjSmZGbU01R1JEd2NGOWVtQ1RYUHQxVkR5eWN5RXJYQWFCejMxb2RudERlaGV0WDZVTFMtYkRhWE1ZbVE?oc=5",
+    "date": "2026-12-31",
+    "lang": "ko"
+   }
+  ]
+ }
+}
